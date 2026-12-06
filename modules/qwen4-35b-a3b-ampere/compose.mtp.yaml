@@ -1,0 +1,9 @@
+# Enable one draft token from the checkpoint's built-in BF16 MTP head.
+services:
+  qwen:
+    entrypoint:
+      - /bin/sh
+      - -ec
+      - |
+        exec vllm serve "$$@" --speculative-config '{"method":"mtp","num_speculative_tokens":1,"index_share_for_mtp_iteration":true}'
+      - qwen4-mtp
