@@ -81,6 +81,13 @@ processing from 2,146 to 1,568 tok/s. `GLIMMER_INT8_KV_DTYPE=int4_per_token_head
 docker compose -f compose.yaml -f compose.int8-kv.yaml up -d
 ```
 
+## Images per request
+
+`--limit-mm-per-prompt` allows **8 images** (video off). The limit counts every image in the request, including
+earlier turns. Pi resends the whole history, so with a limit of 1 the second screenshot in a session made every later
+turn fail with HTTP 400 (`At most 1 image(s) may be provided in one prompt`). Each image costs up to ~4,096 context
+tokens.
+
 ## Knobs
 
 `GLIMMER_GPU_MEMORY_UTILIZATION` (0.94), `GLIMMER_MAX_MODEL_LEN` (262144), `GLIMMER_MAX_NUM_SEQS` (2),

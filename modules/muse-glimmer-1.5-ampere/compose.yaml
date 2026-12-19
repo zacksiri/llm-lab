@@ -78,7 +78,7 @@ services:
       - "${GLIMMER_PREFILL_CHUNK:-4096}"
       - "${GLIMMER_VISION_FLAG:---no-language-model-only}"
       - --limit-mm-per-prompt
-      - '{"image":1,"video":0}'
+      - '{"image":8,"video":0}'
       - --reasoning-parser
       - muse
       - --enable-auto-tool-choice
