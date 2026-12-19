@@ -1,0 +1,20 @@
+warn: LLAMA_ARG_HOST environment variable is set, but will be overwritten by command line argument --host
+0.00.958.431 I srv  llama_server: initializing ...
+0.01.676.200 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.01.679.756 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.01.686.750 I srv    load_model: loading model 'unsloth/Qwen3.8-27B-GGUF:UD-Q4_K_XL'
+0.04.769.003 W llama_context: n_ctx is not divisible by n_seq_max - rounding down to 400384
+0.05.209.208 I cmn          init: llama threadpool init, n_threads = 18
+0.05.447.409 I common_speculative_init_result: creating MTP draft context against the target model '/root/.cache/huggingface/hub/models--unsloth--Qwen3.8-27B-GGUF/snapshots/4ca720788d1e01f1bff70c033e0d0028fd02e502/Qwen3.8-27B-UD-Q4_K_XL.gguf'
+0.05.579.020 W load_hparams: Qwen-VL models require at minimum 1024 image tokens to function correctly on grounding tasks
+0.05.579.025 W load_hparams: if you encounter problems with accuracy, try adding --image-min-tokens 1024
+0.05.579.026 W load_hparams: more info: https://github.com/ggml-org/llama.cpp/issues/16842
+
+0.06.087.515 I srv    load_model: loaded multimodal model, '/root/.cache/huggingface/hub/models--unsloth--Qwen3.8-27B-GGUF/snapshots/4ca720788d1e01f1bff70c033e0d0028fd02e502/mmproj-BF16.gguf'
+0.06.087.545 I srv    load_model: initializing, n_slots = 2, n_ctx_slot = 200192, kv_unified = 'false'
+0.06.087.704 W set_sampler: backend sampling not supported with SPLIT_MODE_TENSOR; using CPU
+0.06.087.716 W spec common_specu: backend offload failed for seq_id=0; using CPU sampler
+0.06.087.722 W spec common_specu: backend offload failed for seq_id=1; using CPU sampler
+0.06.265.798 W srv          init: chat template supports preserving reasoning, it is enabled by default (may use more tokens, disable via --no-reasoning-preserve)
+0.06.265.881 I srv  server_run_i: model loaded
+0.06.265.904 I srv  server_on_li: listening on http://0.0.0.0:8080

@@ -1,0 +1,32 @@
+{"name": "warmup", "wall_s": 2.36, "ttft_s": 0.555, "timings": {"cache_n": 0, "prompt_n": 90, "prompt_ms": 552.468, "prompt_per_token_ms": 6.138533333333333, "prompt_per_second": 162.90536284454484, "predicted_n": 128, "predicted_ms": 1804.578, "predicted_per_token_ms": 14.209275590551181, "predicted_per_second": 70.37656449319454, "draft_n": 124, "draft_n_accepted": 85}}
+{"name": "greedy_coding_1", "wall_s": 3.657, "ttft_s": 0.356, "timings": {"cache_n": 0, "prompt_n": 90, "prompt_ms": 259.33, "prompt_per_token_ms": 2.8814444444444445, "prompt_per_second": 347.0481625727837, "predicted_n": 256, "predicted_ms": 3300.296, "predicted_per_token_ms": 12.94233725490196, "predicted_per_second": 77.26579676489624, "draft_n": 236, "draft_n_accepted": 176}}
+{"name": "greedy_reasoning_1", "wall_s": 3.932, "ttft_s": 0.383, "timings": {"cache_n": 0, "prompt_n": 122, "prompt_ms": 284.61, "prompt_per_token_ms": 2.3328688524590167, "prompt_per_second": 428.6567583711043, "predicted_n": 256, "predicted_ms": 3547.866, "predicted_per_token_ms": 13.9132, "predicted_per_second": 71.87419141534657, "draft_n": 261, "draft_n_accepted": 168}}
+{"name": "greedy_coding_2", "wall_s": 3.673, "ttft_s": 0.39, "timings": {"cache_n": 0, "prompt_n": 90, "prompt_ms": 250.528, "prompt_per_token_ms": 2.783644444444444, "prompt_per_second": 359.2412824115468, "predicted_n": 256, "predicted_ms": 3281.329, "predicted_per_token_ms": 12.867956862745098, "predicted_per_second": 77.71241469538714, "draft_n": 236, "draft_n_accepted": 176}}
+{"name": "greedy_reasoning_2", "wall_s": 3.991, "ttft_s": 0.423, "timings": {"cache_n": 0, "prompt_n": 122, "prompt_ms": 283.232, "prompt_per_token_ms": 2.3215737704918036, "prompt_per_second": 430.74228900689184, "predicted_n": 256, "predicted_ms": 3566.207, "predicted_per_token_ms": 13.985125490196078, "predicted_per_second": 71.50454250131862, "draft_n": 261, "draft_n_accepted": 168}}
+{"name": "greedy_coding_3", "wall_s": 3.685, "ttft_s": 0.393, "timings": {"cache_n": 0, "prompt_n": 90, "prompt_ms": 252.164, "prompt_per_token_ms": 2.801822222222222, "prompt_per_second": 356.9105820021891, "predicted_n": 256, "predicted_ms": 3291.03, "predicted_per_token_ms": 12.906, "predicted_per_second": 77.48334108166745, "draft_n": 236, "draft_n_accepted": 176}}
+{"name": "greedy_reasoning_3", "wall_s": 3.992, "ttft_s": 0.421, "timings": {"cache_n": 0, "prompt_n": 122, "prompt_ms": 280.714, "prompt_per_token_ms": 2.3009344262295084, "prompt_per_second": 434.6060403114914, "predicted_n": 256, "predicted_ms": 3570.463, "predicted_per_token_ms": 14.00181568627451, "predicted_per_second": 71.41930892436079, "draft_n": 261, "draft_n_accepted": 168}}
+{"name": "sampled_coding_1", "wall_s": 3.818, "ttft_s": 0.393, "timings": {"cache_n": 0, "prompt_n": 90, "prompt_ms": 252.833, "prompt_per_token_ms": 2.8092555555555556, "prompt_per_second": 355.9661911222032, "predicted_n": 256, "predicted_ms": 3423.709, "predicted_per_token_ms": 13.426309803921567, "predicted_per_second": 74.4806290487889, "draft_n": 249, "draft_n_accepted": 172}}
+{"name": "sampled_coding_2", "wall_s": 4.231, "ttft_s": 0.345, "timings": {"cache_n": 0, "prompt_n": 90, "prompt_ms": 248.347, "prompt_per_token_ms": 2.759411111111111, "prompt_per_second": 362.39616343261645, "predicted_n": 256, "predicted_ms": 3884.905, "predicted_per_token_ms": 15.234921568627453, "predicted_per_second": 65.63867070108535, "draft_n": 275, "draft_n_accepted": 162}}
+{"name": "sampled_coding_3", "wall_s": 3.965, "ttft_s": 0.361, "timings": {"cache_n": 0, "prompt_n": 90, "prompt_ms": 263.637, "prompt_per_token_ms": 2.9293, "prompt_per_second": 341.3784863277916, "predicted_n": 256, "predicted_ms": 3602.621, "predicted_per_token_ms": 14.127925490196079, "predicted_per_second": 70.78180025042877, "draft_n": 257, "draft_n_accepted": 169}}
+{"name": "long_cold", "wall_s": 11.657, "ttft_s": 7.635, "timings": {"cache_n": 0, "prompt_n": 9636, "prompt_ms": 7517.938, "prompt_per_token_ms": 0.7801928185969282, "prompt_per_second": 1281.7344330320361, "predicted_n": 256, "predicted_ms": 4020.672, "predicted_per_token_ms": 15.767341176470588, "predicted_per_second": 63.42223389522945, "draft_n": 271, "draft_n_accepted": 164}}
+{"name": "long_followup", "wall_s": 4.81, "ttft_s": 0.754, "timings": {"cache_n": 9120, "prompt_n": 529, "prompt_ms": 732.447, "prompt_per_token_ms": 1.3845879017013232, "prompt_per_second": 722.236557730457, "predicted_n": 256, "predicted_ms": 4054.438, "predicted_per_token_ms": 15.899756862745098, "predicted_per_second": 62.89404351478553, "draft_n": 270, "draft_n_accepted": 164}}
+{"name": "long_exact_cached", "wall_s": 4.283, "ttft_s": 0.219, "timings": {"cache_n": 9645, "prompt_n": 4, "prompt_ms": 171.325, "prompt_per_token_ms": 42.83125, "prompt_per_second": 23.34743907777616, "predicted_n": 256, "predicted_ms": 4062.217, "predicted_per_token_ms": 15.93026274509804, "predicted_per_second": 62.77360367503755, "draft_n": 270, "draft_n_accepted": 164}}
+{"name": "concurrent_coding", "wall_s": 5.924, "ttft_s": 0.837, "timings": {"cache_n": 0, "prompt_n": 90, "prompt_ms": 468.124, "prompt_per_token_ms": 5.201377777777778, "prompt_per_second": 192.2567524843845, "predicted_n": 256, "predicted_ms": 5086.312, "predicted_per_token_ms": 19.94632156862745, "predicted_per_second": 50.134557219454884, "draft_n": 224, "draft_n_accepted": 179}}
+{"name": "concurrent_reasoning", "wall_s": 6.427, "ttft_s": 0.838, "timings": {"cache_n": 0, "prompt_n": 122, "prompt_ms": 468.362, "prompt_per_token_ms": 3.8390327868852463, "prompt_per_second": 260.4822765296928, "predicted_n": 256, "predicted_ms": 5588.439, "predicted_per_token_ms": 21.91544705882353, "predicted_per_second": 45.62991561686546, "draft_n": 264, "draft_n_accepted": 167}}
+SUMMARY {
+  "greedy_coding": {
+    "median_generation_tps": 77.48334108166745,
+    "median_wall_seconds": 3.6727606919998834,
+    "median_ttft_seconds": 0.39021363799975006
+  },
+  "greedy_reasoning": {
+    "median_generation_tps": 71.50454250131862,
+    "median_wall_seconds": 3.9907568489998084,
+    "median_ttft_seconds": 0.42082467599993834
+  },
+  "sampled_coding": {
+    "median_generation_tps": 70.78180025042877,
+    "median_wall_seconds": 3.9648741199998767,
+    "median_ttft_seconds": 0.3611291879997225
+  }
+}

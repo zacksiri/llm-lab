@@ -1,0 +1,2 @@
+{"event": "start", "epoch": 1795277355.7446985, "target": 200000, "raw_tokens": 199865}
+{"event": "result", "epoch": 1795277411.0667293, "target": 200000, "ttft_s": 54.7990701949966, "wall_s": 55.32196166199719, "usage": {"prompt_tokens": 199878, "total_tokens": 199910, "completion_tokens": 32, "completion_tokens_details": {"reasoning_tokens": 30}}, "finish_reason": "length", "result": "", "ok": false}

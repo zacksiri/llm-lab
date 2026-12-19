@@ -1,0 +1,46 @@
+services:
+  llm:
+    image: ghcr.io/ggml-org/llama.cpp:server-cuda-b11913
+    devices:
+      # CUDA0: RTX A1000; CUDA1 and CUDA2: NVLink-connected RTX A4500s.
+      - nvidia.com/gpu=0
+      - nvidia.com/gpu=1
+      - nvidia.com/gpu=2
+    volumes:
+      - ${HOME}/.cache/llama.cpp:/root/.cache/llama.cpp
+      - ${HOME}/.cache/huggingface:/root/.cache/huggingface
+    ports:
+      - "6001:8080"
+    environment:
+      HF_TOKEN: ${HF_TOKEN:-}
+      CUDA_DEVICE_ORDER: PCI_BUS_ID
+      GGML_CUDA_P2P: "1"
+    ipc: host
+    command: >-
+      --jinja
+      -hf unsloth/Qwen3.8-27B-GGUF:UD-Q4_K_XL
+      --alias qwen3.8-27b
+      --host 0.0.0.0
+      -c 400000
+      -np 2
+      --cache-ram 32768
+      --fit off
+      -fa on
+      -ngl all
+      --device CUDA1,CUDA2
+      --split-mode tensor
+      --tensor-split 1,1
+      --mmproj-device CUDA0
+      --spec-type draft-mtp
+      --spec-draft-n-max 3
+      --spec-draft-device CUDA1,CUDA2
+      --spec-draft-ngl all
+      -ctk q8_0
+      -ctv q8_0
+      -ctkd q8_0
+      -ctvd q8_0
+      --temp 1.0
+      --top-k 20
+      --top-p 0.95
+      --min-p 0.0
+      --metrics

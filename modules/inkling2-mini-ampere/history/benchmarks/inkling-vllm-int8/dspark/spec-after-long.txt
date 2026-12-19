@@ -1,0 +1,4 @@
+vllm:spec_decode_num_drafts_total{engine="0",model_name="inkling-2-mini"} 98.0
+vllm:spec_decode_num_draft_tokens_total{engine="0",model_name="inkling-2-mini"} 392.0
+vllm:spec_decode_num_accepted_tokens_total{engine="0",model_name="inkling-2-mini"} 209.0
+vllm:num_preemptions_total{engine="0",model_name="inkling-2-mini"} 0.0

@@ -1,0 +1,7 @@
+NVIDIA RTX A4500 (8, 6)
+max output delta vs unpacked BF16: 0.00157
+PASS q=139 kv=139 page=64 splits=1 graph=False
+max output delta vs unpacked BF16: 0.00025
+PASS q=137 kv=1407 page=128 splits=1 graph=False
+max output delta vs unpacked BF16: 8.94e-08
+PASS q=1 kv=4099 page=128 splits=4 graph=True

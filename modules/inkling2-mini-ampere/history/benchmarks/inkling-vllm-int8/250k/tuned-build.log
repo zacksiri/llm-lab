@@ -1,0 +1,53 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 498B done
+#1 DONE 0.5s
+
+#2 [internal] load metadata for docker.io/vllm/vllm-openai@sha256:c2dc759f5984f69c1e2418c6af7c26eb756f5ed2a8934c768ae1253645d1449e
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 210B done
+#3 DONE 0.5s
+
+#4 [1/5] FROM docker.io/vllm/vllm-openai@sha256:c2dc759f5984f69c1e2418c6af7c26eb756f5ed2a8934c768ae1253645d1449e
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 220.07kB done
+#5 DONE 0.5s
+
+#6 [2/5] COPY site/ /sm80site/
+#6 CACHED
+
+#7 [3/5] COPY patches/vllm/ /usr/local/lib/python3.14/dist-packages/vllm/
+#7 DONE 1.5s
+
+#8 [4/5] COPY overrides/sm86/gemv.py /usr/local/lib/python3.14/dist-packages/vllm/models/inkling2/nvidia/ops/gemv.py
+#8 DONE 1.7s
+
+#9 [5/5] COPY overrides/sm86/vocab_parallel_embedding.py /usr/local/lib/python3.14/dist-packages/vllm/model_executor/layers/vocab_parallel_embedding.py
+#9 DONE 1.6s
+
+#10 exporting to image
+#10 exporting layers
+#10 exporting layers 13.3s done
+#10 writing image sha256:44bff7b593766724e205765e5417469ed19be4eec84c34b070aad07b21e9d870 0.0s done
+#10 naming to docker.io/local/inkling-vllm-int8:sm86-prefill 0.0s done
+#10 DONE 13.5s
+NVIDIA RTX A4500 (8, 6)
+Traceback (most recent call last):
+  File "/test.py", line 121, in <module>
+    check_case(query_len=139, seq_len=139, page=64, splits=1)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/test.py", line 100, in check_case
+    torch.testing.assert_close(out, ref, atol=1e-4, rtol=1e-4)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.14/dist-packages/torch/testing/_comparison.py", line 1689, in assert_close
+    raise error_metas[0].to_error(msg)
+AssertionError: Tensor-likes are not close!
+
+Mismatched elements: 50006 / 213504 (23.4%)
+Greatest absolute difference: 0.0015659183263778687 at index (40, 2, 120) (up to 0.0001 allowed)
+Greatest relative difference: 83.57051849365234 at index (36, 10, 23) (up to 0.0001 allowed)

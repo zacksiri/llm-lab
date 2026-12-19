@@ -1,0 +1,300 @@
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]     ~~~~~~~~~~~~~~~~~~^
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]         dummy_scheduler_output,
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]         ^^^^^^^^^^^^^^^^^^^^^^^
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]     ...<6 lines>...
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]         randomize_inputs=randomize_inputs,
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]     )
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]     ^
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]   File "/usr/local/lib/python3.14/dist-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]     return func(*args, **kwargs)
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/worker/gpu/model_runner.py", line 2210, in execute_model
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]     model_output = self.model(**model_inputs)
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]   File "/usr/local/lib/python3.14/dist-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]     return self._call_impl(*args, **kwargs)
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]   File "/usr/local/lib/python3.14/dist-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]     return forward_call(*args, **kwargs)
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]   File "/usr/local/lib/python3.14/dist-packages/vllm/models/inkling2/nvidia/model.py", line 750, in forward
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]     return self.model(positions, inputs_embeds)
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]            ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]   File "/usr/local/lib/python3.14/dist-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]     return self._call_impl(*args, **kwargs)
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]   File "/usr/local/lib/python3.14/dist-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]     return forward_call(*args, **kwargs)
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]   File "/usr/local/lib/python3.14/dist-packages/vllm/models/inkling2/nvidia/loop.py", line 387, in forward
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]     num_blocks, inputs = self._run_layer(
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]                          ~~~~~~~~~~~~~~~^
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]         i,
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]         ^^
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]     ...<9 lines>...
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]         plan,
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]         ^^^^^
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]     )
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]     ^
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]   File "/usr/local/lib/python3.14/dist-packages/vllm/models/inkling2/nvidia/loop.py", line 316, in _run_layer
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]     layer.mlp(mlp_in[0], pass_idx=pass_idx),
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]     ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]   File "/usr/local/lib/python3.14/dist-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]     return self._call_impl(*args, **kwargs)
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]   File "/usr/local/lib/python3.14/dist-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]     return forward_call(*args, **kwargs)
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]   File "/usr/local/lib/python3.14/dist-packages/vllm/models/inkling2/nvidia/moe.py", line 386, in forward
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]     selected = select_experts(
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]         x,
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]     ...<5 lines>...
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]         is_padding,
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]     )
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]   File "/usr/local/lib/python3.14/dist-packages/vllm/models/inkling2/nvidia/ops/moe_sm90.py", line 102, in select_experts
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]     partials = k_group_partials(x, gate_weight)
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]   File "/usr/local/lib/python3.14/dist-packages/vllm/models/inkling2/nvidia/ops/linear.py", line 259, in k_group_partials
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]     _k_group_kernel[grid](
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]     ~~~~~~~~~~~~~~~~~~~~~^
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]         x,
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]         ^^
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]     ...<11 lines>...
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]         launch_pdl=True,
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]         ^^^^^^^^^^^^^^^^
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]     )
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]     ^
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]   File "/usr/local/lib/python3.14/dist-packages/triton/runtime/jit.py", line 374, in <lambda>
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]     return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]                                    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]   File "/usr/local/lib/python3.14/dist-packages/triton/runtime/jit.py", line 778, in run
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]     launch_metadata = kernel.launch_metadata(grid, stream, *bound_args.values())
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]   File "/usr/local/lib/python3.14/dist-packages/triton/compiler/compiler.py", line 496, in launch_metadata
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]     self._init_handles()
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]     ~~~~~~~~~~~~~~~~~~^^
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]   File "/usr/local/lib/python3.14/dist-packages/triton/compiler/compiler.py", line 468, in _init_handles
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]     raise_(OutOfResources(self.metadata.shared, max_shared, "shared memory"))
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]     ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]   File "/usr/local/lib/python3.14/dist-packages/triton/compiler/compiler.py", line 460, in raise_
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224]     raise err
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224] triton.runtime.errors.OutOfResources: out of resource: shared memory, Required: 147456, Hardware limit: 101376. Reducing block sizes or `num_stages` may help.
+llm-1  | (Worker_TP0 pid=281) ERROR 11-21 18:27:20 [multiproc_executor.py:1224] 
+llm-1  | (EngineCore pid=181) INFO 11-21 18:27:20 [multiproc_executor.py:615] [shutdown] Executor: waiting for worker exit count=2
+llm-1  | (Worker_TP0 pid=281) INFO 11-21 18:27:20 [multiproc_executor.py:979] Parent process exited, terminating worker queues
+llm-1  | (EngineCore pid=181) INFO 11-21 18:27:24 [multiproc_executor.py:622] [shutdown] Executor: all workers exited gracefully
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771] EngineCore failed to start.
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771] Traceback (most recent call last):
+llm-1  | Process EngineCore:
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/core.py", line 1742, in run_engine_core
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]     engine_core = EngineCoreProc(*args, engine_index=dp_rank, **kwargs)
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]   File "/usr/local/lib/python3.14/dist-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]     return func(*args, **kwargs)
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/core.py", line 1406, in __init__
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]     super().__init__(
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]     ~~~~~~~~~~~~~~~~^
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]         vllm_config,
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]         ^^^^^^^^^^^^
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]     ...<3 lines>...
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]         internal_dp_balancing,
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]         ^^^^^^^^^^^^^^^^^^^^^^
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]     )
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]     ^
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/core.py", line 178, in __init__
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]     kv_cache_config = self._initialize_kv_caches(vllm_config)
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]   File "/usr/local/lib/python3.14/dist-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]     return func(*args, **kwargs)
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/core.py", line 327, in _initialize_kv_caches
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]     available_gpu_memory = self.model_executor.determine_available_memory()
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/executor/abstract.py", line 195, in determine_available_memory
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]     return self.collective_rpc("determine_available_memory")
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]            ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/executor/multiproc_executor.py", line 591, in collective_rpc
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]     return future if non_block else future.result()
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]                                     ~~~~~~~~~~~~~^^
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/executor/multiproc_executor.py", line 122, in result
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]     return super().result()
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]            ~~~~~~~~~~~~~~^^
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]   File "/usr/lib/python3.14/concurrent/futures/_base.py", line 447, in result
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]     return self.__get_result()
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]            ~~~~~~~~~~~~~~~~~^^
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]   File "/usr/lib/python3.14/concurrent/futures/_base.py", line 396, in __get_result
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]     raise self._exception
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/executor/multiproc_executor.py", line 142, in _wait_for_response
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]     response = self.aggregate(self.get_response())
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]                               ~~~~~~~~~~~~~~~~~^^
+llm-1  | Traceback (most recent call last):
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/executor/multiproc_executor.py", line 550, in get_response
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]     raise RuntimeError(
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]     ...<2 lines>...
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771]     )
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:27:24 [core.py:1771] RuntimeError: Worker failed with error 'out of resource: shared memory, Required: 147456, Hardware limit: 101376. Reducing block sizes or `num_stages` may help.', please check the stack trace above for the root cause
+llm-1  |   File "/usr/lib/python3.14/multiprocessing/process.py", line 320, in _bootstrap
+llm-1  |     self.run()
+llm-1  |     ~~~~~~~~^^
+llm-1  |   File "/usr/lib/python3.14/multiprocessing/process.py", line 108, in run
+llm-1  |     self._target(*self._args, **self._kwargs)
+llm-1  |     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/core.py", line 1775, in run_engine_core
+llm-1  |     raise e
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/core.py", line 1742, in run_engine_core
+llm-1  |     engine_core = EngineCoreProc(*args, engine_index=dp_rank, **kwargs)
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+llm-1  |     return func(*args, **kwargs)
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/core.py", line 1406, in __init__
+llm-1  |     super().__init__(
+llm-1  |     ~~~~~~~~~~~~~~~~^
+llm-1  |         vllm_config,
+llm-1  |         ^^^^^^^^^^^^
+llm-1  |     ...<3 lines>...
+llm-1  |         internal_dp_balancing,
+llm-1  |         ^^^^^^^^^^^^^^^^^^^^^^
+llm-1  |     )
+llm-1  |     ^
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/core.py", line 178, in __init__
+llm-1  |     kv_cache_config = self._initialize_kv_caches(vllm_config)
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+llm-1  |     return func(*args, **kwargs)
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/core.py", line 327, in _initialize_kv_caches
+llm-1  |     available_gpu_memory = self.model_executor.determine_available_memory()
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/executor/abstract.py", line 195, in determine_available_memory
+llm-1  |     return self.collective_rpc("determine_available_memory")
+llm-1  |            ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/executor/multiproc_executor.py", line 591, in collective_rpc
+llm-1  |     return future if non_block else future.result()
+llm-1  |                                     ~~~~~~~~~~~~~^^
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/executor/multiproc_executor.py", line 122, in result
+llm-1  |     return super().result()
+llm-1  |            ~~~~~~~~~~~~~~^^
+llm-1  |   File "/usr/lib/python3.14/concurrent/futures/_base.py", line 447, in result
+llm-1  |     return self.__get_result()
+llm-1  |            ~~~~~~~~~~~~~~~~~^^
+llm-1  |   File "/usr/lib/python3.14/concurrent/futures/_base.py", line 396, in __get_result
+llm-1  |     raise self._exception
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/executor/multiproc_executor.py", line 142, in _wait_for_response
+llm-1  |     response = self.aggregate(self.get_response())
+llm-1  |                               ~~~~~~~~~~~~~~~~~^^
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/executor/multiproc_executor.py", line 550, in get_response
+llm-1  |     raise RuntimeError(
+llm-1  |     ...<2 lines>...
+llm-1  |     )
+llm-1  | RuntimeError: Worker failed with error 'out of resource: shared memory, Required: 147456, Hardware limit: 101376. Reducing block sizes or `num_stages` may help.', please check the stack trace above for the root cause
+llm-1  | (APIServer pid=63) INFO 11-21 18:27:26 [utils.py:659] [shutdown] Process manager: send sigterm to process EngineCore
+llm-1  | Traceback (most recent call last):
+llm-1  |   File "/usr/local/bin/vllm", line 10, in <module>
+llm-1  |     sys.exit(main())
+llm-1  |              ~~~~^^
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/entrypoints/cli/main.py", line 117, in main
+llm-1  |     args.dispatch_function(args)
+llm-1  |     ~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/entrypoints/cli/serve.py", line 156, in cmd
+llm-1  |     uvloop.run(run_server(args))
+llm-1  |     ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/uvloop/__init__.py", line 96, in run
+llm-1  |     return __asyncio.run(
+llm-1  |            ~~~~~~~~~~~~~^
+llm-1  |         wrapper(),
+llm-1  |         ^^^^^^^^^^
+llm-1  |     ...<2 lines>...
+llm-1  |         **run_kwargs
+llm-1  |         ^^^^^^^^^^^^
+llm-1  |     )
+llm-1  |     ^
+llm-1  |   File "/usr/lib/python3.14/asyncio/runners.py", line 205, in run
+llm-1  |     return runner.run(main)
+llm-1  |            ~~~~~~~~~~^^^^^^
+llm-1  |   File "/usr/lib/python3.14/asyncio/runners.py", line 128, in run
+llm-1  |     return self._loop.run_until_complete(task)
+llm-1  |            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+llm-1  |   File "uvloop/loop.pyx", line 1515, in uvloop.loop.Loop.run_until_complete
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/uvloop/__init__.py", line 48, in wrapper
+llm-1  |     return await main
+llm-1  |            ^^^^^^^^^^
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/entrypoints/launchers/api_server/entry.py", line 176, in run_server
+llm-1  |     await run_server_worker(listen_address, sock, args, **uvicorn_kwargs)
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/entrypoints/launchers/api_server/entry.py", line 190, in run_server_worker
+llm-1  |     async with build_async_engine_client(
+llm-1  |                ~~~~~~~~~~~~~~~~~~~~~~~~~^
+llm-1  |         args,
+llm-1  |         ^^^^^
+llm-1  |         client_config=client_config,
+llm-1  |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+llm-1  |     ) as engine_client:
+llm-1  |     ^
+llm-1  |   File "/usr/lib/python3.14/contextlib.py", line 214, in __aenter__
+llm-1  |     return await anext(self.gen)
+llm-1  |            ^^^^^^^^^^^^^^^^^^^^^
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/entrypoints/launchers/api_server/entry.py", line 60, in build_async_engine_client
+llm-1  |     async with build_async_engine_client_from_engine_args(
+llm-1  |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+llm-1  |         engine_args,
+llm-1  |         ^^^^^^^^^^^^
+llm-1  |         usage_context=usage_context,
+llm-1  |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+llm-1  |         client_config=client_config,
+llm-1  |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+llm-1  |     ) as engine:
+llm-1  |     ^
+llm-1  |   File "/usr/lib/python3.14/contextlib.py", line 214, in __aenter__
+llm-1  |     return await anext(self.gen)
+llm-1  |            ^^^^^^^^^^^^^^^^^^^^^
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/entrypoints/launchers/api_server/entry.py", line 94, in build_async_engine_client_from_engine_args
+llm-1  |     async_llm = AsyncLLM.from_vllm_config(
+llm-1  |         vllm_config=vllm_config,
+llm-1  |     ...<6 lines>...
+llm-1  |         client_index=client_index,
+llm-1  |     )
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/async_llm.py", line 265, in from_vllm_config
+llm-1  |     return cls(
+llm-1  |         vllm_config=vllm_config,
+llm-1  |     ...<9 lines>...
+llm-1  |         client_index=client_index,
+llm-1  |     )
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/async_llm.py", line 194, in __init__
+llm-1  |     self.engine_core = EngineCoreClient.make_async_mp_client(
+llm-1  |                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+llm-1  |         vllm_config=vllm_config,
+llm-1  |         ^^^^^^^^^^^^^^^^^^^^^^^^
+llm-1  |     ...<5 lines>...
+llm-1  |         renderer=renderer,
+llm-1  |         ^^^^^^^^^^^^^^^^^^
+llm-1  |     )
+llm-1  |     ^
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+llm-1  |     return func(*args, **kwargs)
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/core_client.py", line 183, in make_async_mp_client
+llm-1  |     return AsyncMPClient(
+llm-1  |         *client_args,
+llm-1  |         renderer=renderer,
+llm-1  |     )
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+llm-1  |     return func(*args, **kwargs)
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/core_client.py", line 1198, in __init__
+llm-1  |     super().__init__(
+llm-1  |     ~~~~~~~~~~~~~~~~^
+llm-1  |         asyncio_mode=True,
+llm-1  |         ^^^^^^^^^^^^^^^^^^
+llm-1  |     ...<4 lines>...
+llm-1  |         renderer=renderer,
+llm-1  |         ^^^^^^^^^^^^^^^^^^
+llm-1  |     )
+llm-1  |     ^
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/core_client.py", line 731, in __init__
+llm-1  |     with launch_core_engines(
+llm-1  |          ~~~~~~~~~~~~~~~~~~~^
+llm-1  |         vllm_config, executor_class, log_stats, addresses
+llm-1  |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+llm-1  |     ) as engine_launch:
+llm-1  |     ^
+llm-1  |   File "/usr/lib/python3.14/contextlib.py", line 148, in __exit__
+llm-1  |     next(self.gen)
+llm-1  |     ~~~~^^^^^^^^^^
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/utils.py", line 1409, in launch_core_engines
+llm-1  |     wait_for_engine_startup(
+llm-1  |     ~~~~~~~~~~~~~~~~~~~~~~~^
+llm-1  |         handshake_socket,
+llm-1  |         ^^^^^^^^^^^^^^^^^
+llm-1  |     ...<4 lines>...
+llm-1  |         launch,
+llm-1  |         ^^^^^^^
+llm-1  |     )
+llm-1  |     ^
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/utils.py", line 1493, in wait_for_engine_startup
+llm-1  |     raise RuntimeError(
+llm-1  |     ...<8 lines>...
+llm-1  |     )
+llm-1  | RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}

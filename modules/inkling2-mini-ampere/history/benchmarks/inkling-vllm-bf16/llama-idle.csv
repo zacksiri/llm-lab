@@ -1,0 +1,4 @@
+index, name, memory.used [MiB], memory.total [MiB]
+0, NVIDIA RTX A1000, 966 MiB, 8188 MiB
+1, NVIDIA RTX A4500, 11130 MiB, 20470 MiB
+2, NVIDIA RTX A4500, 11022 MiB, 20470 MiB

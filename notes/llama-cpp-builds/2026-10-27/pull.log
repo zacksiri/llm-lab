@@ -1,0 +1,30 @@
+server-cuda-b11913: Pulling from ggml-org/llama.cpp
+5a7813e071bf: Already exists
+a102f36d092c: Already exists
+05ec76e31584: Already exists
+398182656c47: Already exists
+73389fbd088f: Already exists
+cbb9175a9bc5: Already exists
+3d6ab8c799cd: Already exists
+7209097bfb98: Already exists
+545a3ada5b6b: Already exists
+fa556b5502cc: Pulling fs layer
+e656b3711400: Pulling fs layer
+bedf8694721a: Pulling fs layer
+4f4fb700ef54: Pulling fs layer
+4f4fb700ef54: Waiting
+bedf8694721a: Verifying Checksum
+bedf8694721a: Download complete
+4f4fb700ef54: Verifying Checksum
+4f4fb700ef54: Download complete
+e656b3711400: Verifying Checksum
+e656b3711400: Download complete
+fa556b5502cc: Verifying Checksum
+fa556b5502cc: Download complete
+fa556b5502cc: Pull complete
+e656b3711400: Pull complete
+bedf8694721a: Pull complete
+4f4fb700ef54: Pull complete
+Digest: sha256:8c219fe0367f7e794e3c69da50c5992d474077d60794a218b9e9a3b0c5aed688
+Status: Downloaded newer image for ghcr.io/ggml-org/llama.cpp:server-cuda-b11913
+ghcr.io/ggml-org/llama.cpp:server-cuda-b11913

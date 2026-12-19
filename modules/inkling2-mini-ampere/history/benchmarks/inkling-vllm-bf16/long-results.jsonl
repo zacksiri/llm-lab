@@ -1,0 +1,4 @@
+{"event": "start", "epoch": 1795277432.4438174, "target": 200000, "raw_tokens": 199865}
+{"event": "result", "epoch": 1795277490.01685, "target": 200000, "ttft_s": 55.6233174049994, "wall_s": 57.57296732100076, "usage": {"prompt_tokens": 199878, "total_tokens": 199990, "completion_tokens": 112, "completion_tokens_details": {"reasoning_tokens": 100}}, "finish_reason": "stop", "result": "cobalt lantern 394", "ok": true}
+{"event": "start", "epoch": 1795277491.5754063, "target": 273700, "raw_tokens": 273558}
+{"event": "result", "epoch": 1795277582.092931, "target": 273700, "ttft_s": 88.47323322900047, "wall_s": 90.51746309300506, "usage": {"prompt_tokens": 273571, "total_tokens": 273676, "completion_tokens": 105, "completion_tokens_details": {"reasoning_tokens": 94}}, "finish_reason": "stop", "result": "silver bridge 731", "ok": true}

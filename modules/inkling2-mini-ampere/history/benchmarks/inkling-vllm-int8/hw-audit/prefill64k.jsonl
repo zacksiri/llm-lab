@@ -1,0 +1,2 @@
+{"event": "start", "epoch": 1795282586.2189062, "target": 64000, "raw_tokens": 63860, "phrase": "cobalt lantern 394"}
+{"event": "result", "epoch": 1795282602.2406697, "target": 64000, "ttft_s": 13.603861857998709, "phrase": "cobalt lantern 394", "wall_s": 16.02170358500007, "usage": {"prompt_tokens": 63873, "total_tokens": 64170, "completion_tokens": 297, "completion_tokens_details": {"reasoning_tokens": 285}}, "finish_reason": "stop", "result": "cobalt lantern 394", "ok": true}

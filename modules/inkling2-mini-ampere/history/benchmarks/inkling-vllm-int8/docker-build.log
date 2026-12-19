@@ -1,0 +1,66 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.int8-kv-server
+#1 transferring dockerfile: 604B done
+#1 DONE 0.5s
+
+#2 resolve image config for docker-image://docker.io/docker/dockerfile:1
+#2 DONE 1.6s
+
+#3 docker-image://docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
+#3 CACHED
+
+#4 [internal] load metadata for docker.io/vllm/vllm-openai@sha256:c2dc759f5984f69c1e2418c6af7c26eb756f5ed2a8934c768ae1253645d1449e
+#4 DONE 0.0s
+
+#5 [context sm86] load .dockerignore
+#5 transferring sm86:
+#5 transferring sm86: 2B done
+#5 DONE 1.0s
+
+#6 [internal] load .dockerignore
+#6 transferring context: 2B done
+#6 DONE 0.5s
+
+#7 [stage-0 1/5] FROM docker.io/vllm/vllm-openai@sha256:c2dc759f5984f69c1e2418c6af7c26eb756f5ed2a8934c768ae1253645d1449e
+#7 CACHED
+
+#8 [context sm86] load from client
+#8 ...
+
+#9 [internal] load build context
+#9 transferring context: 169.07kB done
+#9 DONE 1.3s
+
+#10 [context sm86] load from client
+#10 transferring sm86: 10.69kB done
+#10 ...
+
+#8 [context sm86] load from client
+#8 transferring sm86: 26.13kB done
+#8 DONE 2.7s
+
+#11 [stage-0 2/5] COPY site/ /sm80site/
+#11 ...
+
+#10 [context sm86] load from client
+#10 DONE 3.4s
+
+#11 [stage-0 2/5] COPY site/ /sm80site/
+#11 DONE 3.0s
+
+#12 [stage-0 3/5] COPY patches/vllm/ /usr/local/lib/python3.14/dist-packages/vllm/
+#12 DONE 1.5s
+
+#13 [stage-0 4/5] COPY --from=sm86 gemv.py /usr/local/lib/python3.14/dist-packages/vllm/models/inkling2/nvidia/ops/gemv.py
+#13 DONE 1.5s
+
+#14 [stage-0 5/5] COPY --from=sm86 vocab_parallel_embedding.py /usr/local/lib/python3.14/dist-packages/vllm/model_executor/layers/vocab_parallel_embedding.py
+#14 DONE 1.6s
+
+#15 exporting to image
+#15 exporting layers
+#15 exporting layers 13.2s done
+#15 writing image sha256:1a2012b786f282608eaf9f6ccbd327da27d76702baab5ade42f9c389b20c34c7 0.0s done
+#15 naming to docker.io/local/inkling-vllm-int8:sm86 0.0s done
+#15 DONE 13.4s

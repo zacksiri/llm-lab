@@ -1,0 +1,5 @@
+{"event": "start", "epoch": 1795278661.8663814, "target": 199500, "raw_tokens": 199353, "phrase": "silver bridge 731"}{"event": "start", "epoch": 1795278661.8664238, "target": 199500, "raw_tokens": 199354, "phrase": "amber compass 582"}
+
+{"event": "result", "epoch": 1795278831.562559, "target": 199500, "ttft_s": 83.36346267100453, "phrase": "silver bridge 731", "wall_s": 169.6960773220053, "usage": {"prompt_tokens": 199366, "total_tokens": 199471, "completion_tokens": 105, "completion_tokens_details": {"reasoning_tokens": 94}}, "finish_reason": "stop", "result": "silver bridge 731", "ok": true}
+{"event": "result", "epoch": 1795278839.644666, "target": 199500, "ttft_s": 168.8740049650005, "phrase": "amber compass 582", "wall_s": 177.7744795930048, "usage": {"prompt_tokens": 199367, "total_tokens": 199789, "completion_tokens": 422, "completion_tokens_details": {"reasoning_tokens": 411}}, "finish_reason": "stop", "result": "amber compass 582", "ok": true}
+{"event": "summary", "two_running_samples": 168, "peak_kv_fraction": 0.8080324543610548, "preemptions": 0.0}

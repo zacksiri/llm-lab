@@ -1,0 +1,300 @@
+llm-1  | (Worker_TP1 pid=282) INFO 11-21 18:02:45 [eagle3_utils.py:30] Using Eagle3 auxiliary layers from config: (5, 23, 41, 48)
+llm-1  | (Worker_TP1 pid=282) INFO 11-21 18:02:45 [kernel.py:568] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native', 'vllm_c'], fused_add_rms_norm=['native', 'vllm_c'], gelu_and_mul_sparse=['triton', 'native'], rotary_embedding=['vllm_c', 'native'], rotary_embedding_query_only=['vllm_c', 'native'])
+llm-1  | (Worker_TP0 pid=281) INFO 11-21 18:02:45 [flash_attn.py:1083] Using FlashAttention version 2
+llm-1  | (Worker_TP0 pid=281) INFO 11-21 18:02:45 [base_loader.py:100] Initializing model took 0.064410 seconds
+llm-1  | (Worker_TP0 pid=281) INFO 11-21 18:02:45 [weight_utils.py:1121] Filesystem type for checkpoints: BTRFS. Checkpoint size: 0.59 GiB. Available RAM: 90.59 GiB.
+llm-1  | Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+llm-1  | Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00, 13.76it/s]
+llm-1  | 
+llm-1  | (Worker_TP0 pid=281) INFO 11-21 18:02:45 [default_loader.py:570] Loading weights took 0.08 seconds
+llm-1  | (Worker_TP0 pid=281) WARNING 11-21 18:02:46 [speculator.py:325] Draft model Inkling2DSparkModel does not support external multimodal embeddings. Embeddings from the target model will not be passed to the drafter; using text-only draft inputs instead.
+llm-1  | (Worker_TP0 pid=281) INFO 11-21 18:02:46 [utils.py:418] Backends selected for Inkling2DSparkModel (/model):
+llm-1  | (Worker_TP0 pid=281) INFO 11-21 18:02:46 [utils.py:418]   layer     | count | backend                  | modules
+llm-1  | (Worker_TP0 pid=281) INFO 11-21 18:02:46 [utils.py:418]   attention |     3 | FLASH_ATTN               | model.layers.[0-2].self_attn.attn
+llm-1  | (Worker_TP0 pid=281) INFO 11-21 18:02:46 [utils.py:418]   linear    |    19 | unquantized [w=bfloat16] | model.layers.[0-2].self_attn.{qkv_proj,kv_proj_ctx,o_proj}, model.layers.[0-2].mlp.{gate_up_proj,down_proj}, model.markov_head.{rnn_proj,hidden_out}, model.embed_tokens, lm_head
+llm-1  | (Worker_TP0 pid=281) INFO 11-21 18:02:46 [model_runner.py:455] Model loading took 10.0 GiB memory and 5.270924 seconds
+llm-1  | (Worker_TP0 pid=281) INFO 11-21 18:02:46 [topk_topp_sampler.py:89] FlashInfer top-p/top-k sampling disabled via VLLM_USE_FLASHINFER_SAMPLER=0.
+llm-1  | (Worker_TP0 pid=281) INFO 11-21 18:02:46 [torch_utils.py:302] Reducing Torch threads from 18 to 1 for serving. Set OMP_NUM_THREADS in the external environment to override.
+llm-1  | (Worker_TP1 pid=282) INFO 11-21 18:02:46 [model_runner.py:455] Model loading took 10.0 GiB memory and 5.338835 seconds
+llm-1  | (EngineCore pid=181) INFO 11-21 18:02:46 [torch_utils.py:302] Reducing Torch threads from 18 to 1 for serving. Set OMP_NUM_THREADS in the external environment to override.
+llm-1  | (EngineCore pid=181) INFO 11-21 18:02:46 [utils.py:428] Using BLHNC KV cache layout.
+llm-1  | (Worker_TP0 pid=281) WARNING 11-21 18:02:47 [encoder_cache_manager.py:378] Raising encoder_cache_size from 2048 to 2704 tokens so one image item fits.
+llm-1  | (Worker_TP1 pid=282) WARNING 11-21 18:02:47 [encoder_cache_manager.py:378] Raising encoder_cache_size from 2048 to 2704 tokens so one image item fits.
+llm-1  | (Worker_TP0 pid=281) INFO 11-21 18:02:47 [encoder_runner.py:133] Encoder cache will be initialized with a budget of 2704 tokens, and profiled with 1 image items of the maximum feature size.
+llm-1  | (Worker_TP0 pid=281) INFO 11-21 18:02:49 [encoder_runner.py:155] Encoder cache can hold 2704 tokens of image embeddings across requests (0.01 GiB, taken from the KV cache).
+llm-1  | /usr/local/lib/python3.14/dist-packages/torch/distributed/c10d_logger.py:83: FutureWarning: `torch.distributed.all_gather_into_tensor` is deprecated. Please use `torch.distributed.all_gather_single` instead.
+llm-1  |   return func(*args, **kwargs)
+llm-1  | /usr/local/lib/python3.14/dist-packages/torch/distributed/c10d_logger.py:83: FutureWarning: `torch.distributed.all_gather_into_tensor` is deprecated. Please use `torch.distributed.all_gather_single` instead.
+llm-1  |   return func(*args, **kwargs)
+llm-1  | (Worker_TP0 pid=281) INFO 11-21 18:02:53 [gpu_worker.py:847] Available KV cache memory: 7.4 GiB
+llm-1  | (EngineCore pid=181) INFO 11-21 18:02:53 [kv_cache_utils.py:850] kv cache group sizes (4, 4, 4, 4, 4, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64)
+llm-1  | (EngineCore pid=181) INFO 11-21 18:02:53 [kv_cache_utils.py:851] kv lcm block sizes 64
+llm-1  | /usr/local/lib/python3.14/dist-packages/torch/distributed/c10d_logger.py:83: FutureWarning: `torch.distributed.all_gather_into_tensor` is deprecated. Please use `torch.distributed.all_gather_single` instead.
+llm-1  |   return func(*args, **kwargs)
+llm-1  | /usr/local/lib/python3.14/dist-packages/torch/distributed/c10d_logger.py:83: FutureWarning: `torch.distributed.all_gather_into_tensor` is deprecated. Please use `torch.distributed.all_gather_single` instead.
+llm-1  |   return func(*args, **kwargs)
+llm-1  | (Worker_TP1 pid=282) INFO 11-21 18:02:57 [speculator.py:179] Capturing model for Inkling2 DSpark speculator...
+llm-1  | Capturing CUDA graphs (FULL):   0%|          | 0/2 [00:00<?, ?it/s]Capturing CUDA graphs (FULL):  50%|█████     | 1/2 [00:00<00:00,  3.20it/s]Capturing CUDA graphs (FULL): 100%|██████████| 2/2 [00:00<00:00,  3.29it/s]Capturing CUDA graphs (FULL): 100%|██████████| 2/2 [00:00<00:00,  3.27it/s]
+llm-1  | (Worker_TP0 pid=281) INFO 11-21 18:02:57 [speculator.py:179] Capturing model for Inkling2 DSpark speculator...
+llm-1  | Capturing inkling2 dspark CUDA graphs (FULL):   0%|          | 0/2 [00:00<?, ?it/s]Capturing inkling2 dspark CUDA graphs (FULL): 100%|██████████| 2/2 [00:00<00:00, 35.34it/s]
+llm-1  | (Worker_TP0 pid=281) INFO 11-21 18:02:58 [model_runner.py:1241] Graph capturing finished in 1 secs, took 0.13 GiB
+llm-1  | (Worker_TP0 pid=281) INFO 11-21 18:02:58 [gpu_worker.py:1230] Free memory on device (19.32/19.57 GiB) on startup. Desired GPU memory utilization is (0.93, 18.2 GiB). Actual usage is 10.32 GiB for consumed memory (weights + non-torch), 0.48 GiB for peak activation, and 0.13 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=7649282294` (7.12 GiB) to fit into requested memory, or `--kv-cache-memory=8850104320` (8.24 GiB) to fully utilize gpu memory. Current kv cache memory in use is 7.4 GiB.
+llm-1  | (Worker_TP1 pid=282) INFO 11-21 18:02:58 [model_runner.py:1241] Graph capturing finished in 1 secs, took 0.13 GiB
+llm-1  | (Worker_TP1 pid=282) INFO 11-21 18:02:58 [gpu_worker.py:1230] Free memory on device (19.32/19.57 GiB) on startup. Desired GPU memory utilization is (0.93, 18.2 GiB). Actual usage is 10.32 GiB for consumed memory (weights + non-torch), 0.48 GiB for peak activation, and 0.13 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=7649282294` (7.12 GiB) to fit into requested memory, or `--kv-cache-memory=8850104320` (8.24 GiB) to fully utilize gpu memory. Current kv cache memory in use is 7.4 GiB.
+llm-1  | (Worker_TP0 pid=281) INFO 11-21 18:02:58 [extensible_kv_cache.py:693] Memory after warmup: 8.84 GiB free, 0.0 GiB committed to the KV cache, 2.44 GiB kept for transient activations (1.95 GiB allocated at peak, 2.44 GiB of torch reservation growth); 7886 KV cache blocks (4.93 GiB) fit within the requested 18.2 GiB. Torch may reserve up to 13.68 GiB.
+llm-1  | (Worker_TP1 pid=282) INFO 11-21 18:02:58 [extensible_kv_cache.py:693] Memory after warmup: 8.84 GiB free, 0.0 GiB committed to the KV cache, 2.44 GiB kept for transient activations (1.95 GiB allocated at peak, 2.44 GiB of torch reservation growth); 7886 KV cache blocks (4.93 GiB) fit within the requested 18.2 GiB. Torch may reserve up to 13.68 GiB.
+llm-1  | (EngineCore pid=181) INFO 11-21 18:02:58 [multiproc_executor.py:615] [shutdown] Executor: waiting for worker exit count=2
+llm-1  | (Worker_TP0 pid=281) INFO 11-21 18:02:58 [multiproc_executor.py:979] Parent process exited, terminating worker queues
+llm-1  | (EngineCore pid=181) INFO 11-21 18:03:02 [multiproc_executor.py:622] [shutdown] Executor: all workers exited gracefully
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771] EngineCore failed to start.
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771] Traceback (most recent call last):
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/core.py", line 1742, in run_engine_core
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]     engine_core = EngineCoreProc(*args, engine_index=dp_rank, **kwargs)
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]   File "/usr/local/lib/python3.14/dist-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]     return func(*args, **kwargs)
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/core.py", line 1406, in __init__
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]     super().__init__(
+llm-1  | Process EngineCore:
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]     ~~~~~~~~~~~~~~~~^
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]         vllm_config,
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]         ^^^^^^^^^^^^
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]     ...<3 lines>...
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]         internal_dp_balancing,
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]         ^^^^^^^^^^^^^^^^^^^^^^
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]     )
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]     ^
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/core.py", line 178, in __init__
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]     kv_cache_config = self._initialize_kv_caches(vllm_config)
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]   File "/usr/local/lib/python3.14/dist-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]     return func(*args, **kwargs)
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/core.py", line 396, in _initialize_kv_caches
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]     num_blocks = finalize_extensible_kv_cache(
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]         vllm_config,
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]     ...<2 lines>...
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]         compilation_times,
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]     )
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/core/kv_cache_planning.py", line 1784, in finalize_extensible_kv_cache
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]     shrink_kv_cache_configs(
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]     ~~~~~~~~~~~~~~~~~~~~~~~^
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]         vllm_config, kv_cache_configs + [scheduler_kv_cache_config], num_blocks
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]     )
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]     ^
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/core/kv_cache_planning.py", line 1733, in shrink_kv_cache_configs
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]     _check_enough_kv_cache_memory(
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]         (num_blocks - 1)
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]         ^^^^^^^^^^^^^^^^
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]     ...<8 lines>...
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]         _more_kv_cache_memory_hint(vllm_config, after_warmup=True),
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]     )
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]     ^
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/core/kv_cache_planning.py", line 123, in _check_enough_kv_cache_memory
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]     raise ValueError(
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]     ...<7 lines>...
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771]     )
+llm-1  | (EngineCore pid=181) ERROR 11-21 18:03:02 [core.py:1771] ValueError: To serve at least one request with the model's max seq len (250000), (6.09 GiB KV cache is needed, which is larger than the available KV cache memory (4.93 GiB). Based on the available memory, the estimated maximum model length is 131392. The KV cache gets what is left after the model, its activations, CUDA graphs and warmup within `gpu_memory_utilization`=0.93; increase it (with the extensible KV cache it defaults to 1.0) or decrease `max_model_len` or `max_num_seqs`. CUDA graphs take less with fewer or smaller capture sizes in the compilation config. Decreasing `max_model_len` also reduces what is needed. See https://docs.vllm.ai/en/latest/configuration/conserving_memory/ for more details.
+llm-1  | Traceback (most recent call last):
+llm-1  |   File "/usr/lib/python3.14/multiprocessing/process.py", line 320, in _bootstrap
+llm-1  |     self.run()
+llm-1  |     ~~~~~~~~^^
+llm-1  |   File "/usr/lib/python3.14/multiprocessing/process.py", line 108, in run
+llm-1  |     self._target(*self._args, **self._kwargs)
+llm-1  |     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/core.py", line 1775, in run_engine_core
+llm-1  |     raise e
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/core.py", line 1742, in run_engine_core
+llm-1  |     engine_core = EngineCoreProc(*args, engine_index=dp_rank, **kwargs)
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+llm-1  |     return func(*args, **kwargs)
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/core.py", line 1406, in __init__
+llm-1  |     super().__init__(
+llm-1  |     ~~~~~~~~~~~~~~~~^
+llm-1  |         vllm_config,
+llm-1  |         ^^^^^^^^^^^^
+llm-1  |     ...<3 lines>...
+llm-1  |         internal_dp_balancing,
+llm-1  |         ^^^^^^^^^^^^^^^^^^^^^^
+llm-1  |     )
+llm-1  |     ^
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/core.py", line 178, in __init__
+llm-1  |     kv_cache_config = self._initialize_kv_caches(vllm_config)
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+llm-1  |     return func(*args, **kwargs)
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/core.py", line 396, in _initialize_kv_caches
+llm-1  |     num_blocks = finalize_extensible_kv_cache(
+llm-1  |         vllm_config,
+llm-1  |     ...<2 lines>...
+llm-1  |         compilation_times,
+llm-1  |     )
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/core/kv_cache_planning.py", line 1784, in finalize_extensible_kv_cache
+llm-1  |     shrink_kv_cache_configs(
+llm-1  |     ~~~~~~~~~~~~~~~~~~~~~~~^
+llm-1  |         vllm_config, kv_cache_configs + [scheduler_kv_cache_config], num_blocks
+llm-1  |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+llm-1  |     )
+llm-1  |     ^
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/core/kv_cache_planning.py", line 1733, in shrink_kv_cache_configs
+llm-1  |     _check_enough_kv_cache_memory(
+llm-1  |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+llm-1  |         (num_blocks - 1)
+llm-1  |         ^^^^^^^^^^^^^^^^
+llm-1  |     ...<8 lines>...
+llm-1  |         _more_kv_cache_memory_hint(vllm_config, after_warmup=True),
+llm-1  |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+llm-1  |     )
+llm-1  |     ^
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/core/kv_cache_planning.py", line 123, in _check_enough_kv_cache_memory
+llm-1  |     raise ValueError(
+llm-1  |     ...<7 lines>...
+llm-1  |     )
+llm-1  | ValueError: To serve at least one request with the model's max seq len (250000), (6.09 GiB KV cache is needed, which is larger than the available KV cache memory (4.93 GiB). Based on the available memory, the estimated maximum model length is 131392. The KV cache gets what is left after the model, its activations, CUDA graphs and warmup within `gpu_memory_utilization`=0.93; increase it (with the extensible KV cache it defaults to 1.0) or decrease `max_model_len` or `max_num_seqs`. CUDA graphs take less with fewer or smaller capture sizes in the compilation config. Decreasing `max_model_len` also reduces what is needed. See https://docs.vllm.ai/en/latest/configuration/conserving_memory/ for more details.
+llm-1  | (APIServer pid=63) INFO 11-21 18:03:04 [utils.py:659] [shutdown] Process manager: send sigterm to process EngineCore
+llm-1  | Traceback (most recent call last):
+llm-1  |   File "/usr/local/bin/vllm", line 10, in <module>
+llm-1  |     sys.exit(main())
+llm-1  |              ~~~~^^
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/entrypoints/cli/main.py", line 117, in main
+llm-1  |     args.dispatch_function(args)
+llm-1  |     ~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/entrypoints/cli/serve.py", line 156, in cmd
+llm-1  |     uvloop.run(run_server(args))
+llm-1  |     ~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/uvloop/__init__.py", line 96, in run
+llm-1  |     return __asyncio.run(
+llm-1  |            ~~~~~~~~~~~~~^
+llm-1  |         wrapper(),
+llm-1  |         ^^^^^^^^^^
+llm-1  |     ...<2 lines>...
+llm-1  |         **run_kwargs
+llm-1  |         ^^^^^^^^^^^^
+llm-1  |     )
+llm-1  |     ^
+llm-1  |   File "/usr/lib/python3.14/asyncio/runners.py", line 205, in run
+llm-1  |     return runner.run(main)
+llm-1  |            ~~~~~~~~~~^^^^^^
+llm-1  |   File "/usr/lib/python3.14/asyncio/runners.py", line 128, in run
+llm-1  |     return self._loop.run_until_complete(task)
+llm-1  |            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+llm-1  |   File "uvloop/loop.pyx", line 1515, in uvloop.loop.Loop.run_until_complete
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/uvloop/__init__.py", line 48, in wrapper
+llm-1  |     return await main
+llm-1  |            ^^^^^^^^^^
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/entrypoints/launchers/api_server/entry.py", line 176, in run_server
+llm-1  |     await run_server_worker(listen_address, sock, args, **uvicorn_kwargs)
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/entrypoints/launchers/api_server/entry.py", line 190, in run_server_worker
+llm-1  |     async with build_async_engine_client(
+llm-1  |                ~~~~~~~~~~~~~~~~~~~~~~~~~^
+llm-1  |         args,
+llm-1  |         ^^^^^
+llm-1  |         client_config=client_config,
+llm-1  |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+llm-1  |     ) as engine_client:
+llm-1  |     ^
+llm-1  |   File "/usr/lib/python3.14/contextlib.py", line 214, in __aenter__
+llm-1  |     return await anext(self.gen)
+llm-1  |            ^^^^^^^^^^^^^^^^^^^^^
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/entrypoints/launchers/api_server/entry.py", line 60, in build_async_engine_client
+llm-1  |     async with build_async_engine_client_from_engine_args(
+llm-1  |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+llm-1  |         engine_args,
+llm-1  |         ^^^^^^^^^^^^
+llm-1  |         usage_context=usage_context,
+llm-1  |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+llm-1  |         client_config=client_config,
+llm-1  |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+llm-1  |     ) as engine:
+llm-1  |     ^
+llm-1  |   File "/usr/lib/python3.14/contextlib.py", line 214, in __aenter__
+llm-1  |     return await anext(self.gen)
+llm-1  |            ^^^^^^^^^^^^^^^^^^^^^
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/entrypoints/launchers/api_server/entry.py", line 94, in build_async_engine_client_from_engine_args
+llm-1  |     async_llm = AsyncLLM.from_vllm_config(
+llm-1  |         vllm_config=vllm_config,
+llm-1  |     ...<6 lines>...
+llm-1  |         client_index=client_index,
+llm-1  |     )
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/async_llm.py", line 265, in from_vllm_config
+llm-1  |     return cls(
+llm-1  |         vllm_config=vllm_config,
+llm-1  |     ...<9 lines>...
+llm-1  |         client_index=client_index,
+llm-1  |     )
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/async_llm.py", line 194, in __init__
+llm-1  |     self.engine_core = EngineCoreClient.make_async_mp_client(
+llm-1  |                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+llm-1  |         vllm_config=vllm_config,
+llm-1  |         ^^^^^^^^^^^^^^^^^^^^^^^^
+llm-1  |     ...<5 lines>...
+llm-1  |         renderer=renderer,
+llm-1  |         ^^^^^^^^^^^^^^^^^^
+llm-1  |     )
+llm-1  |     ^
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+llm-1  |     return func(*args, **kwargs)
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/core_client.py", line 183, in make_async_mp_client
+llm-1  |     return AsyncMPClient(
+llm-1  |         *client_args,
+llm-1  |         renderer=renderer,
+llm-1  |     )
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+llm-1  |     return func(*args, **kwargs)
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/core_client.py", line 1198, in __init__
+llm-1  |     super().__init__(
+llm-1  |     ~~~~~~~~~~~~~~~~^
+llm-1  |         asyncio_mode=True,
+llm-1  |         ^^^^^^^^^^^^^^^^^^
+llm-1  |     ...<4 lines>...
+llm-1  |         renderer=renderer,
+llm-1  |         ^^^^^^^^^^^^^^^^^^
+llm-1  |     )
+llm-1  |     ^
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/core_client.py", line 731, in __init__
+llm-1  |     with launch_core_engines(
+llm-1  |          ~~~~~~~~~~~~~~~~~~~^
+llm-1  |         vllm_config, executor_class, log_stats, addresses
+llm-1  |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+llm-1  |     ) as engine_launch:
+llm-1  |     ^
+llm-1  |   File "/usr/lib/python3.14/contextlib.py", line 148, in __exit__
+llm-1  |     next(self.gen)
+llm-1  |     ~~~~^^^^^^^^^^
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/utils.py", line 1409, in launch_core_engines
+llm-1  |     wait_for_engine_startup(
+llm-1  |     ~~~~~~~~~~~~~~~~~~~~~~~^
+llm-1  |         handshake_socket,
+llm-1  |         ^^^^^^^^^^^^^^^^^
+llm-1  |     ...<4 lines>...
+llm-1  |         launch,
+llm-1  |         ^^^^^^^
+llm-1  |     )
+llm-1  |     ^
+llm-1  |   File "/usr/local/lib/python3.14/dist-packages/vllm/v1/engine/utils.py", line 1493, in wait_for_engine_startup
+llm-1  |     raise RuntimeError(
+llm-1  |     ...<8 lines>...
+llm-1  |     )
+llm-1  | RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}
+llm-1  | [sm80] reshape_and_cache_flash -> Triton stand-in
+llm-1  | (APIServer pid=63) INFO 11-21 18:03:31 [startup.py:38] 
+llm-1  | (APIServer pid=63) INFO 11-21 18:03:31 [startup.py:38]        █     █     █▄   ▄█
+llm-1  | (APIServer pid=63) INFO 11-21 18:03:31 [startup.py:38]  ▄▄ ▄█ █     █     █ ▀▄▀ █  version 0.1.dev25855+g7cb5dae22
+llm-1  | (APIServer pid=63) INFO 11-21 18:03:31 [startup.py:38]   █▄█▀ █     █     █     █  model   /model
+llm-1  | (APIServer pid=63) INFO 11-21 18:03:31 [startup.py:38]    ▀▀  ▀▀▀▀▀ ▀▀▀▀▀ ▀     ▀
+llm-1  | (APIServer pid=63) INFO 11-21 18:03:31 [startup.py:38] 
+llm-1  | (APIServer pid=63) INFO 11-21 18:03:31 [startup.py:96] non-default args: {'model_tag': '/model', 'enable_auto_tool_choice': True, 'tool_call_parser': 'inkling', 'host': '0.0.0.0', 'model': '/model', 'max_model_len': 250000, 'served_model_name': ['inkling-2-mini'], 'reasoning_parser': 'inkling', 'tensor_parallel_size': 2, 'disable_custom_all_reduce': True, 'gpu_memory_utilization': 0.93, 'limit_mm_per_prompt': {'image': 1, 'video': 0}, 'max_num_batched_tokens': 2048, 'max_num_seqs': 2, 'async_scheduling': True, 'speculative_config': {'method': 'dspark', 'num_speculative_tokens': 4, 'draft_sample_method': 'probabilistic'}, 'compilation_config': {'mode': <CompilationMode.NONE: 0>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': [], 'ir_enable_torch_wrap': None, 'splitting_ops': None, 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_token_budget': 5120, 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'cudagraph_decoder_replay': True, 'decoder_replay_cudagraph_capture_sizes': [], 'decoder_replay_trim_threshold': 768, 'compile_sizes': None, 'compile_ranges_endpoints': None, 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_DECODE_ONLY: (2, 0)>, 'use_breakable_cudagraph': None, 'cudagraph_num_of_warmups': 0, 'cudagraph_capture_sizes': None, 'prefill_cudagraph_capture_token_sizes': [], 'max_prefill_cudagraph_capture_tokens': None, 'decode_cudagraph_capture_request_sizes': [1, 2], 'max_decode_cudagraph_capture_requests': None, 'max_decode_cudagraph_capture_tokens': 10, 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': None, 'pass_config': {}, 'max_cudagraph_capture_size': None, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': None, 'static_all_moe_layers': []}, 'kernel_config': KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=[], rotary_embedding=[], rotary_embedding_query_only=[]), enable_flashinfer_autotune=None, enable_flashinfer_mm_encoder_autotune=False, enable_rocm_segmented_attn_autotune=False, enable_rocm_aiter_gemm_warmup=False, enable_cutedsl_warmup=True, enable_jit_warmup=False, monokernel=False, moe_backend='auto', step5_attention_backend='native', sparse_indexer_topk_backend='auto', flashinfer_sparse_mla_kernel='auto', linear_backend='auto', linear_backend_per_quant=None, rdna_hybrid_w4a16_prefill_dequant='disable', b12x_moe_uncompressed_scales=False)}
+llm-1  | (APIServer pid=63) INFO 11-21 18:03:31 [model.py:768] Resolved architecture: Inkling2LoopForConditionalGeneration
+llm-1  | (APIServer pid=63) INFO 11-21 18:03:31 [model.py:818] Defaulting to tokenizer_mode='inkling' for Inkling2LoopForConditionalGeneration
+llm-1  | (APIServer pid=63) INFO 11-21 18:03:31 [model.py:2318] Using max model len 250000
+llm-1  | (APIServer pid=63) INFO 11-21 18:03:33 [model.py:768] Resolved architecture: Inkling2DSparkModel
+llm-1  | (APIServer pid=63) INFO 11-21 18:03:33 [model.py:2318] Using max model len 1048576
+llm-1  | (APIServer pid=63) INFO 11-21 18:03:33 [speculative.py:1622] Overriding draft model max model len from 1048576 to 250000
+llm-1  | (APIServer pid=63) WARNING 11-21 18:03:33 [arg_utils.py:2871] ir_op_priority (--ir-op-priority) is deprecated because vLLM IR is being removed. It will be removed in v0.34.0.
+llm-1  | (APIServer pid=63) WARNING 11-21 18:03:33 [vllm.py:1890] TORCH_COMPILE_DISABLE is set, disabling torch.compile. This is equivalent to setting -cc.mode=none
+llm-1  | (APIServer pid=63) INFO 11-21 18:03:33 [vllm.py:928] Auto-enabling VLLM_USE_BREAKABLE_CUDAGRAPH=1. Set VLLM_USE_BREAKABLE_CUDAGRAPH=0 to opt out.
+llm-1  | (APIServer pid=63) INFO 11-21 18:03:33 [kernel.py:568] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native', 'vllm_c'], fused_add_rms_norm=['native', 'vllm_c'], gelu_and_mul_sparse=['triton', 'native'], rotary_embedding=['vllm_c', 'native'], rotary_embedding_query_only=['vllm_c', 'native'])
+llm-1  | (APIServer pid=63) WARNING 11-21 18:03:33 [vllm.py:2484] max_num_scheduled_tokens is set to 2048 based on the speculative decoding settings. This may lead to suboptimal performance. Consider increasing max_num_batched_tokens to accommodate the additional draft token slots, or decrease num_speculative_tokens.
+llm-1  | (APIServer pid=63) INFO 11-21 18:03:34 [compilation.py:429] Enabled custom fusions: norm_quant, act_quant
+llm-1  | (APIServer pid=63) WARNING 11-21 18:03:37 [encoder_cache_manager.py:378] Raising encoder_cache_size from 2048 to 2704 tokens so one image item fits.
+llm-1  | (APIServer pid=63) INFO 11-21 18:03:37 [numa_utils.py:575] Automatic NUMA binding unavailable on this host; starting unbound. Enable debug logging for the skip reason.
+llm-1  | (APIServer pid=63) INFO 11-21 18:03:37 [base.py:307] Multi-modal warmup completed in 0.035s

@@ -1,0 +1,2 @@
+llm-1  | (Worker_TP0 pid=281) INFO 11-21 18:12:03 [extensible_kv_cache.py:693] Memory after warmup: 8.86 GiB free, 0.0 GiB committed to the KV cache, 2.43 GiB kept for transient activations (1.95 GiB allocated at peak, 2.43 GiB of torch reservation growth); 7936 KV cache blocks (4.96 GiB) fit within the requested 18.2 GiB. Torch may reserve up to 13.65 GiB.
+llm-1  | (EngineCore pid=181) INFO 11-21 18:12:03 [kv_cache_utils.py:1134] GPU KV cache size: 287,328 tokens, Maximum concurrency for 250,000 tokens per request: 1.15x

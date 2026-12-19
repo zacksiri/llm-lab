@@ -19,7 +19,7 @@ loopback API on port **6003**. This is an evaluation profile, not a replacement 
 The cached GPTQ checkpoint is ~19.5 GiB on disk including vision and the MTP head. The official BF16
 checkpoint is ~51.7 GiB on disk and cannot fit fully on the pair. Official FP8 (~28.7 GiB)
 is a possible comparison, but Ampere lacks native FP8 tensor math and the bigger weights leave less
-context headroom. The existing `~/llm/compose.qwen.yaml` is a separate llama.cpp GGUF setup;
+context headroom. The host's earlier llama.cpp GGUF setup (see [`notes/llama-cpp-builds`](../../notes/llama-cpp-builds/)) is separate;
 its split, quantization and throughput do not transfer to vLLM.
 
 ## Start during a maintenance window
