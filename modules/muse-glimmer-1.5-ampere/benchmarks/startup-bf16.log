@@ -1,0 +1,7 @@
+(Worker_TP1 pid=435) INFO 12-19 09:19:33 [model_runner.py:462] Model loading took 9.66 GiB memory and 23.916503 seconds
+(Worker_TP0 pid=434) INFO 12-19 09:19:33 [model_runner.py:462] Model loading took 9.66 GiB memory and 23.917480 seconds
+(Worker_TP0 pid=434) INFO 12-19 09:21:13 [gpu_worker.py:862] Available KV cache memory: 7.75 GiB
+(Worker_TP0 pid=434) INFO 12-19 09:21:59 [model_runner.py:1248] Graph capturing finished in 2 secs, took 0.18 GiB
+(Worker_TP1 pid=435) INFO 12-19 09:21:59 [model_runner.py:1248] Graph capturing finished in 2 secs, took 0.18 GiB
+(EngineCore pid=334) INFO 12-19 09:22:01 [kv_cache_utils.py:1218] GPU KV cache size: 926,843 tokens, Maximum concurrency for 262,144 tokens per request: 3.54x
+(EngineCore pid=334) INFO 12-19 09:22:01 [core.py:445] init engine (profile, create kv cache, warmup model) took 147.48 s (compilation: 78.54 s)

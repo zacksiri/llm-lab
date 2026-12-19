@@ -1,0 +1,95 @@
+name: glimmer15-vllm
+
+# Muse Glimmer 1.5 30B (Meta NVFP4 ModelOpt checkpoint) with its DFlash-2 drafter on the NVLink
+# A4500 pair. On SM86 every quantized layer runs weight-only through Marlin (NVFP4 W4A16, MXFP8
+# vision). Target: two concurrent 262,144-token requests on a BF16 KV cache.
+
+x-vllm: &vllm /usr/local/lib/python3.14/dist-packages/vllm
+
+services:
+  glimmer:
+    # Same amd64 manifest as the `qwen4` tag that llm.service runs (vLLM 0.1.dev26393+gf247de72b,
+    # PyTorch 2.14.0+cu132). The overlays below only fit this build.
+    image: vllm/vllm-openai:qwen4@sha256:5db74326d369be645e368454e81e0fd46e5bc0b383996254838bd776ebcd88ae
+    init: true
+    ipc: host
+    devices:
+      - "nvidia.com/gpu=${GLIMMER_GPU_0:-1}"
+      - "nvidia.com/gpu=${GLIMMER_GPU_1:-2}"
+    ports:
+      - "127.0.0.1:${GLIMMER_HOST_PORT:-6005}:8000"
+    environment:
+      CUDA_DEVICE_ORDER: PCI_BUS_ID
+      NCCL_P2P_LEVEL: NVL
+      NCCL_IB_DISABLE: "1"
+      HF_HUB_OFFLINE: "1"
+      TRANSFORMERS_OFFLINE: "1"
+      VLLM_NO_USAGE_STATS: "1"
+    volumes:
+      # Parent HF cache: snapshot files are relative links into its shared blobs/.
+      - type: bind
+        source: "${GLIMMER_HF_HUB:-/tank/backups/llm-models/hub}"
+        target: /hf-hub
+        read_only: true
+        bind:
+          create_host_path: false
+      # vLLM PR #75696 (head 9a768a0) model file + 3 backported processor helpers.
+      - type: bind
+        source: ./overlay/muse_glimmer.py
+        target: /usr/local/lib/python3.14/dist-packages/vllm/model_executor/models/muse_glimmer.py
+        read_only: true
+      # Caches the Muse parser setup per (config, tokenizer); stock rebuilds it for every
+      # chat request (~1 s of serialized API-server CPU).
+      - type: bind
+        source: ./overlay/streaming_parser_engine.py
+        target: /usr/local/lib/python3.14/dist-packages/vllm/parser/engine/streaming_parser_engine.py
+        read_only: true
+      # Prompt-logprob workspace 1024 -> 128 rows (202K vocab); smaller activation reserve.
+      - type: bind
+        source: ./overlay/prompt_logprob.py
+        target: /usr/local/lib/python3.14/dist-packages/vllm/v1/worker/gpu/sample/prompt_logprob.py
+        read_only: true
+      - kernel-cache:/root/.cache
+    entrypoint: ["vllm", "serve"]
+    command:
+      - "/hf-hub/models--meta-models--Muse-Glimmer-1.5-30B-NVFP4/snapshots/${GLIMMER_MODEL_REVISION:-10be8b0abc62ea899ac715f7d9ad29517b203604}"
+      - --served-model-name
+      - muse-glimmer-1.5-30b
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8000"
+      - --tensor-parallel-size
+      - "2"
+      - "${GLIMMER_CUSTOM_AR_FLAG:---disable-custom-all-reduce}"
+      - --max-model-len
+      - "${GLIMMER_MAX_MODEL_LEN:-262144}"
+      - --gpu-memory-utilization
+      - "${GLIMMER_GPU_MEMORY_UTILIZATION:-0.94}"
+      # BF16 KV + FA2: fastest long prefill on SM86. Only the 13 global layers grow with
+      # context (~6.5 KiB/token/GPU), so two 262K requests need ~3.25 GiB/GPU.
+      - --kv-cache-dtype
+      - "${GLIMMER_KV_CACHE_DTYPE:-auto}"
+      - --attention-backend
+      - "${GLIMMER_ATTENTION_BACKEND:-FLASH_ATTN}"
+      - --max-num-seqs
+      - "${GLIMMER_MAX_NUM_SEQS:-2}"
+      - --max-num-batched-tokens
+      - "${GLIMMER_PREFILL_CHUNK:-4096}"
+      - "${GLIMMER_VISION_FLAG:---no-language-model-only}"
+      - --limit-mm-per-prompt
+      - '{"image":1,"video":0}'
+      - --reasoning-parser
+      - muse
+      - --enable-auto-tool-choice
+      - --tool-call-parser
+      - muse
+      # DFlash-2 block drafter: block_size 16, so 15 draft tokens is the trained width.
+      - --speculative-config
+      - '{"method":"dflash","model":"/hf-hub/models--meta-models--Muse-Glimmer-1.5-30B-NVFP4-assistant/snapshots/${GLIMMER_DRAFT_REVISION:-29586efd3008f8df8f0c6fd573ec283e3cd85e43}","num_speculative_tokens":${GLIMMER_SPEC_K:-15}}'
+      # Verification batches are slots x (1 + K) = up to 32 tokens.
+      - --compilation-config
+      - '{"cudagraph_capture_sizes":${GLIMMER_CUDAGRAPH_SIZES:-[1,2,4,8,16,32]}}'
+
+volumes:
+  kernel-cache:

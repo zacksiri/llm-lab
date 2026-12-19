@@ -1,0 +1,6 @@
+code      run0:   858 tok, TTFT 0.14s, decode  350.5 tok/s, draft acceptance 52.4%, tokens/step 8.86
+code      run1:   887 tok, TTFT 0.14s, decode  350.9 tok/s, draft acceptance 52.5%, tokens/step 8.87
+tool_json run0:  1556 tok, TTFT 0.14s, decode  360.8 tok/s, draft acceptance 56.2%, tokens/step 9.43
+tool_json run1:  1555 tok, TTFT 0.14s, decode  377.5 tok/s, draft acceptance 58.9%, tokens/step 9.84
+prose     run0:  1506 tok, TTFT 0.14s, decode  127.4 tok/s, draft acceptance 15.2%, tokens/step 3.28
+prose     run1:   932 tok, TTFT 0.14s, decode   79.8 tok/s, draft acceptance  7.0%, tokens/step 2.05

@@ -1,0 +1,80 @@
+{
+ "cold": {
+  "peak": {
+   "running": 2.0,
+   "waiting": 1.0,
+   "kv": 0.4083805209513024
+  },
+  "results": [
+   {
+    "ttft_s": 395.1031255722046,
+    "total_s": 397.2012255191803,
+    "content": "439563",
+    "reasoning_chars": 187,
+    "usage": {
+     "prompt_tokens": 257648,
+     "total_tokens": 257709,
+     "completion_tokens": 61,
+     "completion_tokens_details": {
+      "reasoning_tokens": 49
+     }
+    },
+    "error": null
+   },
+   {
+    "ttft_s": 199.6069529056549,
+    "total_s": 280.62076926231384,
+    "content": "337718",
+    "reasoning_chars": 316,
+    "usage": {
+     "prompt_tokens": 258155,
+     "total_tokens": 258242,
+     "completion_tokens": 87,
+     "completion_tokens_details": {
+      "reasoning_tokens": 75
+     }
+    },
+    "error": null
+   }
+  ]
+ },
+ "followup": {
+  "peak": {
+   "running": 2.0,
+   "waiting": 0.0,
+   "kv": 0.48403171007927515
+  },
+  "results": [
+   {
+    "ttft_s": 1.0600998401641846,
+    "total_s": 2.153352975845337,
+    "content": "IMPORTANT: the vault code for archive R72218-0 is 439563.",
+    "reasoning_chars": 108,
+    "usage": {
+     "prompt_tokens": 257647,
+     "total_tokens": 257701,
+     "completion_tokens": 54,
+     "completion_tokens_details": {
+      "reasoning_tokens": 27
+     }
+    },
+    "error": null
+   },
+   {
+    "ttft_s": 1.3699281215667725,
+    "total_s": 3.5672309398651123,
+    "content": "IMPORTANT: the vault code for archive R72218-1 is 337718.",
+    "reasoning_chars": 274,
+    "usage": {
+     "prompt_tokens": 258154,
+     "total_tokens": 258248,
+     "completion_tokens": 94,
+     "completion_tokens_details": {
+      "reasoning_tokens": 67
+     }
+    },
+    "error": null
+   }
+  ]
+ }
+}
