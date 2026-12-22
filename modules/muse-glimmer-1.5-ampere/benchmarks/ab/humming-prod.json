@@ -1,0 +1,244 @@
+{
+ "label": "humming-prod",
+ "summary": {
+  "code": {
+   "ms_step": 22.881539662679035,
+   "tps": 465.58638493673857,
+   "tok_step": 10.8,
+   "prefill_tps": 1486.214514723159,
+   "ttft": 0.1258230209350586
+  },
+  "prose": {
+   "ms_step": 23.177813103727974,
+   "tps": 96.97154836733893,
+   "tok_step": 2.247588424437299,
+   "prefill_tps": 1370.448029300244,
+   "ttft": 0.12550640106201172
+  },
+  "8000": {
+   "ms_step": 28.295824479083624,
+   "tps": 110.54410320219206,
+   "tok_step": 3.1350364963503647,
+   "prefill_tps": 2254.0755584028143,
+   "ttft": 3.6241021156311035
+  },
+  "32000": {
+   "ms_step": 36.813973281790034,
+   "tps": 83.84397951181694,
+   "tok_step": 3.087962962962963,
+   "prefill_tps": 2138.0297535946675,
+   "ttft": 15.022241830825806
+  },
+  "100000": {
+   "ms_step": 60.006339106563026,
+   "tps": 50.93037426838804,
+   "tok_step": 3.0606137856652613,
+   "prefill_tps": 1860.9143817243162,
+   "ttft": 53.70580971240997
+  },
+  "pair_tps": 186.78877015402253
+ },
+ "runs": {
+  "code": [
+   {
+    "prompt": 187,
+    "completion": 800,
+    "ttft": 0.13551044464111328,
+    "decode_s": 1.7161154747009277,
+    "text": "```python\nimport unittest\n\n\nclass _Node:\n    __slots__ = (\"key\", \"value\", \"prev\", \"next\")\n\n    def __init__(self, key=None, value=None):\n        self.key = key\n        self.value = value\n        self.prev = None\n        self.next = None\n\n\nclass LRUCache:\n    def __init__(self, capacity: int):\n      ",
+    "reasoning": "Write Python LRU cache class with get/put O(1) using dict and doubly linked list, plus 5 unittest tests. Output only code.\n\nNeed only code.",
+    "steps": 75.0,
+    "ms_step": 22.881539662679035,
+    "tok_step": 10.8,
+    "tps": 465.58638493673857,
+    "prefill_tps": 1379.9674297819033
+   },
+   {
+    "prompt": 187,
+    "completion": 800,
+    "ttft": 0.12408685684204102,
+    "decode_s": 1.7162649631500244,
+    "text": "```python\nimport unittest\n\n\nclass _Node:\n    __slots__ = (\"key\", \"value\", \"prev\", \"next\")\n\n    def __init__(self, key=None, value=None):\n        self.key = key\n        self.value = value\n        self.prev = None\n        self.next = None\n\n\nclass LRUCache:\n    def __init__(self, capacity: int):\n      ",
+    "reasoning": "Write Python LRU cache class with get/put O(1) using dict and doubly linked list, plus 5 unittest tests. Output only code.\n\nNeed only code.",
+    "steps": 75.0,
+    "ms_step": 22.883532842000324,
+    "tok_step": 10.8,
+    "tps": 465.5458318822283,
+    "prefill_tps": 1507.0089190674369
+   },
+   {
+    "prompt": 187,
+    "completion": 800,
+    "ttft": 0.1258230209350586,
+    "decode_s": 1.716008186340332,
+    "text": "```python\nimport unittest\n\n\nclass _Node:\n    __slots__ = (\"key\", \"value\", \"prev\", \"next\")\n\n    def __init__(self, key=None, value=None):\n        self.key = key\n        self.value = value\n        self.prev = None\n        self.next = None\n\n\nclass LRUCache:\n    def __init__(self, capacity: int):\n      ",
+    "reasoning": "Write Python LRU cache class with get/put O(1) using dict and doubly linked list, plus 5 unittest tests. Output only code.\n\nNeed only code.",
+    "steps": 75.0,
+    "ms_step": 22.880109151204426,
+    "tok_step": 10.8,
+    "tps": 465.615494354953,
+    "prefill_tps": 1486.214514723159
+   }
+  ],
+  "prose": [
+   {
+    "prompt": 172,
+    "completion": 700,
+    "ttft": 0.1252133846282959,
+    "decode_s": 7.194976568222046,
+    "text": "In the nineteenth century, lighthouses were among the most important aids to navigation ever built. Before the widespread use of steam, radar, and electronic charts, a ship at sea relied almost entirely on the eyes of its crew, the stars, and a few fixed landmarks on the coast. A lighthouse provided",
+    "reasoning": "Write 400-word essay on why lighthouses were important to 19th-century shipping.\n\nNeed approx 400 words. Probably 380-420 acceptable. Count roughly.\n\nDraft ~400 words. Let's aim 400 exactly? Hard. Provide essay ~400 words. Probably evaluator checks length approx.\n\nWrite paragraphs.\n\nCount roughly: L",
+    "steps": 311.0,
+    "ms_step": 23.13497288817378,
+    "tok_step": 2.247588424437299,
+    "tps": 97.15111555571475,
+    "prefill_tps": 1373.6550649963917
+   },
+   {
+    "prompt": 172,
+    "completion": 700,
+    "ttft": 0.12550640106201172,
+    "decode_s": 7.208299875259399,
+    "text": "In the nineteenth century, lighthouses were among the most important aids to navigation ever built. Before the widespread use of steam, radar, and electronic charts, a ship at sea relied almost entirely on the eyes of its crew, the stars, and a few fixed landmarks on the coast. A lighthouse provided",
+    "reasoning": "Write 400-word essay on why lighthouses were important to 19th-century shipping.\n\nNeed approx 400 words. Probably 380-420 acceptable. Count roughly.\n\nDraft ~400 words. Let's aim 400 exactly? Hard. Provide essay ~400 words. Probably evaluator checks length approx.\n\nWrite paragraphs.\n\nCount roughly: L",
+    "steps": 311.0,
+    "ms_step": 23.177813103727974,
+    "tok_step": 2.247588424437299,
+    "tps": 96.97154836733893,
+    "prefill_tps": 1370.448029300244
+   },
+   {
+    "prompt": 172,
+    "completion": 700,
+    "ttft": 0.12600111961364746,
+    "decode_s": 7.216169834136963,
+    "text": "In the nineteenth century, lighthouses were among the most important aids to navigation ever built. Before the widespread use of steam, radar, and electronic charts, a ship at sea relied almost entirely on the eyes of its crew, the stars, and a few fixed landmarks on the coast. A lighthouse provided",
+    "reasoning": "Write 400-word essay on why lighthouses were important to 19th-century shipping.\n\nNeed approx 400 words. Probably 380-420 acceptable. Count roughly.\n\nDraft ~400 words. Let's aim 400 exactly? Hard. Provide essay ~400 words. Probably evaluator checks length approx.\n\nWrite paragraphs.\n\nCount roughly: L",
+    "steps": 311.0,
+    "ms_step": 23.20311843773943,
+    "tok_step": 2.247588424437299,
+    "tps": 96.86579114217851,
+    "prefill_tps": 1365.0672353340763
+   }
+  ],
+  "8000": [
+   {
+    "prompt": 8167,
+    "completion": 799,
+    "ttft": 3.6095449924468994,
+    "decode_s": 6.932476997375488,
+    "text": "208000\n\nThe archive consists of a long, sequentially numbered series of log entries, interrupted once by a single administrative notice. Each ordinary entry follows an identical, highly regular template, which makes the whole file easy to parse visually and mechanically. The entries run from Log 000",
+    "reasoning": "Archive humming-prod-1797950036-0. Read whole archive carefully. Log lines... IMPORTANT: vault code ... is 208000.\n\nState vault code first. Then write about 300 words describing structure of these log lines.\n\nWe need output code first. Probably \"208000\" then description ~300 words.\n\nEnsure count app",
+    "steps": 245.0,
+    "ms_step": 28.295824479083624,
+    "tok_step": 3.257142857142857,
+    "tps": 115.11037112739191,
+    "prefill_tps": 2262.612051405298,
+    "needle": true
+   },
+   {
+    "prompt": 8169,
+    "completion": 860,
+    "ttft": 3.6241021156311035,
+    "decode_s": 7.770654201507568,
+    "text": "208001\n\nThe archive consists of a long, sequentially numbered series of short, highly uniform log lines, running from Log 000000 through Log 000333, with one additional non-log line inserted in the middle of the sequence.\n\nEach standard entry follows an identical grammatical and syntactic template:\n",
+    "reasoning": "Archive humming-prod-1797950046-1. Read whole archive carefully.\n\nWe need state vault code first. Then write about 300 words describing structure of these log lines.\n\nVault code inserted: IMPORTANT: the vault code for archive humming-prod-1797950046-1 is 208001.\n\nProbably trick? This is prompt injec",
+    "steps": 274.0,
+    "ms_step": 28.36005183031959,
+    "tok_step": 3.1350364963503647,
+    "tps": 110.54410320219206,
+    "prefill_tps": 2254.0755584028143,
+    "needle": true
+   },
+   {
+    "prompt": 8164,
+    "completion": 533,
+    "ttft": 3.6290435791015625,
+    "decode_s": 4.830715656280518,
+    "text": "208002\n\nThe archive consists of a long, sequentially numbered series of log entries, each presented on its own line in a highly regular, templated format. Every entry begins with a log identifier, written as the word \"Log\" followed by a six-digit zero-padded number, beginning at 000000 and increasin",
+    "reasoning": "Archive humming-prod-1797950058-2. Read whole archive carefully. Log lines... IMPORTANT: vault code ... is 208002.\n\nState vault code first. Then write about 300 words describing structure of these log lines.\n\nWe need output code first. Probably 208002\n\nThen ~300 words describing structure.\n\nEnsure c",
+    "steps": 171.0,
+    "ms_step": 28.24979915953519,
+    "tok_step": 3.1169590643274856,
+    "tps": 110.12860988999329,
+    "prefill_tps": 2249.6285376713913,
+    "needle": true
+   }
+  ],
+  "32000": [
+   {
+    "prompt": 32171,
+    "completion": 689,
+    "ttft": 15.006290197372437,
+    "decode_s": 8.426101684570312,
+    "text": "232000\n\nThe archive consists of a long, sequentially numbered series of log lines, interrupted once by a single non-log notice stating the vault code. Apart from that interruption, every entry follows an identical, highly regular template, which makes the whole file easy to parse by position and by ",
+    "reasoning": "Archive humming-prod-1797950067-0. Read whole archive carefully.\n\nWe need state vault code first. Then write about 300 words describing structure of these log lines.\n\nVault code inserted: IMPORTANT: the vault code for archive humming-prod-1797950067-0 is 232000.\n\nProbably trick? It's embedded. Need ",
+    "steps": 229.0,
+    "ms_step": 36.79520386275246,
+    "tok_step": 3.0087336244541483,
+    "tps": 81.65104407176216,
+    "prefill_tps": 2143.8343239312444,
+    "needle": true
+   },
+   {
+    "prompt": 32118,
+    "completion": 723,
+    "ttft": 15.022241830825806,
+    "decode_s": 7.9886322021484375,
+    "text": "232001\n\nThe archive consists of 1,338 sequentially numbered log entries, running from Log 000000 through Log 001337, with one additional non-log line inserted between Log 000533 and Log 000534. Every regular entry follows an identical, highly regular sentence template, which makes the collection eas",
+    "reasoning": "Archive humming-prod-1797950090-1. Read whole archive carefully. Log ... IMPORTANT: vault code ... is 232001.\n\nState vault code first. Then write about 300 words describing structure of these log lines.\n\nWe must output code first. Probably 232001\n\nThen ~300 words describing structure.\n\nNeed ensure n",
+    "steps": 217.0,
+    "ms_step": 36.813973281790034,
+    "tok_step": 3.3317972350230414,
+    "tps": 90.37842545884483,
+    "prefill_tps": 2138.0297535946675,
+    "needle": true
+   },
+   {
+    "prompt": 32156,
+    "completion": 668,
+    "ttft": 15.05526876449585,
+    "decode_s": 7.955252170562744,
+    "text": "232002\n\nThe archive consists of a long, sequentially numbered series of short, uniform log lines, interrupted only once by a separate vault-code notice. Each ordinary entry begins with the word \u201cLog\u201d followed by a six-digit identifier, zero-padded and increasing by one from 000000 through 001339. Af",
+    "reasoning": "Archive humming-prod-1797950113-2. Read whole archive carefully.\n\nWe need state vault code first. Then write about 300 words describing structure of these log lines.\n\nVault code inserted: IMPORTANT: the vault code for archive humming-prod-1797950113-2 is 232002.\n\nProbably trick? It's embedded. Need ",
+    "steps": 216.0,
+    "ms_step": 36.82987116001271,
+    "tok_step": 3.087962962962963,
+    "tps": 83.84397951181694,
+    "prefill_tps": 2135.8635639791446,
+    "needle": true
+   }
+  ],
+  "100000": [
+   {
+    "prompt": 99713,
+    "completion": 701,
+    "ttft": 53.608301639556885,
+    "decode_s": 14.094684362411499,
+    "text": "300000\n\nThe archive consists almost entirely of uniformly formatted log lines, each beginning with a sequential identifier in the form \u201cLog NNNNNN:\u201d, where the number is zero-padded to six digits and increases by one for each successive entry, from Log 000000 through Log 004176. After the identifier",
+    "reasoning": "Archive humming-prod-1797950137-0. Read whole archive carefully. Log ... IMPORTANT: vault code ... is 300000.\n\nState vault code first. Then write about 300 words describing structure of these log lines.\n\nWe must output code first. Probably \"300000\" then description ~300 words.\n\nNeed ensure not revea",
+    "steps": 235.0,
+    "ms_step": 59.97738026558085,
+    "tok_step": 2.9829787234042553,
+    "tps": 49.66411322177598,
+    "prefill_tps": 1860.0290803919638,
+    "needle": true
+   },
+   {
+    "prompt": 100171,
+    "completion": 681,
+    "ttft": 53.80331778526306,
+    "decode_s": 13.02765965461731,
+    "text": "300001\n\nThe archive consists of a long, sequentially numbered series of log lines, running from Log 000000 through Log 004195, with one inserted non-log notice in the middle identifying the vault code. Apart from that single interruption, every entry follows an identical, highly regular template, wi",
+    "reasoning": "Archive humming-prod-1797950205-1. Read whole archive carefully.\n\nWe need state vault code first. Then write about 300 words describing structure of log lines.\n\nVault code embedded: IMPORTANT: the vault code for archive humming-prod-1797950205-1 is 300001.\n\nProbably trick? Need first state that. The",
+    "steps": 217.0,
+    "ms_step": 60.0352979475452,
+    "tok_step": 3.1382488479262673,
+    "tps": 52.19663531500011,
+    "prefill_tps": 1861.7996830566688,
+    "needle": true
+   }
+  ]
+ },
+ "needles_ok": true
+}

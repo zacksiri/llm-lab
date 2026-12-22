@@ -1,0 +1,16 @@
+built R50280-0: 257819 tokens, needle at 33%
+built R50280-1: 257987 tokens, needle at 67%
+
+== 2 x ~258000 cold, concurrent: wall 363.6s, peak running 2, peak waiting 1, peak KV usage 41.1%, preemptions +0, prefix-cache hits +0 of +516140 queried
+  req 0: prompt 257986 tok, completion 41, TTFT 362.5 s, total 363.6 s, needle FOUND
+         answer: '439563'
+  req 1: prompt 258154 tok, completion 86, TTFT 183.9 s, total 253.9 s, needle FOUND
+         answer: '337718'
+
+== follow-up (same archives, new question): wall 4.1s, peak running 2, peak waiting 0, peak KV usage 49.1%, preemptions +0, prefix-cache hits +515840 of +516138 queried
+  req 0: prompt 257985 tok, completion 106, TTFT 1.6 s, total 4.1 s, needle FOUND
+         answer: 'IMPORTANT: the vault code for archive R50280-0 is 439563.'
+  req 1: prompt 258153 tok, completion 54, TTFT 1.1 s, total 2.4 s, needle FOUND
+         answer: 'IMPORTANT: the vault code for archive R50280-1 is 337718.'
+
+RESULT: PASS (needles ok, ran concurrently: True)

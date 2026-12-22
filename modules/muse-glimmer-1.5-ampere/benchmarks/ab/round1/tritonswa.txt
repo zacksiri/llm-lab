@@ -1,0 +1,6 @@
+code       ms/step   23.5 [23.5, 23.5, 23.5]  tok/s  452.8  tok/step 10.80  prefill   1383 tok/s  TTFT 0.14s
+prose      ms/step   23.8 [23.8, 23.8, 23.9]  tok/s   96.7  tok/step  2.30  prefill   1335 tok/s  TTFT 0.13s
+8K         ms/step   29.6 [29.6, 29.6, 29.6]  tok/s  106.2  tok/step  3.14  prefill   1929 tok/s  TTFT 4.24s
+32K        ms/step   38.0 [38.0, 37.9, 38.0]  tok/s   86.4  tok/step  3.29  prefill   1832 tok/s  TTFT 17.54s
+100K       ms/step   60.7 [60.6, 60.8]  tok/s   50.7  tok/step  3.09  prefill   1623 tok/s  TTFT 61.58s
+2 streams  203 tok/s aggregate   needles ok

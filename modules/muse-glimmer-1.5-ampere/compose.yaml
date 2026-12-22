@@ -1,7 +1,7 @@
 name: glimmer15-vllm
 
 # Muse Glimmer 1.5 30B (Meta NVFP4 ModelOpt checkpoint) with its DFlash-2 drafter on the NVLink
-# A4500 pair. On SM86 every quantized layer runs weight-only through Marlin (NVFP4 W4A16, MXFP8
+# A4500 pair. On SM86 every quantized layer runs weight-only through Humming (NVFP4 W4A16, MXFP8
 # vision). Target: two concurrent 262,144-token requests on a BF16 KV cache.
 
 x-vllm: &vllm /usr/local/lib/python3.14/dist-packages/vllm
@@ -61,7 +61,13 @@ services:
       - "8000"
       - --tensor-parallel-size
       - "2"
-      - "${GLIMMER_CUSTOM_AR_FLAG:---disable-custom-all-reduce}"
+      # Direct GPU-to-GPU all-reduce over NVLink; --disable-custom-all-reduce falls back to NCCL.
+      - "${GLIMMER_CUSTOM_AR_FLAG:---no-disable-custom-all-reduce}"
+      # humming beats vLLM's own pick on SM86 (auto = Marlin); see README "Engine flag A/B".
+      - --kernel-config
+      - '{"linear_backend":"${GLIMMER_LINEAR_BACKEND:-humming}"}'
+      # usage.prompt_tokens_details.cached_tokens in every response.
+      - --enable-prompt-tokens-details
       - --max-model-len
       - "${GLIMMER_MAX_MODEL_LEN:-262144}"
       - --gpu-memory-utilization

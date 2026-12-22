@@ -6,11 +6,11 @@ with its [DFlash-2 drafter](https://huggingface.co/meta-models/Muse-Glimmer-1.5-
 on the same `vllm/vllm-openai:qwen4` image (`5db74326…`, vLLM `0.1.dev26393+gf247de72b`) that `llm.service` runs. The
 target, **two concurrent 262,144-token requests**, is met with a BF16 KV cache.
 
-On SM86 every quantized layer runs weight-only through Marlin with BF16 activations: NVFP4 for the language model,
+On SM86 every quantized layer runs weight-only through Humming kernels with BF16 activations: NVFP4 for the language model,
 `lm_head` and drafter, MXFP8 for the vision tower, and an NVFP4 row-gather for the embeddings. Meta documents W4A16 as
-the serving mode for hardware without native FP4. No released vLLM supports Glimmer 1.5 yet (v0.35.0 is the latest;
-v0.36.0rc1 is a tag without images), so the model file comes from the open draft
-[PR #75696](https://github.com/vllm-project/vllm/pull/75696).
+the serving mode for hardware without native FP4. No released vLLM supports Glimmer 1.5 yet (v0.35.0 is the latest), so
+the model file is an overlay from [PR #75696](https://github.com/vllm-project/vllm/pull/75696). That PR was merged on
+2026-12-21, so a later image should not need the model overlay.
 
 ## Why NVFP4, not INT4
 
@@ -41,11 +41,13 @@ docker compose up -d && docker compose logs -f glimmer
 ```
 
 First boot takes ~4 min (78 s of torch.compile, cached in the `kernel-cache` volume). The log should show
-`MarlinNvFp4LinearKernel` (311 layers), `MarlinMxfp8LinearKernel` (150), `ModelOptNvFp4EmbeddingMethod`,
+`HummingNvFp4LinearKernel`, `HummingMxfp8LinearKernel`, all-reduce backends `['CUSTOM', 'PYNCCL']`, `ModelOptNvFp4EmbeddingMethod`,
 `Using FlashAttention version 2`, `Model loading took 9.66 GiB` and the KV pool line. To restore:
 `docker compose down && sudo systemctl start llm.service`.
 
 ## Measured (2026-12-19, this host)
+
+Taken with the earlier defaults (Marlin kernels, NCCL all-reduce). The current defaults are faster; see the next section.
 
 | | Result |
 |---|---|
@@ -70,6 +72,34 @@ python3 tools/decode_probe.py
 
 `tools/smoke.py` passed 8/8 on this host (vision: one generated image).
 
+## Engine flag A/B (2026-12-22, this host)
+
+Greedy, one request at a time. ms/step is one draft + verify pass, so it does not move with draft acceptance.
+
+| Arm | ms/step short / 32K / 100K | Prompt tok/s 32K / 100K | TTFT 100K |
+|---|---|---|---|
+| Marlin, NCCL (old default) | 24.8 / 38.3 / 61.2 | 1,916 / 1,686 | 59.3 s |
+| Marlin, custom all-reduce | 23.6 / 37.3 / 60.1 | 1,906 / 1,682 | 59.4 s |
+| **Humming, custom all-reduce (default)** | **22.7 / 36.4 / 59.2** | **2,172 / 1,888** | **53.0 s** |
+| Marlin, custom all-reduce, Triton on sliding-window layers | 23.5 / 38.0 / 60.7 | 1,832 / 1,623 | 61.6 s |
+| Humming, custom all-reduce, Triton on sliding-window layers | 22.9 / 37.3 / 60.1 | 2,076 / 1,813 | 55.1 s |
+
+- A closing repeat of the first arm was within 1%. Humming's KV pool is 913,411 tokens (Marlin: 926,843).
+- Humming and the closing baseline each missed needles in this round. The two Humming misses spent the whole 500-token
+  budget on reasoning; the probe now allows 1,500 tokens.
+- **Validated on `llm.service` (2026-12-22)** with the new defaults: all needles found, smoke test 8/8, and logprobs over
+  9,476 tokens match Marlin + NCCL (mean NLL -0.0002, top-1 agreement 99.47%). 2 x 258K cold took 364 s (397 s before),
+  0 preemptions, peak KV 41.1%; follow-ups reused 515,840 of 516,138 tokens with first tokens in 1.1 / 1.6 s.
+- The INT8 KV fallback has not been run with Humming.
+- Not measured yet: Triton on the 13 global layers (`tritonglobal`) and 7 draft tokens (`speck7`).
+
+Raw output: [`benchmarks/ab/`](benchmarks/ab/) (`round1/` is the table, `humming-prod.*` the validation). `benchmarks/ab/production.logprobs.json` is the Marlin + NCCL
+reference for `tools/logprob_check.py`. Rerun (stops `llm.service`, always starts it again):
+
+```sh
+sudo tools/ab_session.sh                      # or name arms: tritonglobal speck7 humming
+```
+
 ## INT8 KV fallback (not needed for 2 x 262K)
 
 `compose.int8-kv.yaml` switches to vLLM's `int8_per_token_head` KV on `TRITON_ATTN`. It keeps a BF16 cache for the
@@ -93,9 +123,9 @@ tokens.
 `GLIMMER_GPU_MEMORY_UTILIZATION` (0.94), `GLIMMER_MAX_MODEL_LEN` (262144), `GLIMMER_MAX_NUM_SEQS` (2),
 `GLIMMER_PREFILL_CHUNK` (4096), `GLIMMER_SPEC_K` (15; the drafter's block is 16), `GLIMMER_CUDAGRAPH_SIZES`
 (`[1,2,4,8,16,32]` = slots x (1 + K)), `GLIMMER_KV_CACHE_DTYPE` / `GLIMMER_ATTENTION_BACKEND`, `GLIMMER_GPU_0/1`,
-`GLIMMER_HOST_PORT`, `GLIMMER_CUSTOM_AR_FLAG` (`--enable-custom-all-reduce`), `GLIMMER_VISION_FLAG` (`--language-model-only`). Defaults are in [`.env.example`](.env.example).
+`GLIMMER_HOST_PORT`, `GLIMMER_CUSTOM_AR_FLAG` (`--no-disable-custom-all-reduce`), `GLIMMER_LINEAR_BACKEND` (`humming`), `GLIMMER_VISION_FLAG` (`--language-model-only`). Defaults are in [`.env.example`](.env.example).
 
-Not yet tested: real-world images and video (video is off), custom all-reduce, more slots, lower `SPEC_K` for
+Not yet tested: real-world images and video (video is off), more slots, lower `SPEC_K` for
 prose, and the INT4 plugin as an A/B. Known quirks from the 3090 recipe apply to the model and parsers: reasoning is
 always on (`low`/`medium`/`high`/`xhigh`; default `xhigh`), reasoning counts against `max_tokens`, and strict
 `json_schema` and `tool_choice` are not enforced.

@@ -1,0 +1,17 @@
+# Engine-flag A/B arms on top of compose.yaml; tools/ab_run.sh sets the variables.
+# Later flags win over the base command (argparse keeps the last value).
+services:
+  glimmer:
+    environment:
+      AB_LINEAR_BACKEND: "${AB_LINEAR_BACKEND:-auto}"
+      # Backends for the 39 sliding-window layers and the 13 global layers.
+      AB_SWA_BACKEND: "${AB_SWA_BACKEND:-FLASH_ATTN}"
+      AB_GLOBAL_BACKEND: "${AB_GLOBAL_BACKEND:-FLASH_ATTN}"
+    entrypoint:
+      - /bin/sh
+      - -ec
+      - |
+        exec vllm serve "$$@" \
+          --kernel-config "{\"linear_backend\":\"$$AB_LINEAR_BACKEND\"}" \
+          --attention-config "{\"backend_per_kind\":{\"sliding_window\":\"$$AB_SWA_BACKEND\",\"full_attention\":\"$$AB_GLOBAL_BACKEND\"}}"
+      - glimmer-ab

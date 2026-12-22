@@ -1,0 +1,96 @@
+{
+ "cold": {
+  "peak": {
+   "running": 2.0,
+   "waiting": 1.0,
+   "kv": 0.4109400137899334
+  },
+  "results": [
+   {
+    "ttft_s": 362.5442702770233,
+    "total_s": 363.56701588630676,
+    "content": "439563",
+    "reasoning_chars": 103,
+    "usage": {
+     "prompt_tokens": 257986,
+     "total_tokens": 258027,
+     "completion_tokens": 41,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "created_cache_tokens": 257792
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 29
+     }
+    },
+    "error": null
+   },
+   {
+    "ttft_s": 183.88111090660095,
+    "total_s": 253.91179966926575,
+    "content": "337718",
+    "reasoning_chars": 315,
+    "usage": {
+     "prompt_tokens": 258154,
+     "total_tokens": 258240,
+     "completion_tokens": 86,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "created_cache_tokens": 258048
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 74
+     }
+    },
+    "error": null
+   }
+  ]
+ },
+ "followup": {
+  "peak": {
+   "running": 2.0,
+   "waiting": 0.0,
+   "kv": 0.4913812916570903
+  },
+  "results": [
+   {
+    "ttft_s": 1.5975682735443115,
+    "total_s": 4.065601825714111,
+    "content": "IMPORTANT: the vault code for archive R50280-0 is 439563.",
+    "reasoning_chars": 318,
+    "usage": {
+     "prompt_tokens": 257985,
+     "total_tokens": 258091,
+     "completion_tokens": 106,
+     "prompt_tokens_details": {
+      "cached_tokens": 257792,
+      "created_cache_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 79
+     }
+    },
+    "error": null
+   },
+   {
+    "ttft_s": 1.144317626953125,
+    "total_s": 2.3581631183624268,
+    "content": "IMPORTANT: the vault code for archive R50280-1 is 337718.",
+    "reasoning_chars": 104,
+    "usage": {
+     "prompt_tokens": 258153,
+     "total_tokens": 258207,
+     "completion_tokens": 54,
+     "prompt_tokens_details": {
+      "cached_tokens": 258048,
+      "created_cache_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 27
+     }
+    },
+    "error": null
+   }
+  ]
+ }
+}

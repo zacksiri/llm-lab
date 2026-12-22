@@ -1,0 +1,230 @@
+{
+ "label": "customar",
+ "summary": {
+  "code": {
+   "ms_step": 23.618806203206383,
+   "tps": 451.0529974155546,
+   "tok_step": 10.8,
+   "prefill_tps": 1384.112178163658,
+   "ttft": 0.13510465621948242
+  },
+  "prose": {
+   "ms_step": 23.870270029246377,
+   "tps": 93.58138583700021,
+   "tok_step": 2.2338129496402876,
+   "prefill_tps": 1345.9107738862594,
+   "ttft": 0.12779450416564941
+  },
+  "8000": {
+   "ms_step": 28.857572658641917,
+   "tps": 115.85992169305268,
+   "tok_step": 3.3959731543624163,
+   "prefill_tps": 2008.8398916830884,
+   "ttft": 4.066526174545288
+  },
+  "32000": {
+   "ms_step": 37.30102452364835,
+   "tps": 81.07665842596616,
+   "tok_step": 3.0424242424242425,
+   "prefill_tps": 1906.4675253153898,
+   "ttft": 16.846864461898804
+  },
+  "100000": {
+   "ms_step": 60.07362645382188,
+   "tps": 50.05404915158223,
+   "tok_step": 3.031437180092206,
+   "prefill_tps": 1682.310383101004,
+   "ttft": 59.40760278701782
+  },
+  "pair_tps": 194.72038664447064
+ },
+ "runs": {
+  "code": [
+   {
+    "prompt": 187,
+    "completion": 800,
+    "ttft": 0.1334972381591797,
+    "decode_s": 1.77095365524292,
+    "text": "```python\nimport unittest\n\n\nclass _Node:\n    __slots__ = (\"key\", \"value\", \"prev\", \"next\")\n\n    def __init__(self, key=None, value=None):\n        self.key = key\n        self.value = value\n        self.prev = None\n        self.next = None\n\n\nclass LRUCache:\n    def __init__(self, capacity: int):\n      ",
+    "steps": 75.0,
+    "ms_step": 23.61271540323893,
+    "tok_step": 10.8,
+    "tps": 451.1693446265831,
+    "prefill_tps": 1400.7780428912288
+   },
+   {
+    "prompt": 187,
+    "completion": 800,
+    "ttft": 0.13510465621948242,
+    "decode_s": 1.7714104652404785,
+    "text": "```python\nimport unittest\n\n\nclass _Node:\n    __slots__ = (\"key\", \"value\", \"prev\", \"next\")\n\n    def __init__(self, key=None, value=None):\n        self.key = key\n        self.value = value\n        self.prev = None\n        self.next = None\n\n\nclass LRUCache:\n    def __init__(self, capacity: int):\n      ",
+    "steps": 75.0,
+    "ms_step": 23.618806203206383,
+    "tok_step": 10.8,
+    "tps": 451.0529974155546,
+    "prefill_tps": 1384.112178163658
+   },
+   {
+    "prompt": 187,
+    "completion": 800,
+    "ttft": 0.13653779029846191,
+    "decode_s": 1.7735896110534668,
+    "text": "```python\nimport unittest\n\n\nclass _Node:\n    __slots__ = (\"key\", \"value\", \"prev\", \"next\")\n\n    def __init__(self, key=None, value=None):\n        self.key = key\n        self.value = value\n        self.prev = None\n        self.next = None\n\n\nclass LRUCache:\n    def __init__(self, capacity: int):\n      ",
+    "steps": 75.0,
+    "ms_step": 23.64786148071289,
+    "tok_step": 10.8,
+    "tps": 450.4988048082975,
+    "prefill_tps": 1369.5841978343965
+   }
+  ],
+  "prose": [
+   {
+    "prompt": 172,
+    "completion": 622,
+    "ttft": 0.12758731842041016,
+    "decode_s": 6.624358415603638,
+    "text": "In the nineteenth century, lighthouses were among the most important aids to navigation ever built. Before the widespread use of steam, radar, and electronic charts, a ship at sea relied almost entirely on the eyes of its crew, the stars, and a few fixed landmarks on the coast. A lighthouse provided",
+    "steps": 278.0,
+    "ms_step": 23.82862739425769,
+    "tok_step": 2.2338129496402876,
+    "tps": 93.74492758985355,
+    "prefill_tps": 1348.096363568412
+   },
+   {
+    "prompt": 172,
+    "completion": 622,
+    "ttft": 0.12779450416564941,
+    "decode_s": 6.635935068130493,
+    "text": "In the nineteenth century, lighthouses were among the most important aids to navigation ever built. Before the widespread use of steam, radar, and electronic charts, a ship at sea relied almost entirely on the eyes of its crew, the stars, and a few fixed landmarks on the coast. A lighthouse provided",
+    "steps": 278.0,
+    "ms_step": 23.870270029246377,
+    "tok_step": 2.2338129496402876,
+    "tps": 93.58138583700021,
+    "prefill_tps": 1345.9107738862594
+   },
+   {
+    "prompt": 172,
+    "completion": 622,
+    "ttft": 0.1281747817993164,
+    "decode_s": 6.646568059921265,
+    "text": "In the nineteenth century, lighthouses were among the most important aids to navigation ever built. Before the widespread use of steam, radar, and electronic charts, a ship at sea relied almost entirely on the eyes of its crew, the stars, and a few fixed landmarks on the coast. A lighthouse provided",
+    "steps": 278.0,
+    "ms_step": 23.908518201155626,
+    "tok_step": 2.2338129496402876,
+    "tps": 93.4316769799776,
+    "prefill_tps": 1341.9176345414096
+   }
+  ],
+  "8000": [
+   {
+    "prompt": 8167,
+    "completion": 500,
+    "ttft": 4.058057546615601,
+    "decode_s": 4.409717082977295,
+    "text": "208000\n\nThe archive consists almost entirely of short, highly regular log lines, each presented on its own line and numbered sequentially from Log 000000 through Log 000332. Every ordinary entry follows the same grammatical template, with only the descriptive words and numbers changing from one line",
+    "steps": 153.0,
+    "ms_step": 28.821680280897354,
+    "tok_step": 3.2745098039215685,
+    "tps": 113.15918699779527,
+    "prefill_tps": 2012.5392274959818,
+    "needle": true
+   },
+   {
+    "prompt": 8169,
+    "completion": 500,
+    "ttft": 4.066526174545288,
+    "decode_s": 4.270920753479004,
+    "text": "208001\n\nThe archive consists of a long, sequentially numbered series of short log entries, interrupted once by a single administrative notice. Each ordinary entry follows an identical grammatical template, with only the descriptive words and numbers changing from line to line. The entry begins with ",
+    "steps": 148.0,
+    "ms_step": 28.857572658641917,
+    "tok_step": 3.445945945945946,
+    "tps": 116.83663284867201,
+    "prefill_tps": 2008.8398916830884,
+    "needle": true
+   },
+   {
+    "prompt": 8164,
+    "completion": 500,
+    "ttft": 4.0705718994140625,
+    "decode_s": 4.306925058364868,
+    "text": "208002\n\nThe archive consists of a long, uniformly formatted sequence of individual log lines, each presented on its own line and following an identical syntactic template from beginning to end. Every entry begins with the literal word \u201cLog\u201d followed by a zero-padded, six-digit sequential identifier,",
+    "steps": 149.0,
+    "ms_step": 28.905537304462204,
+    "tok_step": 3.3959731543624163,
+    "tps": 115.85992169305268,
+    "prefill_tps": 2005.6149852494104,
+    "needle": true
+   }
+  ],
+  "32000": [
+   {
+    "prompt": 32171,
+    "completion": 500,
+    "ttft": 16.836666345596313,
+    "decode_s": 6.1546690464019775,
+    "text": "232000\n\nThe archive consists almost entirely of uniformly formatted log lines, each beginning with a sequential identifier in the form \u201cLog 000000:\u201d, followed by a single declarative sentence describing one reported observation. The numbering proceeds consecutively from Log 000000 through Log 001341",
+    "steps": 165.0,
+    "ms_step": 37.30102452364835,
+    "tok_step": 3.0424242424242425,
+    "tps": 81.07665842596616,
+    "prefill_tps": 1910.7701809636699,
+    "needle": true
+   },
+   {
+    "prompt": 32118,
+    "completion": 500,
+    "ttft": 16.846864461898804,
+    "decode_s": 5.29392671585083,
+    "text": "232001\n\nThe archive consists almost entirely of uniformly formatted log lines, numbered sequentially from Log 000000 through Log 001337, with a single non-log interruption inserted between Log 000533 and Log 000534. Each ordinary entry follows the same sentence template, with only the descriptive wo",
+    "steps": 142.0,
+    "ms_step": 37.281174055287536,
+    "tok_step": 3.5211267605633805,
+    "tps": 94.25895498438189,
+    "prefill_tps": 1906.4675253153898,
+    "needle": true
+   },
+   {
+    "prompt": 32156,
+    "completion": 500,
+    "ttft": 16.91265869140625,
+    "decode_s": 6.237590312957764,
+    "text": "232002\n\nThe archive consists of a long, sequentially numbered series of log entries, each presented on its own line in an identical, highly regular template. Every entry begins with the word \u201cLog\u201d followed by a zero-padded six-digit identifier, a colon, and then a single declarative sentence describ",
+    "steps": 167.0,
+    "ms_step": 37.35084019735188,
+    "tok_step": 2.9880239520958085,
+    "tps": 79.99884169426676,
+    "prefill_tps": 1901.2977549378015,
+    "needle": true
+   }
+  ],
+  "100000": [
+   {
+    "prompt": 99713,
+    "completion": 500,
+    "ttft": 59.26480269432068,
+    "decode_s": 10.136492490768433,
+    "text": "300000\n\nThe archive consists almost entirely of uniformly formatted log lines, with a single inserted notice breaking the pattern. Each regular entry begins with the literal word \u201cLog\u201d, followed by a zero-padded six-digit sequential identifier, a colon, and a single declarative sentence. The identif",
+    "steps": 169.0,
+    "ms_step": 59.97924550750552,
+    "tok_step": 2.9585798816568047,
+    "tps": 49.2280737596809,
+    "prefill_tps": 1682.4994848005367,
+    "needle": true
+   },
+   {
+    "prompt": 100171,
+    "completion": 500,
+    "ttft": 59.550402879714966,
+    "decode_s": 9.807385206222534,
+    "text": "300001\n\nThe archive consists of a long, sequentially numbered series of log lines, from Log 000000 through Log 004195, with a single non-log announcement inserted between Log 001679 and Log 001680. Apart from that interruption, every entry follows an identical grammatical and structural template, di",
+    "steps": 163.0,
+    "ms_step": 60.168007400138244,
+    "tok_step": 3.104294478527607,
+    "tps": 50.88002454348355,
+    "prefill_tps": 1682.1212814014712,
+    "needle": true
+   }
+  ]
+ },
+ "needles_ok": true
+}
