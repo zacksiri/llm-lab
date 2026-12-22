@@ -1,0 +1,96 @@
+{
+ "cold": {
+  "peak": {
+   "running": 2.0,
+   "waiting": 1.0,
+   "kv": 0.3339462192599403
+  },
+  "results": [
+   {
+    "ttft_s": 623.7650401592255,
+    "total_s": 627.2278475761414,
+    "content": "439563",
+    "reasoning_chars": 269,
+    "usage": {
+     "prompt_tokens": 258156,
+     "total_tokens": 258233,
+     "completion_tokens": 77,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "created_cache_tokens": 258048
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 65
+     }
+    },
+    "error": null
+   },
+   {
+    "ttft_s": 314.7690894603729,
+    "total_s": 333.9011754989624,
+    "content": "337718",
+    "reasoning_chars": 110,
+    "usage": {
+     "prompt_tokens": 258157,
+     "total_tokens": 258198,
+     "completion_tokens": 41,
+     "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "created_cache_tokens": 258048
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 29
+     }
+    },
+    "error": null
+   }
+  ]
+ },
+ "followup": {
+  "peak": {
+   "running": 2.0,
+   "waiting": 0.0,
+   "kv": 0.4918409561020455
+  },
+  "results": [
+   {
+    "ttft_s": 1.7310295104980469,
+    "total_s": 3.4881808757781982,
+    "content": "IMPORTANT: the vault code for archive R68582-0 is 439563.",
+    "reasoning_chars": 169,
+    "usage": {
+     "prompt_tokens": 258155,
+     "total_tokens": 258223,
+     "completion_tokens": 68,
+     "prompt_tokens_details": {
+      "cached_tokens": 258048,
+      "created_cache_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 41
+     }
+    },
+    "error": null
+   },
+   {
+    "ttft_s": 1.2627909183502197,
+    "total_s": 3.307265520095825,
+    "content": "IMPORTANT: the vault code for archive R68582-1 is 337718.",
+    "reasoning_chars": 142,
+    "usage": {
+     "prompt_tokens": 258156,
+     "total_tokens": 258217,
+     "completion_tokens": 61,
+     "prompt_tokens_details": {
+      "cached_tokens": 258048,
+      "created_cache_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 34
+     }
+    },
+    "error": null
+   }
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+built R68582-0: 257989 tokens, needle at 33%
+built R68582-1: 257990 tokens, needle at 67%
+
+== 2 x ~258000 cold, concurrent: wall 627.3s, peak running 2, peak waiting 1, peak KV usage 33.4%, preemptions +0, prefix-cache hits +0 of +516313 queried
+  req 0: prompt 258156 tok, completion 77, TTFT 623.8 s, total 627.2 s, needle FOUND
+         answer: '439563'
+  req 1: prompt 258157 tok, completion 41, TTFT 314.8 s, total 333.9 s, needle FOUND
+         answer: '337718'
+
+== follow-up (same archives, new question): wall 3.5s, peak running 2, peak waiting 0, peak KV usage 49.2%, preemptions +0, prefix-cache hits +516096 of +516311 queried
+  req 0: prompt 258155 tok, completion 68, TTFT 1.7 s, total 3.5 s, needle FOUND
+         answer: 'IMPORTANT: the vault code for archive R68582-0 is 439563.'
+  req 1: prompt 258156 tok, completion 61, TTFT 1.3 s, total 3.3 s, needle FOUND
+         answer: 'IMPORTANT: the vault code for archive R68582-1 is 337718.'
+
+RESULT: PASS (needles ok, ran concurrently: True)

@@ -1,0 +1,692 @@
+glimmer-1  | Found duplicate keys --kernel-config
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:32:32 [startup.py:38] 
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:32:32 [startup.py:38]        █     █     █▄   ▄█
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:32:32 [startup.py:38]  ▄▄ ▄█ █     █     █ ▀▄▀ █  version 0.1.dev26393+gf247de72b
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:32:32 [startup.py:38]   █▄█▀ █     █     █     █  model   /hf-hub/models--meta-models--Muse-Glimmer-1.5-30B-NVFP4/snapshots/10be8b0abc62ea899ac715f7d9ad29517b203604
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:32:32 [startup.py:38]    ▀▀  ▀▀▀▀▀ ▀▀▀▀▀ ▀     ▀
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:32:32 [startup.py:38] 
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:32:32 [startup.py:96] non-default args: {'model_tag': '/hf-hub/models--meta-models--Muse-Glimmer-1.5-30B-NVFP4/snapshots/10be8b0abc62ea899ac715f7d9ad29517b203604', 'enable_auto_tool_choice': True, 'tool_call_parser': 'muse', 'enable_prompt_tokens_details': True, 'host': '0.0.0.0', 'model': '/hf-hub/models--meta-models--Muse-Glimmer-1.5-30B-NVFP4/snapshots/10be8b0abc62ea899ac715f7d9ad29517b203604', 'max_model_len': 262144, 'served_model_name': ['muse-glimmer-1.5-30b'], 'attention_backend': 'FLASH_ATTN', 'reasoning_parser': 'muse', 'tensor_parallel_size': 2, 'gpu_memory_utilization': 0.94, 'limit_mm_per_prompt': {'image': 8, 'video': 0}, 'max_num_batched_tokens': 4096, 'max_num_seqs': 2, 'speculative_config': {'method': 'dflash', 'model': '/hf-hub/models--meta-models--Muse-Glimmer-1.5-30B-NVFP4-assistant/snapshots/29586efd3008f8df8f0c6fd573ec283e3cd85e43', 'num_speculative_tokens': 15}, 'compilation_config': {'mode': None, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': [], 'ir_enable_torch_wrap': None, 'splitting_ops': None, 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_token_budget': 5120, 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'cudagraph_decoder_replay': True, 'decoder_replay_cudagraph_capture_sizes': [], 'decoder_replay_trim_threshold': 768, 'compile_sizes': None, 'compile_ranges_endpoints': None, 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': None, 'use_breakable_cudagraph': None, 'cudagraph_num_of_warmups': 0, 'cudagraph_capture_sizes': [1, 2, 4, 8, 16, 32], 'prefill_cudagraph_capture_token_sizes': None, 'max_prefill_cudagraph_capture_tokens': None, 'decode_cudagraph_capture_request_sizes': None, 'max_decode_cudagraph_capture_requests': None, 'max_decode_cudagraph_capture_tokens': None, 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': None, 'pass_config': {}, 'max_cudagraph_capture_size': None, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': None, 'static_all_moe_layers': []}, 'attention_config': AttentionConfig(backend=None, minimax_m3_msa_decode_backend='cutlass', backend_per_kind={'sliding_window': <AttentionBackendEnum.FLASH_ATTN: 'vllm.v1.attention.backends.flash_attn.FlashAttentionBackend'>, 'full_attention': <AttentionBackendEnum.TRITON_ATTN: 'vllm.v1.attention.backends.triton_attn.TritonAttentionBackend'>}, flash_attn_version=None, flash_attn_max_num_splits_for_cuda_graph=32, tokenspeed_mla_min_split_kv=1, tq_max_kv_splits_for_cuda_graph=32, use_trtllm_attention=None, disable_flashinfer_q_quantization=False, mla_prefill_backend=None, use_prefill_query_quantization=False, trtllm_ragged_backend='trtllm-gen', indexer_kv_dtype='auto', indexer_decode_cp=False, indexer_sparse_logits=None, indexer_logits_dtype='auto', sparse_mla_shard_q=True, sparse_mla_shard_q_min_tokens=1024, minimax_m3_indexer_cp=False, hisparse_config=None, use_non_causal=False, sparse_mla_force_mqa=False, sparse_mla_prefill_workspace_factor=None, flex_attn_block_m=None, flex_attn_block_n=None, flex_attn_q_block_size=None, flex_attn_kv_block_size=None), 'kernel_config': KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=[], fused_add_rms_norm=[], gelu_and_mul_sparse=[], rotary_embedding=[], rotary_embedding_query_only=[]), enable_flashinfer_autotune=None, enable_flashinfer_mm_encoder_autotune=False, enable_rocm_segmented_attn_autotune=False, enable_rocm_aiter_gemm_warmup=False, enable_cutedsl_warmup=True, enable_jit_warmup=True, monokernel=False, moe_backend='auto', step5_attention_backend='native', sparse_indexer_topk_backend='auto', flashinfer_sparse_mla_kernel='auto', linear_backend='humming', linear_backend_per_quant=None, rdna_hybrid_w4a16_prefill_dequant='disable', b12x_moe_uncompressed_scales=False)}
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:32:33 [model.py:789] Resolved architecture: MuseGlimmerForConditionalGeneration
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:32:33 [model.py:2407] Using max model len 262144
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:32:36 [model.py:789] Resolved architecture: DFlash2DraftModel
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:32:36 [model.py:2407] Using max model len 1048576
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:32:36 [speculative.py:1628] Overriding draft model max model len from 1048576 to 262144
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:32:36 [scheduler.py:394] Chunked prefill is enabled with max_num_batched_tokens=4096.
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:32:36 [kernel.py:573] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'], rotary_embedding=['native'], rotary_embedding_query_only=['native'])
+glimmer-1  | (APIServer pid=63) WARNING 12-22 19:32:36 [vllm.py:2478] max_num_scheduled_tokens is set to 4096 based on the speculative decoding settings. This may lead to suboptimal performance. Consider increasing max_num_batched_tokens to accommodate the additional draft token slots, or decrease num_speculative_tokens.
+glimmer-1  | (APIServer pid=63) WARNING 12-22 19:32:36 [vllm.py:2781] cudagraph_capture_sizes and max_cudagraph_capture_size are deprecated. Set the token counts of prefill CUDA graphs with prefill_cudagraph_capture_token_sizes or max_prefill_cudagraph_capture_tokens, and the request counts of decode CUDA graphs with decode_cudagraph_capture_request_sizes or max_decode_cudagraph_capture_requests.
+glimmer-1  | (APIServer pid=63) WARNING 12-22 19:32:36 [vllm.py:2329] Auto-initialization of reasoning token IDs failed. Please check whether your reasoning parser has implemented the `reasoning_start_str` and `reasoning_end_str`.
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:32:36 [compilation.py:446] Enabled custom fusions: act_quant
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:32:52 [numa_utils.py:575] Automatic NUMA binding unavailable on this host; starting unbound. Enable debug logging for the skip reason.
+glimmer-1  | (EngineCore pid=182) INFO 12-22 19:33:03 [core.py:156] Initializing a V1 LLM engine (v0.1.dev26393+gf247de72b) with config: model='/hf-hub/models--meta-models--Muse-Glimmer-1.5-30B-NVFP4/snapshots/10be8b0abc62ea899ac715f7d9ad29517b203604', speculative_config=SpeculativeConfig(method='dflash', model='/hf-hub/models--meta-models--Muse-Glimmer-1.5-30B-NVFP4-assistant/snapshots/29586efd3008f8df8f0c6fd573ec283e3cd85e43', num_spec_tokens=15), tokenizer='/hf-hub/models--meta-models--Muse-Glimmer-1.5-30B-NVFP4/snapshots/10be8b0abc62ea899ac715f7d9ad29517b203604', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=262144, download_dir=None, load_format=auto, tensor_parallel_size=2, pipeline_parallel_size=1, data_parallel_size=1, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=False, quantization=modelopt_mixed, quantization_config=None, enforce_eager=False, aux_output_config=AuxOutputConfig(enable_return_routed_experts=False, max_bytes=None), kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='muse', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, per_request_spec_decode_metrics='none', kv_cache_metrics=False, kv_cache_metrics_sample=0.01, custom_histogram_buckets=None, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False, jit_monitor_mode='warn', jit_monitor_verbose=False), seed=0, served_model_name=muse-glimmer-1.5-30b, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': <CompilationMode.VLLM_COMPILE: 3>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['none'], 'ir_enable_torch_wrap': True, 'splitting_ops': ['vllm::unified_attention_with_output', 'vllm::unified_mla_attention_with_output', 'vllm::mamba_mixer2', 'vllm::short_conv', 'vllm::zaya_cca', 'vllm::qwen4_exp_ple_short_conv', 'vllm::qwen4_exp_qsa_with_output', 'vllm::qwen4_exp_qsa_prepare_with_output', 'vllm::linear_attention', 'vllm::qwen_gdn_attention_core', 'vllm::qwen_gdn_attention_core_fused_norm_packed', 'vllm::qwen_gdn_attention_core_fused_norm_rocm', 'vllm::gdn_attention_core_xpu', 'vllm::olmo_hybrid_gdn_full_forward', 'vllm::nemotron_shortcut_gdp', 'vllm::nemotron_shortcut_sdsa_indexer', 'vllm::sparse_attn_indexer', 'vllm::rocm_aiter_sparse_attn_indexer', 'vllm::deepseek_v4_attention', 'vllm::hpc_rope_norm_forward', 'vllm::step5_csa_attention', 'vllm::unified_kv_cache_update', 'vllm::unified_mla_kv_cache_update'], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_token_budget': 5120, 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'cudagraph_decoder_replay': True, 'decoder_replay_cudagraph_capture_sizes': [], 'decoder_replay_trim_threshold': 768, 'compile_sizes': [], 'compile_ranges_endpoints': [4096], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_AND_PIECEWISE: (2, 1)>, 'use_breakable_cudagraph': False, 'cudagraph_num_of_warmups': 1, 'cudagraph_capture_sizes': [1, 2, 4, 8, 16, 32], 'prefill_cudagraph_capture_token_sizes': [1, 2, 4, 8, 16, 32], 'max_prefill_cudagraph_capture_tokens': 32, 'decode_cudagraph_capture_request_sizes': [1, 2], 'max_decode_cudagraph_capture_requests': 2, 'max_decode_cudagraph_capture_tokens': None, 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': False, 'fuse_act_quant': True, 'fuse_attn_quant': False, 'fuse_allreduce_rms': False, 'enable_qk_norm_rope_fusion': False, 'fuse_rope_kvcache_cat_mla': False, 'fuse_act_padding': False, 'fuse_qk_norm_rope_kvcache': False}, 'max_cudagraph_capture_size': 32, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'], rotary_embedding=['native'], rotary_embedding_query_only=['native']), enable_flashinfer_autotune=True, enable_flashinfer_mm_encoder_autotune=False, enable_rocm_segmented_attn_autotune=False, enable_rocm_aiter_gemm_warmup=False, enable_cutedsl_warmup=True, enable_jit_warmup=True, monokernel=False, moe_backend='auto', step5_attention_backend='native', sparse_indexer_topk_backend='auto', flashinfer_sparse_mla_kernel='auto', linear_backend='humming', linear_backend_per_quant=None, rdna_hybrid_w4a16_prefill_dequant='disable', b12x_moe_uncompressed_scales=False)
+glimmer-1  | (EngineCore pid=182) INFO 12-22 19:33:03 [multiproc_executor.py:192] DP group leader: node_rank=0, node_rank_within_dp=0, master_addr=127.0.0.1, mq_connect_ip=172.18.0.2 (local), world_size=2, local_world_size=2
+glimmer-1  | (Worker pid=283) INFO 12-22 19:33:13 [parallel_state.py:1981] world_size=2 rank=0 local_rank=0 distributed_init_method=file:///tmp/vllm_dist_a0eb730952d64472911f7bbe8df3190c backend=nccl
+glimmer-1  | (Worker pid=284) INFO 12-22 19:33:13 [parallel_state.py:1981] world_size=2 rank=1 local_rank=1 distributed_init_method=file:///tmp/vllm_dist_a0eb730952d64472911f7bbe8df3190c backend=nccl
+glimmer-1  | (Worker pid=283) INFO 12-22 19:33:15 [pynccl.py:148] vLLM is using nccl==2.31.2
+glimmer-1  | (Worker pid=283) WARNING 12-22 19:33:15 [symm_mem.py:71] SymmMemCommunicator: Device capability 8.6 not supported, communicator is not available.
+glimmer-1  | (Worker pid=284) WARNING 12-22 19:33:15 [symm_mem.py:71] SymmMemCommunicator: Device capability 8.6 not supported, communicator is not available.
+glimmer-1  | (Worker pid=283) WARNING 12-22 19:33:15 [flashinfer_all_reduce.py:467] FlashInfer All Reduce is disabled because it is not supported for world_size=2.
+glimmer-1  | (Worker pid=284) WARNING 12-22 19:33:15 [flashinfer_all_reduce.py:467] FlashInfer All Reduce is disabled because it is not supported for world_size=2.
+glimmer-1  | (Worker pid=283) INFO 12-22 19:33:15 [cuda_communicator.py:380] Using ['CUSTOM', 'PYNCCL'] all-reduce backends (in dispatch order) for group 'tp:0' out of potential backends: ['FLASHINFER_PCIE_IPC', 'FLASHINFER', 'NCCL_SYMM_MEM', 'QUICK_REDUCE', 'AITER_CUSTOM', 'CUSTOM', 'SYMM_MEM', 'PYNCCL'].
+glimmer-1  | (Worker pid=283) INFO 12-22 19:33:15 [parallel_state.py:2465] rank 0 in world size 2 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, ETP rank 0, EP rank N/A, EPLB rank N/A
+glimmer-1  | (Worker pid=283) INFO 12-22 19:33:16 [cuda.py:240] NVIDIA Confidential Computing not detected via NVML
+glimmer-1  | (Worker pid=284) INFO 12-22 19:33:16 [cuda.py:240] NVIDIA Confidential Computing not detected via NVML
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:33:16 [model_runner.py:422] Loading model from scratch...
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:33:16 [flash_attn.py:1201] Using FlashAttention version 2
+glimmer-1  | (Worker_TP0 pid=283) WARNING 12-22 19:33:16 [quant_utils.py:388] HummingNvFp4LinearKernel runs QuantKey(u8,scale(f8e4m3fn,dynamic,GroupShape(row=1, col=16)),scale2(f32,static,per_tensor),symmetric) activations as unquantized. Set VLLM_STRICT_QUANT_SCHEME=1 to forbid this fallback.
+glimmer-1  | (Worker_TP0 pid=283) WARNING 12-22 19:33:16 [quant_utils.py:388] HummingMxfp8LinearKernel runs QuantKey(f8e4m3fn,scale(u8,dynamic,GroupShape(row=1, col=32)),symmetric) activations as unquantized. Set VLLM_STRICT_QUANT_SCHEME=1 to forbid this fallback.
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:33:17 [interfaces.py:308] Contains out of vocabulary multimodal tokens? False
+glimmer-1  | (Worker_TP1 pid=284) INFO 12-22 19:33:17 [interfaces.py:308] Contains out of vocabulary multimodal tokens? False
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:33:17 [base_loader.py:149] Initializing model took 1.155144 seconds
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:33:17 [weight_utils.py:1090] Filesystem type for checkpoints: ZFS. Checkpoint size: 16.21 GiB. Available RAM: 76.84 GiB.
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:33:17 [weight_utils.py:1113] Auto-prefetch is disabled because the filesystem (ZFS) is not a recognized network FS (NFS/Lustre). If you want to force prefetching, start vLLM with --safetensors-load-strategy=prefetch.
+glimmer-1  | Loading safetensors checkpoint shards:   0% Completed | 0/5 [00:00<?, ?it/s]
+glimmer-1  | Loading safetensors checkpoint shards:  20% Completed | 1/5 [00:00<00:02,  1.54it/s]
+glimmer-1  | Loading safetensors checkpoint shards:  40% Completed | 2/5 [00:01<00:01,  1.64it/s]
+glimmer-1  | Loading safetensors checkpoint shards:  60% Completed | 3/5 [00:01<00:01,  1.62it/s]
+glimmer-1  | Loading safetensors checkpoint shards:  80% Completed | 4/5 [00:02<00:00,  2.03it/s]
+glimmer-1  | Loading safetensors checkpoint shards: 100% Completed | 5/5 [00:02<00:00,  1.85it/s]
+glimmer-1  | Loading safetensors checkpoint shards: 100% Completed | 5/5 [00:02<00:00,  1.80it/s]
+glimmer-1  | 
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:33:20 [default_loader.py:570] Loading weights took 2.82 seconds
+glimmer-1  | (Worker_TP0 pid=283) WARNING 12-22 19:33:21 [schema.py:277] Humming runs float4e2m1 activations as unquantized. Set VLLM_STRICT_QUANT_SCHEME=1 to forbid this fallback.
+glimmer-1  | (Worker_TP0 pid=283) WARNING 12-22 19:33:21 [schema.py:277] Humming runs float8e4m3 activations as unquantized. Set VLLM_STRICT_QUANT_SCHEME=1 to forbid this fallback.
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:33:22 [utils.py:418] Backends selected for MuseGlimmerForCausalLM (/hf-hub/models--meta-models--Muse-Glimmer-1.5-30B-NVFP4/snapshots/10be8b0abc62ea899ac715f7d9ad29517b203604):
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:33:22 [utils.py:418]   layer     | count | backend                      | modules
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:33:22 [utils.py:418]   attention |    89 | FLASH_ATTN                   | model.layers.[0-50 (39)].self_attn.attn, vision_encoder.transformer.[0-49].attn.attn
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:33:22 [utils.py:418]   attention |    13 | TRITON_ATTN                  | model.layers.[3-51 (13)].self_attn.attn
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:33:22 [utils.py:418]   linear    |     1 | ModelOptNvFp4EmbeddingMethod | model.embed_tokens
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:33:22 [utils.py:418]   linear    |   311 | HummingNvFp4LinearKernel     | model.layers.[0-51].self_attn.{qkv_proj,o_proj,output_gate_proj}, model.layers.[0-51].mlp.{gate_up_proj,down_proj}, vision_encoder.transformer.[0-49].mlp.c_fc, lm_head
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:33:22 [utils.py:418]   linear    |   150 | HummingMxfp8LinearKernel     | vision_encoder.transformer.[0-49].attn.{qkv_proj,o_proj}, vision_encoder.transformer.[0-49].mlp.c_proj
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:33:22 [eagle3_utils.py:30] Using Eagle3 auxiliary layers from config: (2, 14, 26, 38, 50)
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:33:22 [kernel.py:573] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'], rotary_embedding=['native'], rotary_embedding_query_only=['native'])
+glimmer-1  | (Worker_TP0 pid=283) WARNING 12-22 19:33:22 [vllm.py:2478] max_num_scheduled_tokens is set to 4096 based on the speculative decoding settings. This may lead to suboptimal performance. Consider increasing max_num_batched_tokens to accommodate the additional draft token slots, or decrease num_speculative_tokens.
+glimmer-1  | (Worker_TP1 pid=284) INFO 12-22 19:33:23 [eagle3_utils.py:30] Using Eagle3 auxiliary layers from config: (2, 14, 26, 38, 50)
+glimmer-1  | (Worker_TP1 pid=284) INFO 12-22 19:33:23 [kernel.py:573] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'], rotary_embedding=['native'], rotary_embedding_query_only=['native'])
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:33:24 [base.py:334] Multi-modal warmup completed in 22.158s
+glimmer-1  | (Worker_TP0 pid=283) WARNING 12-22 19:33:26 [vllm.py:2329] Auto-initialization of reasoning token IDs failed. Please check whether your reasoning parser has implemented the `reasoning_start_str` and `reasoning_end_str`.
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:33:26 [compilation.py:446] Enabled custom fusions: act_quant
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:33:26 [base_loader.py:149] Initializing model took 0.285039 seconds
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:33:26 [weight_utils.py:1090] Filesystem type for checkpoints: ZFS. Checkpoint size: 1.74 GiB. Available RAM: 75.38 GiB.
+glimmer-1  | Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+glimmer-1  | Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:00<00:00, 149.39it/s]
+glimmer-1  | 
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:33:26 [default_loader.py:570] Loading weights took 0.27 seconds
+glimmer-1  | (Worker_TP0 pid=283) WARNING 12-22 19:33:26 [speculator.py:325] Draft model DFlash2Qwen3ForCausalLM does not support external multimodal embeddings. Embeddings from the target model will not be passed to the drafter; using text-only draft inputs instead.
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:33:26 [utils.py:418] Backends selected for DFlash2Qwen3ForCausalLM (/hf-hub/models--meta-models--Muse-Glimmer-1.5-30B-NVFP4-assistant/snapshots/29586efd3008f8df8f0c6fd573ec283e3cd85e43):
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:33:26 [utils.py:418]   layer     | count | backend                      | modules
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:33:26 [utils.py:418]   attention |     5 | FLASH_ATTN                   | model.layers.[0-4].self_attn.attn
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:33:26 [utils.py:418]   linear    |    22 | HummingNvFp4LinearKernel     | model.layers.[0-4].self_attn.{qkv_proj,o_proj}, model.layers.[0-4].mlp.{gate_up_proj,down_proj}, model.fc, lm_head
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:33:26 [utils.py:418]   linear    |    11 | unquantized [w=bfloat16]     | model.layers.[0-4].attention_conv.kernel_projection, model.layers.[0-4].mlp_conv.kernel_projection, model.candidate_selector.hidden_projection
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:33:26 [utils.py:418]   linear    |     1 | ModelOptNvFp4EmbeddingMethod | model.embed_tokens
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:33:26 [model_runner.py:462] Model loading took 9.66 GiB memory and 10.817778 seconds
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:33:26 [topk_topp_sampler.py:132] Using FlashInfer for top-p & top-k sampling.
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:33:26 [torch_utils.py:302] Reducing Torch threads from 18 to 1 for serving. Set OMP_NUM_THREADS in the external environment to override.
+glimmer-1  | (Worker_TP1 pid=284) INFO 12-22 19:33:27 [model_runner.py:462] Model loading took 9.66 GiB memory and 10.922649 seconds
+glimmer-1  | (EngineCore pid=182) INFO 12-22 19:33:27 [torch_utils.py:302] Reducing Torch threads from 18 to 1 for serving. Set OMP_NUM_THREADS in the external environment to override.
+glimmer-1  | (EngineCore pid=182) INFO 12-22 19:33:27 [utils.py:428] Using LBNHC KV cache layout.
+glimmer-1  | (EngineCore pid=182) WARNING 12-22 19:33:27 [kv_cache_planning.py:390] Add 8 padding layers, may waste at most 160.00% KV cache memory
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:33:34 [encoder_runner.py:133] Encoder cache will be initialized with a budget of 4096 tokens, and profiled with 1 image items of the maximum feature size.
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:33:48 [encoder_runner.py:155] Encoder cache can hold 4096 tokens of image embeddings across requests (0.05 GiB, taken from the KV cache).
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:33:49 [monitor.py:40] [backbone] Starting torch.compile
+glimmer-1  | (Worker_TP1 pid=284) INFO 12-22 19:33:49 [monitor.py:40] [backbone] Starting torch.compile
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:34:23 [backends.py:1065] [backbone] Using cache directory: /root/.cache/vllm/torch_compile_cache/e2c568acb5/rank_0_0/backbone for vLLM's torch.compile
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:34:23 [backends.py:1122] [backbone] Dynamo bytecode transform time: 34.75 s
+glimmer-1  | (Worker_TP1 pid=284) INFO 12-22 19:34:24 [backends.py:1065] [backbone] Using cache directory: /root/.cache/vllm/torch_compile_cache/e2c568acb5/rank_1_0/backbone for vLLM's torch.compile
+glimmer-1  | (Worker_TP1 pid=284) INFO 12-22 19:34:24 [backends.py:1122] [backbone] Dynamo bytecode transform time: 35.75 s
+glimmer-1  | (EngineCore pid=182) INFO 12-22 19:34:28 [shm_broadcast.py:878] No available shared memory broadcast block found in 60 seconds. This typically happens when some processes are hanging or doing some time-consuming work (e.g. compilation, weight/kv cache quantization).
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:35:02 [backends.py:378] [backbone] Compiling a graph for compile range (1, 4096) takes 37.16 s
+glimmer-1  | (Worker_TP1 pid=284) INFO 12-22 19:35:04 [backends.py:378] [backbone] Compiling a graph for compile range (1, 4096) takes 38.11 s
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:35:14 [backends.py:907] collected artifacts: 53 entries, 6 artifacts, 15452554 bytes total
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:35:14 [decorators.py:737] [backbone] saved AOT compiled function to /root/.cache/vllm/torch_compile_cache/torch_aot_compile/1ab48bb9c8d6f4c32e8c301e1b5407cb7dea649c0f152c8263f808d6b8acfe98/rank_0_0/model
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:35:14 [monitor.py:62] [backbone] torch.compile took 85.44 s in total
+glimmer-1  | (Worker_TP1 pid=284) INFO 12-22 19:35:16 [backends.py:907] collected artifacts: 53 entries, 6 artifacts, 15120054 bytes total
+glimmer-1  | (Worker_TP1 pid=284) INFO 12-22 19:35:16 [decorators.py:737] [backbone] saved AOT compiled function to /root/.cache/vllm/torch_compile_cache/torch_aot_compile/1ab48bb9c8d6f4c32e8c301e1b5407cb7dea649c0f152c8263f808d6b8acfe98/rank_1_0/model
+glimmer-1  | (Worker_TP1 pid=284) INFO 12-22 19:35:16 [monitor.py:62] [backbone] torch.compile took 87.51 s in total
+glimmer-1  | (EngineCore pid=182) INFO 12-22 19:35:28 [shm_broadcast.py:878] No available shared memory broadcast block found in 60 seconds. This typically happens when some processes are hanging or doing some time-consuming work (e.g. compilation, weight/kv cache quantization).
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:35:30 [monitor.py:91] [backbone] Initial profiling/warmup run took 15.76 s
+glimmer-1  | (Worker_TP1 pid=284) INFO 12-22 19:35:30 [monitor.py:91] [backbone] Initial profiling/warmup run took 13.69 s
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:35:36 [monitor.py:40] [dflash_head] Starting torch.compile
+glimmer-1  | (Worker_TP1 pid=284) INFO 12-22 19:35:36 [monitor.py:40] [dflash_head] Starting torch.compile
+glimmer-1  | (Worker_TP1 pid=284) INFO 12-22 19:35:40 [backends.py:1065] [dflash_head] Using cache directory: /root/.cache/vllm/torch_compile_cache/e2c568acb5/rank_1_0/dflash_head for vLLM's torch.compile
+glimmer-1  | (Worker_TP1 pid=284) INFO 12-22 19:35:40 [backends.py:1122] [dflash_head] Dynamo bytecode transform time: 3.54 s
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:35:40 [backends.py:1065] [dflash_head] Using cache directory: /root/.cache/vllm/torch_compile_cache/e2c568acb5/rank_0_0/dflash_head for vLLM's torch.compile
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:35:40 [backends.py:1122] [dflash_head] Dynamo bytecode transform time: 3.70 s
+glimmer-1  | [rank1]:W1222 19:35:42.021000 284 torch/_inductor/utils.py:1806] Not enough SMs to use max_autotune_gemm mode
+glimmer-1  | [rank0]:W1222 19:35:42.170000 283 torch/_inductor/utils.py:1806] Not enough SMs to use max_autotune_gemm mode
+glimmer-1  | (Worker_TP1 pid=284) INFO 12-22 19:35:52 [backends.py:378] [dflash_head] Compiling a graph for compile range (1, 4096) takes 11.55 s
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:35:52 [backends.py:378] [dflash_head] Compiling a graph for compile range (1, 4096) takes 11.76 s
+glimmer-1  | (Worker_TP1 pid=284) INFO 12-22 19:35:53 [backends.py:907] collected artifacts: 6 entries, 3 artifacts, 5778933 bytes total
+glimmer-1  | (Worker_TP1 pid=284) INFO 12-22 19:35:53 [decorators.py:737] [dflash_head] saved AOT compiled function to /root/.cache/vllm/torch_compile_cache/torch_aot_compile/4492412ab47e2f6501b7dfe5774a963970860ea29f41d5ee5bb19768f7e91b00/rank_1_0/model
+glimmer-1  | (Worker_TP1 pid=284) INFO 12-22 19:35:53 [monitor.py:62] [dflash_head] torch.compile took 16.92 s in total
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:35:53 [backends.py:907] collected artifacts: 6 entries, 3 artifacts, 5853706 bytes total
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:35:54 [decorators.py:737] [dflash_head] saved AOT compiled function to /root/.cache/vllm/torch_compile_cache/torch_aot_compile/4492412ab47e2f6501b7dfe5774a963970860ea29f41d5ee5bb19768f7e91b00/rank_0_0/model
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:35:54 [monitor.py:62] [dflash_head] torch.compile took 17.30 s in total
+glimmer-1  | (Worker_TP1 pid=284) INFO 12-22 19:35:54 [monitor.py:91] [dflash_head] Initial profiling/warmup run took 0.51 s
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:35:54 [monitor.py:91] [dflash_head] Initial profiling/warmup run took 0.16 s
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:35:57 [monitor.py:40] [dflash2_candidate_selector] Starting torch.compile
+glimmer-1  | (Worker_TP1 pid=284) INFO 12-22 19:35:57 [monitor.py:40] [dflash2_candidate_selector] Starting torch.compile
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:35:57 [backends.py:1065] [dflash2_candidate_selector] Using cache directory: /root/.cache/vllm/torch_compile_cache/e2c568acb5/rank_0_0/dflash2_candidate_selector for vLLM's torch.compile
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:35:57 [backends.py:1122] [dflash2_candidate_selector] Dynamo bytecode transform time: 0.15 s
+glimmer-1  | (Worker_TP1 pid=284) INFO 12-22 19:35:57 [backends.py:1065] [dflash2_candidate_selector] Using cache directory: /root/.cache/vllm/torch_compile_cache/e2c568acb5/rank_1_0/dflash2_candidate_selector for vLLM's torch.compile
+glimmer-1  | (Worker_TP1 pid=284) INFO 12-22 19:35:57 [backends.py:1122] [dflash2_candidate_selector] Dynamo bytecode transform time: 0.15 s
+glimmer-1  | (Worker_TP1 pid=284) INFO 12-22 19:35:58 [backends.py:378] [dflash2_candidate_selector] Compiling a graph for compile range (1, 4096) takes 0.16 s
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:35:58 [backends.py:378] [dflash2_candidate_selector] Compiling a graph for compile range (1, 4096) takes 0.16 s
+glimmer-1  | (Worker_TP1 pid=284) INFO 12-22 19:35:58 [backends.py:907] collected artifacts: 1 entries, 1 artifacts, 18153 bytes total
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:35:58 [backends.py:907] collected artifacts: 1 entries, 1 artifacts, 18153 bytes total
+glimmer-1  | (Worker_TP1 pid=284) INFO 12-22 19:35:58 [decorators.py:737] [dflash2_candidate_selector] saved AOT compiled function to /root/.cache/vllm/torch_compile_cache/torch_aot_compile/581528bbe4b1da6889175100cecfcf2c1a9004920885365c39a4a487c6033048/rank_1_0/model
+glimmer-1  | (Worker_TP1 pid=284) INFO 12-22 19:35:58 [monitor.py:62] [dflash2_candidate_selector] torch.compile took 0.79 s in total
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:35:58 [decorators.py:737] [dflash2_candidate_selector] saved AOT compiled function to /root/.cache/vllm/torch_compile_cache/torch_aot_compile/581528bbe4b1da6889175100cecfcf2c1a9004920885365c39a4a487c6033048/rank_0_0/model
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:35:58 [monitor.py:62] [dflash2_candidate_selector] torch.compile took 0.81 s in total
+glimmer-1  | (Worker_TP1 pid=284) INFO 12-22 19:35:58 [monitor.py:91] [dflash2_candidate_selector] Initial profiling/warmup run took 0.33 s
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:35:58 [monitor.py:91] [dflash2_candidate_selector] Initial profiling/warmup run took 0.32 s
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:36:02 [gpu_worker.py:862] Available KV cache memory: 7.66 GiB
+glimmer-1  | (EngineCore pid=182) INFO 12-22 19:36:02 [kv_cache_utils.py:908] kv cache group sizes (256, 256, 256, 256, 64)
+glimmer-1  | (EngineCore pid=182) INFO 12-22 19:36:02 [kv_cache_utils.py:909] kv lcm block sizes 256
+glimmer-1  | (Worker_TP1 pid=284) INFO 12-22 19:36:02 [kernel_warmup.py:298] JIT kernel warmup starting.
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:36:02 [kernel_warmup.py:298] JIT kernel warmup starting.
+glimmer-1  | JIT kernel warmup (2 compile keys):   0%|          | 0/2 [00:00<?, ?kernel/s]JIT kernel warmup (2 compile keys): 100%|██████████| 2/2 [00:34<00:00, 17.41s/kernel, _DecoratedTritonJitKernel (1 keys)]
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:36:37 [kernel_warmup.py:308] JIT kernel warmup finished in 34.93s.
+glimmer-1  | (Worker_TP1 pid=284) INFO 12-22 19:36:37 [kernel_warmup.py:308] JIT kernel warmup finished in 35.12s.
+glimmer-1  | Capturing CUDA graphs (PIECEWISE):   0%|          | 0/6 [00:00<?, ?it/s]Capturing CUDA graphs (PIECEWISE):  17%|█▋        | 1/6 [00:00<00:00,  5.59it/s]Capturing CUDA graphs (PIECEWISE):  33%|███▎      | 2/6 [00:00<00:00,  5.94it/s]Capturing CUDA graphs (PIECEWISE):  50%|█████     | 3/6 [00:00<00:00,  6.03it/s]Capturing CUDA graphs (PIECEWISE):  67%|██████▋   | 4/6 [00:00<00:00,  6.09it/s]Capturing CUDA graphs (PIECEWISE):  83%|████████▎ | 5/6 [00:00<00:00,  6.09it/s]Capturing CUDA graphs (PIECEWISE): 100%|██████████| 6/6 [00:00<00:00,  6.12it/s]Capturing CUDA graphs (PIECEWISE): 100%|██████████| 6/6 [00:00<00:00,  6.06it/s]
+glimmer-1  | Capturing CUDA graphs (FULL):   0%|          | 0/2 [00:00<?, ?it/s]Capturing CUDA graphs (FULL):  50%|█████     | 1/2 [00:00<00:00,  7.06it/s]Capturing CUDA graphs (FULL): 100%|██████████| 2/2 [00:00<00:00,  7.17it/s]Capturing CUDA graphs (FULL): 100%|██████████| 2/2 [00:00<00:00,  7.15it/s]
+glimmer-1  | (Worker_TP1 pid=284) INFO 12-22 19:36:51 [speculator.py:170] Capturing model for DFlash2 speculator...
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:36:51 [speculator.py:170] Capturing model for DFlash2 speculator...
+glimmer-1  | Capturing dflash2 CUDA graphs (FULL):   0%|          | 0/2 [00:00<?, ?it/s]Capturing dflash2 CUDA graphs (FULL): 100%|██████████| 2/2 [00:00<00:00, 36.57it/s]
+glimmer-1  | (Worker_TP1 pid=284) INFO 12-22 19:36:52 [model_runner.py:1248] Graph capturing finished in 2 secs, took 0.14 GiB
+glimmer-1  | (Worker_TP1 pid=284) INFO 12-22 19:36:52 [gpu_worker.py:1233] Free memory on device (19.12/19.57 GiB) on startup. Desired GPU memory utilization is (0.94, 18.4 GiB). Actual usage is 10.02 GiB for consumed memory (weights + non-torch), 0.71 GiB for peak activation, and 0.14 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=7915014063` (7.37 GiB) to fit into requested memory, or `--kv-cache-memory=8689598464` (8.09 GiB) to fully utilize gpu memory. Current kv cache memory in use is 7.66 GiB.
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:36:52 [model_runner.py:1248] Graph capturing finished in 2 secs, took 0.14 GiB
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:36:52 [gpu_worker.py:1233] Free memory on device (19.12/19.57 GiB) on startup. Desired GPU memory utilization is (0.94, 18.4 GiB). Actual usage is 10.02 GiB for consumed memory (weights + non-torch), 0.71 GiB for peak activation, and 0.14 GiB for CUDAGraph memory. Replace gpu_memory_utilization config with `--kv-cache-memory=7915014063` (7.37 GiB) to fit into requested memory, or `--kv-cache-memory=8689401856` (8.09 GiB) to fully utilize gpu memory. Current kv cache memory in use is 7.66 GiB.
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:36:53 [jit_monitor.py:87] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.
+glimmer-1  | (Worker_TP1 pid=284) INFO 12-22 19:36:53 [jit_monitor.py:87] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.
+glimmer-1  | (Worker_TP1 pid=284) INFO 12-22 19:36:53 [extensible_kv_cache.py:700] Memory after warmup: 8.92 GiB free, 0.03 GiB committed to the KV cache, 1.02 GiB kept for transient activations (0.71 GiB allocated at peak, 1.02 GiB of torch reservation growth); 4352 KV cache blocks (6.91 GiB) fit within the requested 18.4 GiB. Torch may reserve up to 11.64 GiB.
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:36:53 [extensible_kv_cache.py:700] Memory after warmup: 8.91 GiB free, 0.03 GiB committed to the KV cache, 1.02 GiB kept for transient activations (0.71 GiB allocated at peak, 1.02 GiB of torch reservation growth); 4352 KV cache blocks (6.91 GiB) fit within the requested 18.4 GiB. Torch may reserve up to 11.64 GiB.
+glimmer-1  | (EngineCore pid=182) INFO 12-22 19:36:53 [kv_cache_utils.py:1218] GPU KV cache size: 913,411 tokens, Maximum concurrency for 262,144 tokens per request: 3.48x
+glimmer-1  | (Worker_TP0 pid=283) INFO 12-22 19:36:53 [extensible_kv_cache.py:536] Extended KV cache to 4352 blocks (6.91 GiB).
+glimmer-1  | (Worker_TP1 pid=284) INFO 12-22 19:36:53 [extensible_kv_cache.py:536] Extended KV cache to 4352 blocks (6.91 GiB).
+glimmer-1  | (EngineCore pid=182) INFO 12-22 19:36:53 [core.py:445] init engine (profile, create kv cache, warmup model) took 206.76 s (compilation: 105.22 s)
+glimmer-1  | (EngineCore pid=182) INFO 12-22 19:37:04 [kernel.py:573] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'], rotary_embedding=['native'], rotary_embedding_query_only=['native'])
+glimmer-1  | (EngineCore pid=182) WARNING 12-22 19:37:04 [vllm.py:2478] max_num_scheduled_tokens is set to 4096 based on the speculative decoding settings. This may lead to suboptimal performance. Consider increasing max_num_batched_tokens to accommodate the additional draft token slots, or decrease num_speculative_tokens.
+glimmer-1  | (EngineCore pid=182) WARNING 12-22 19:37:04 [vllm.py:2329] Auto-initialization of reasoning token IDs failed. Please check whether your reasoning parser has implemented the `reasoning_start_str` and `reasoning_end_str`.
+glimmer-1  | (EngineCore pid=182) INFO 12-22 19:37:04 [compilation.py:446] Enabled custom fusions: act_quant
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:04 [entry.py:135] Supported tasks: ['generate']
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:05 [factories.py:109] Scale-out endpoints are disabled. Restart vllm serve with --enable-scale-out to enable them.
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:05 [parser_manager.py:36] "auto" tool choice has been enabled.
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [hf.py:762] Detected the chat template content format to be 'openai'. You can set `--chat-template-content-format` to override this.
+glimmer-1  | (APIServer pid=63) WARNING 12-22 19:37:08 [model.py:2129] Default vLLM sampling parameters have been overridden by the model's `generation_config.json`: `{'temperature': 1.0, 'top_k': 64, 'top_p': 0.95}`. If this is not intended, please relaunch vLLM instance with `--generation-config vllm`.
+glimmer-1  | (APIServer pid=63) WARNING 12-22 19:37:08 [serving.py:336] The chat template requires system-first ordering, so inline system messages in /v1/messages requests (e.g. Claude Code's per-turn reminders) are merged into the leading system prompt. Each new one changes the prompt prefix, so the rest of the conversation misses the prefix cache. Pass a --chat-template that accepts non-leading system messages to avoid this.
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [entry.py:139] Starting vLLM server on http://0.0.0.0:8000
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [launcher.py:189] Available routes are:
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [launcher.py:199] Route: /openapi.json, Methods: GET, HEAD
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [launcher.py:199] Route: /docs, Methods: GET, HEAD
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [launcher.py:199] Route: /docs/oauth2-redirect, Methods: GET, HEAD
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [launcher.py:199] Route: /redoc, Methods: GET, HEAD
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [launcher.py:199] Route: /load, Methods: GET
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [launcher.py:199] Route: /version, Methods: GET
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [launcher.py:199] Route: /kv_event_sources, Methods: GET
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [launcher.py:199] Route: /health, Methods: GET
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [launcher.py:199] Route: /health_generate, Methods: GET
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [launcher.py:199] Route: /metrics, Methods: GET
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [launcher.py:199] Route: /tokenize, Methods: POST
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [launcher.py:199] Route: /detokenize, Methods: POST
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [launcher.py:199] Route: /v1/models, Methods: GET
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [launcher.py:199] Route: /v1/systemone, Methods: POST
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [launcher.py:199] Route: /v1/decisions, Methods: POST
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [launcher.py:199] Route: /ping, Methods: GET
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [launcher.py:199] Route: /ping, Methods: POST
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [launcher.py:199] Route: /invocations, Methods: POST
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [launcher.py:199] Route: /v1/chat/completions, Methods: POST
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [launcher.py:199] Route: /v1/chat/completions/batch, Methods: POST
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [launcher.py:199] Route: /v1/responses, Methods: POST
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [launcher.py:199] Route: /v1/responses/{response_id}, Methods: GET
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [launcher.py:199] Route: /v1/responses/{response_id}/cancel, Methods: POST
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [launcher.py:199] Route: /v1/completions, Methods: POST
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [launcher.py:199] Route: /v1/messages, Methods: POST
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [launcher.py:199] Route: /v1/messages/count_tokens, Methods: POST
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [launcher.py:199] Route: /generative_scoring, Methods: POST
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [launcher.py:199] Route: /scale_elastic_ep, Methods: POST
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [launcher.py:199] Route: /is_scaling_elastic_ep, Methods: POST
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [launcher.py:199] Route: /v1/chat/completions/render, Methods: POST (disabled)
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [launcher.py:199] Route: /v1/messages/render, Methods: POST (disabled)
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [launcher.py:199] Route: /v1/completions/render, Methods: POST (disabled)
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [launcher.py:199] Route: /v1/responses/render, Methods: POST (disabled)
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [launcher.py:199] Route: /v1/chat/completions/derender, Methods: POST (disabled)
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [launcher.py:199] Route: /v1/completions/derender, Methods: POST (disabled)
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [launcher.py:199] Route: /inference/v1/generate, Methods: POST (disabled)
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:08 [launcher.py:199] Route: /inference/v1/abort_requests, Methods: POST (disabled)
+glimmer-1  | INFO:     Started server process [63]
+glimmer-1  | INFO:     Waiting for application startup.
+glimmer-1  | INFO:     Application startup complete.
+glimmer-1  | INFO:     172.18.0.1:35594 - "GET /health HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:35598 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:35606 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:35614 - "POST /tokenize HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:35618 - "POST /tokenize HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:35622 - "POST /tokenize HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:35634 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:35642 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:35650 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:19 [loggers.py:347] Engine 000: Avg prompt throughput: 459.3 tokens/s, Avg generation throughput: 83.5 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 3 reqs, GPU KV cache usage: 0.7%, Prefix cache hit rate: 0.0%
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:19 [metrics.py:136] SpecDecoding metrics: Mean acceptance length: 5.91, Accepted throughput: 69.51 tokens/s, Drafted throughput: 212.23 tokens/s, Accepted: 1017 tokens, Drafted: 3105 tokens, Verified: 3105 tokens, Per-position acceptance rate: 0.797, 0.628, 0.517, 0.440, 0.386, 0.304, 0.300, 0.266, 0.246, 0.213, 0.193, 0.179, 0.159, 0.150, 0.135, Avg Draft acceptance rate: 32.8%
+glimmer-1  | INFO:     172.18.0.1:50196 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:50212 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:50226 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:50228 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:50234 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:50242 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:50254 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:50266 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:50282 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:29 [loggers.py:347] Engine 000: Avg prompt throughput: 54.6 tokens/s, Avg generation throughput: 234.9 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 3 reqs, GPU KV cache usage: 0.7%, Prefix cache hit rate: 0.0%
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:29 [metrics.py:136] SpecDecoding metrics: Mean acceptance length: 5.71, Accepted throughput: 196.28 tokens/s, Drafted throughput: 625.43 tokens/s, Accepted: 1963 tokens, Drafted: 6255 tokens, Verified: 6255 tokens, Per-position acceptance rate: 0.760, 0.566, 0.456, 0.391, 0.350, 0.288, 0.281, 0.257, 0.240, 0.221, 0.211, 0.194, 0.175, 0.170, 0.149, Avg Draft acceptance rate: 31.4%
+glimmer-1  | INFO:     172.18.0.1:39592 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:39596 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:39610 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:39618 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:39634 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:39636 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:39 [loggers.py:347] Engine 000: Avg prompt throughput: 34.4 tokens/s, Avg generation throughput: 99.9 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 2 reqs, GPU KV cache usage: 0.4%, Prefix cache hit rate: 0.0%
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:39 [metrics.py:136] SpecDecoding metrics: Mean acceptance length: 2.37, Accepted throughput: 57.80 tokens/s, Drafted throughput: 631.46 tokens/s, Accepted: 578 tokens, Drafted: 6315 tokens, Verified: 6315 tokens, Per-position acceptance rate: 0.653, 0.333, 0.159, 0.078, 0.045, 0.024, 0.014, 0.014, 0.010, 0.010, 0.010, 0.010, 0.005, 0.005, 0.005, Avg Draft acceptance rate: 9.2%
+glimmer-1  | INFO:     172.18.0.1:55190 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:55198 - "POST /tokenize HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:55202 - "POST /tokenize HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:55208 - "POST /tokenize HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:55212 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:55216 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:49 [loggers.py:347] Engine 000: Avg prompt throughput: 816.7 tokens/s, Avg generation throughput: 62.4 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 1 reqs, GPU KV cache usage: 2.2%, Prefix cache hit rate: 0.0%
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:49 [metrics.py:136] SpecDecoding metrics: Mean acceptance length: 2.49, Accepted throughput: 37.30 tokens/s, Drafted throughput: 376.47 tokens/s, Accepted: 373 tokens, Drafted: 3765 tokens, Verified: 3765 tokens, Per-position acceptance rate: 0.653, 0.363, 0.195, 0.104, 0.064, 0.028, 0.016, 0.016, 0.012, 0.012, 0.008, 0.004, 0.004, 0.004, 0.004, Avg Draft acceptance rate: 9.9%
+glimmer-1  | INFO:     172.18.0.1:59438 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:59442 - "POST /tokenize HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:59458 - "POST /tokenize HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:59460 - "POST /tokenize HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:59474 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:59478 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:59 [loggers.py:347] Engine 000: Avg prompt throughput: 817.0 tokens/s, Avg generation throughput: 63.3 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 1 reqs, GPU KV cache usage: 2.2%, Prefix cache hit rate: 0.0%
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:37:59 [metrics.py:136] SpecDecoding metrics: Mean acceptance length: 3.04, Accepted throughput: 42.40 tokens/s, Drafted throughput: 311.99 tokens/s, Accepted: 424 tokens, Drafted: 3120 tokens, Verified: 3120 tokens, Per-position acceptance rate: 0.707, 0.452, 0.308, 0.154, 0.096, 0.062, 0.043, 0.034, 0.029, 0.029, 0.029, 0.029, 0.024, 0.024, 0.019, Avg Draft acceptance rate: 13.6%
+glimmer-1  | INFO:     172.18.0.1:56318 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:56328 - "POST /tokenize HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:56330 - "POST /tokenize HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:56344 - "POST /tokenize HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:56348 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:56350 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:38:09 [loggers.py:347] Engine 000: Avg prompt throughput: 816.4 tokens/s, Avg generation throughput: 63.0 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 1 reqs, GPU KV cache usage: 2.2%, Prefix cache hit rate: 0.0%
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:38:09 [metrics.py:136] SpecDecoding metrics: Mean acceptance length: 3.02, Accepted throughput: 42.09 tokens/s, Drafted throughput: 311.95 tokens/s, Accepted: 421 tokens, Drafted: 3120 tokens, Verified: 3120 tokens, Per-position acceptance rate: 0.688, 0.457, 0.317, 0.207, 0.111, 0.082, 0.048, 0.029, 0.029, 0.019, 0.014, 0.010, 0.010, 0.005, 0.000, Avg Draft acceptance rate: 13.5%
+glimmer-1  | INFO:     172.18.0.1:37546 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37548 - "POST /tokenize HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37562 - "POST /tokenize HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37578 - "POST /tokenize HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37588 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37604 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:38:19 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 69.3 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 1 reqs, GPU KV cache usage: 6.3%, Prefix cache hit rate: 0.0%
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:38:19 [metrics.py:136] SpecDecoding metrics: Mean acceptance length: 3.73, Accepted throughput: 50.70 tokens/s, Drafted throughput: 279.00 tokens/s, Accepted: 507 tokens, Drafted: 2790 tokens, Verified: 2790 tokens, Per-position acceptance rate: 0.726, 0.516, 0.403, 0.290, 0.194, 0.118, 0.097, 0.065, 0.059, 0.054, 0.048, 0.043, 0.038, 0.038, 0.038, Avg Draft acceptance rate: 18.2%
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:38:29 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 7.7%, Prefix cache hit rate: 0.0%
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:38:39 [loggers.py:347] Engine 000: Avg prompt throughput: 3217.1 tokens/s, Avg generation throughput: 51.5 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 4.3%, Prefix cache hit rate: 0.0%
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:38:39 [metrics.py:136] SpecDecoding metrics: Mean acceptance length: 2.92, Accepted throughput: 33.80 tokens/s, Drafted throughput: 263.97 tokens/s, Accepted: 338 tokens, Drafted: 2640 tokens, Verified: 2640 tokens, Per-position acceptance rate: 0.682, 0.438, 0.290, 0.182, 0.114, 0.080, 0.040, 0.028, 0.023, 0.017, 0.017, 0.011, 0.000, 0.000, 0.000, Avg Draft acceptance rate: 12.8%
+glimmer-1  | INFO:     172.18.0.1:49420 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:49422 - "POST /tokenize HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:49434 - "POST /tokenize HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:49446 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:49448 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:38:49 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 15.5 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 1 reqs, GPU KV cache usage: 6.6%, Prefix cache hit rate: 0.0%
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:38:49 [metrics.py:136] SpecDecoding metrics: Mean acceptance length: 2.89, Accepted throughput: 10.20 tokens/s, Drafted throughput: 81.00 tokens/s, Accepted: 102 tokens, Drafted: 810 tokens, Verified: 810 tokens, Per-position acceptance rate: 0.759, 0.463, 0.278, 0.185, 0.111, 0.074, 0.019, 0.000, 0.000, 0.000, 0.000, 0.000, 0.000, 0.000, 0.000, Avg Draft acceptance rate: 12.6%
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:38:59 [loggers.py:347] Engine 000: Avg prompt throughput: 3211.6 tokens/s, Avg generation throughput: 6.4 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 4.3%, Prefix cache hit rate: 0.0%
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:38:59 [metrics.py:136] SpecDecoding metrics: Mean acceptance length: 3.15, Accepted throughput: 4.30 tokens/s, Drafted throughput: 30.00 tokens/s, Accepted: 43 tokens, Drafted: 300 tokens, Verified: 300 tokens, Per-position acceptance rate: 0.650, 0.550, 0.200, 0.100, 0.100, 0.100, 0.100, 0.100, 0.100, 0.050, 0.050, 0.050, 0.000, 0.000, 0.000, Avg Draft acceptance rate: 14.3%
+glimmer-1  | INFO:     172.18.0.1:47640 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:47646 - "POST /tokenize HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:47658 - "POST /tokenize HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:47660 - "POST /tokenize HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:47662 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:47664 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:39:09 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 69.2 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 1 reqs, GPU KV cache usage: 0.0%, Prefix cache hit rate: 0.0%
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:39:09 [metrics.py:136] SpecDecoding metrics: Mean acceptance length: 3.23, Accepted throughput: 47.79 tokens/s, Drafted throughput: 320.96 tokens/s, Accepted: 478 tokens, Drafted: 3210 tokens, Verified: 3210 tokens, Per-position acceptance rate: 0.720, 0.472, 0.355, 0.224, 0.126, 0.070, 0.051, 0.047, 0.033, 0.033, 0.028, 0.023, 0.019, 0.019, 0.014, Avg Draft acceptance rate: 14.9%
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:39:19 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 7.4%, Prefix cache hit rate: 0.0%
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:39:29 [loggers.py:347] Engine 000: Avg prompt throughput: 3215.6 tokens/s, Avg generation throughput: 27.1 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 4.3%, Prefix cache hit rate: 0.0%
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:39:29 [metrics.py:136] SpecDecoding metrics: Mean acceptance length: 3.00, Accepted throughput: 18.00 tokens/s, Drafted throughput: 134.99 tokens/s, Accepted: 180 tokens, Drafted: 1350 tokens, Verified: 1350 tokens, Per-position acceptance rate: 0.644, 0.411, 0.356, 0.200, 0.144, 0.100, 0.044, 0.033, 0.033, 0.022, 0.011, 0.000, 0.000, 0.000, 0.000, Avg Draft acceptance rate: 13.3%
+glimmer-1  | INFO:     172.18.0.1:56568 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:56572 - "POST /tokenize HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:56578 - "POST /tokenize HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:56588 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:56604 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:39:39 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 34.4 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 1 reqs, GPU KV cache usage: 6.3%, Prefix cache hit rate: 0.0%
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:39:39 [metrics.py:136] SpecDecoding metrics: Mean acceptance length: 2.98, Accepted throughput: 23.00 tokens/s, Drafted throughput: 173.99 tokens/s, Accepted: 230 tokens, Drafted: 1740 tokens, Verified: 1740 tokens, Per-position acceptance rate: 0.750, 0.440, 0.328, 0.224, 0.147, 0.060, 0.026, 0.009, 0.000, 0.000, 0.000, 0.000, 0.000, 0.000, 0.000, Avg Draft acceptance rate: 13.2%
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:39:49 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 7.7%, Prefix cache hit rate: 0.0%
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:40:49 [loggers.py:347] Engine 000: Avg prompt throughput: 9972.1 tokens/s, Avg generation throughput: 10.0 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 10.5%, Prefix cache hit rate: 0.0%
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:40:49 [metrics.py:136] SpecDecoding metrics: Mean acceptance length: 3.09, Accepted throughput: 6.70 tokens/s, Drafted throughput: 48.00 tokens/s, Accepted: 67 tokens, Drafted: 480 tokens, Verified: 480 tokens, Per-position acceptance rate: 0.625, 0.500, 0.344, 0.156, 0.094, 0.062, 0.062, 0.031, 0.031, 0.031, 0.031, 0.031, 0.031, 0.031, 0.031, Avg Draft acceptance rate: 14.0%
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:40:59 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 45.3 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 10.4%, Prefix cache hit rate: 0.0%
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:40:59 [metrics.py:136] SpecDecoding metrics: Mean acceptance length: 3.57, Accepted throughput: 32.60 tokens/s, Drafted throughput: 190.48 tokens/s, Accepted: 326 tokens, Drafted: 1905 tokens, Verified: 1905 tokens, Per-position acceptance rate: 0.780, 0.528, 0.370, 0.236, 0.142, 0.110, 0.094, 0.079, 0.047, 0.031, 0.031, 0.031, 0.031, 0.031, 0.024, Avg Draft acceptance rate: 17.1%
+glimmer-1  | INFO:     172.18.0.1:52800 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:52804 - "POST /tokenize HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:52820 - "POST /tokenize HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:52832 - "POST /tokenize HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:52834 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:52836 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:41:09 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 16.0 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 1 reqs, GPU KV cache usage: 6.3%, Prefix cache hit rate: 0.0%
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:41:09 [metrics.py:136] SpecDecoding metrics: Mean acceptance length: 2.98, Accepted throughput: 10.70 tokens/s, Drafted throughput: 81.00 tokens/s, Accepted: 107 tokens, Drafted: 810 tokens, Verified: 810 tokens, Per-position acceptance rate: 0.648, 0.444, 0.259, 0.185, 0.130, 0.093, 0.074, 0.037, 0.037, 0.037, 0.019, 0.019, 0.000, 0.000, 0.000, Avg Draft acceptance rate: 13.2%
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:41:19 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 8.1%, Prefix cache hit rate: 0.0%
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:42:19 [loggers.py:347] Engine 000: Avg prompt throughput: 10014.5 tokens/s, Avg generation throughput: 11.0 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 10.4%, Prefix cache hit rate: 0.0%
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:42:19 [metrics.py:136] SpecDecoding metrics: Mean acceptance length: 3.41, Accepted throughput: 7.70 tokens/s, Drafted throughput: 48.00 tokens/s, Accepted: 77 tokens, Drafted: 480 tokens, Verified: 480 tokens, Per-position acceptance rate: 0.625, 0.469, 0.406, 0.281, 0.125, 0.094, 0.094, 0.094, 0.031, 0.031, 0.031, 0.031, 0.031, 0.031, 0.031, Avg Draft acceptance rate: 16.0%
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:42:29 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 37.0 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 10.5%, Prefix cache hit rate: 0.0%
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:42:29 [metrics.py:136] SpecDecoding metrics: Mean acceptance length: 2.94, Accepted throughput: 24.40 tokens/s, Drafted throughput: 188.99 tokens/s, Accepted: 244 tokens, Drafted: 1890 tokens, Verified: 1890 tokens, Per-position acceptance rate: 0.690, 0.429, 0.270, 0.175, 0.127, 0.095, 0.048, 0.032, 0.024, 0.016, 0.016, 0.016, 0.000, 0.000, 0.000, Avg Draft acceptance rate: 12.9%
+glimmer-1  | INFO:     172.18.0.1:47772 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:47784 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:47788 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:47798 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:42:39 [loggers.py:347] Engine 000: Avg prompt throughput: 35.9 tokens/s, Avg generation throughput: 150.8 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 2 reqs, GPU KV cache usage: 0.7%, Prefix cache hit rate: 0.0%
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:42:39 [metrics.py:136] SpecDecoding metrics: Mean acceptance length: 4.05, Accepted throughput: 114.29 tokens/s, Drafted throughput: 562.44 tokens/s, Accepted: 1143 tokens, Drafted: 5625 tokens, Verified: 5625 tokens, Per-position acceptance rate: 0.688, 0.453, 0.309, 0.227, 0.192, 0.163, 0.157, 0.147, 0.125, 0.117, 0.112, 0.104, 0.091, 0.088, 0.075, Avg Draft acceptance rate: 20.3%
+glimmer-1  | INFO:     172.18.0.1:48932 - "POST /v1/completions HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:48934 - "POST /v1/completions HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:48944 - "POST /v1/completions HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:48950 - "POST /v1/completions HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:48966 - "GET /v1/models HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:48978 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:48988 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:48992 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:49004 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:49014 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:42:49 [loggers.py:347] Engine 000: Avg prompt throughput: 1048.9 tokens/s, Avg generation throughput: 36.2 tokens/s, Running: 0 reqs, Waiting: 0 reqs, Finished: 8 reqs, GPU KV cache usage: 0.0%, Prefix cache hit rate: 0.0%, MM cache hit rate: 0.0%
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:42:49 [metrics.py:136] SpecDecoding metrics: Mean acceptance length: 2.73, Accepted throughput: 23.40 tokens/s, Drafted throughput: 202.48 tokens/s, Accepted: 234 tokens, Drafted: 2025 tokens, Verified: 2025 tokens, Per-position acceptance rate: 0.556, 0.319, 0.178, 0.126, 0.089, 0.067, 0.067, 0.067, 0.059, 0.044, 0.044, 0.037, 0.030, 0.030, 0.022, Avg Draft acceptance rate: 11.6%
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:42:59 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 6.3%, Prefix cache hit rate: 0.0%, MM cache hit rate: 0.0%
+glimmer-1  | INFO:     172.18.0.1:49020 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:42822 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:42826 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:42838 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:42844 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:42856 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:42870 - "POST /tokenize HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:42874 - "POST /tokenize HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:42890 - "POST /tokenize HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:42896 - "POST /tokenize HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:42904 - "POST /tokenize HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:42916 - "POST /tokenize HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:42932 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:42936 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:42950 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:42964 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:42976 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:43:09 [loggers.py:347] Engine 000: Avg prompt throughput: 2248.8 tokens/s, Avg generation throughput: 52.1 tokens/s, Running: 1 reqs, Waiting: 1 reqs, Finished: 3 reqs, GPU KV cache usage: 4.6%, Prefix cache hit rate: 3.5%, MM cache hit rate: 0.0%
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:43:09 [metrics.py:136] SpecDecoding metrics: Mean acceptance length: 6.67, Accepted throughput: 44.20 tokens/s, Drafted throughput: 116.99 tokens/s, Accepted: 442 tokens, Drafted: 1170 tokens, Verified: 1170 tokens, Per-position acceptance rate: 0.808, 0.679, 0.551, 0.474, 0.449, 0.410, 0.385, 0.359, 0.321, 0.295, 0.244, 0.218, 0.179, 0.154, 0.141, Avg Draft acceptance rate: 37.8%
+glimmer-1  | INFO:     172.18.0.1:45488 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:45502 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:45510 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:45514 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:45530 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:43:19 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 1 reqs, Waiting: 1 reqs, Finished: 0 reqs, GPU KV cache usage: 7.7%, Prefix cache hit rate: 3.5%, MM cache hit rate: 0.0%
+glimmer-1  | INFO:     172.18.0.1:37564 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37578 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37590 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37602 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37604 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37358 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37368 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37384 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37392 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37408 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:59932 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:59934 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:59940 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:59946 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:59948 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:53314 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:53326 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:53340 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:53350 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:53354 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:48862 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:48872 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:48886 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:48896 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:48900 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:58892 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:58908 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:58922 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:58928 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:58936 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:42790 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:42794 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:42804 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:42810 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:42822 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:43388 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:43398 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:43406 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:43414 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:43420 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:39372 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:39382 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:39388 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:39398 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:39406 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:34852 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:34856 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:34858 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:34864 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:34876 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:38102 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:38118 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:38124 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:38126 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:38130 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:59758 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:59774 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:59778 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:59782 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:59790 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37060 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37068 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37074 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37084 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37098 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:57242 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:57248 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:57250 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:57254 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:57266 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:44714 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:44724 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:44728 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:44742 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:42844 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:42858 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:42860 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:42874 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:42878 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:38608 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:38614 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:38622 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:38634 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:38640 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:44806 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:44822 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:44834 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:44842 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:44852 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:41994 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:42008 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:42024 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:42030 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:42038 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:39048 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:39064 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:39074 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:39080 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:39082 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:52370 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:52378 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:52392 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:52400 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:52404 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:46470 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:46486 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:46496 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:46508 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:46522 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:60106 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:60108 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:60110 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:60124 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:60136 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:41450 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:41454 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:41462 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:41476 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:41480 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:43768 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:43784 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:43790 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:43800 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:43816 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37520 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37524 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37526 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37532 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37536 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:53784 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:53798 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:53810 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:53816 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:53818 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:46462 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:46476 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:46482 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:46484 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:46500 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:41690 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:41692 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:41694 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:41710 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:41716 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:50934 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:50936 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:50940 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:50942 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:50944 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:48:19 [loggers.py:347] Engine 000: Avg prompt throughput: 25816.5 tokens/s, Avg generation throughput: 0.1 tokens/s, Running: 2 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 29.1%, Prefix cache hit rate: 2.5%, MM cache hit rate: 0.0%
+glimmer-1  | INFO:     172.18.0.1:56452 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:56462 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:56466 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:56482 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:56486 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:48:29 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.9 tokens/s, Running: 2 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 31.9%, Prefix cache hit rate: 2.5%, MM cache hit rate: 0.0%
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:48:29 [metrics.py:136] SpecDecoding metrics: Mean acceptance length: 2.25, Accepted throughput: 0.50 tokens/s, Drafted throughput: 6.00 tokens/s, Accepted: 5 tokens, Drafted: 60 tokens, Verified: 60 tokens, Per-position acceptance rate: 0.750, 0.500, 0.000, 0.000, 0.000, 0.000, 0.000, 0.000, 0.000, 0.000, 0.000, 0.000, 0.000, 0.000, 0.000, Avg Draft acceptance rate: 8.3%
+glimmer-1  | INFO:     172.18.0.1:39130 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:39144 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:39158 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:39160 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:48:39 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 2.9 tokens/s, Running: 2 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 33.4%, Prefix cache hit rate: 2.5%, MM cache hit rate: 0.0%
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:48:39 [metrics.py:136] SpecDecoding metrics: Mean acceptance length: 7.25, Accepted throughput: 2.50 tokens/s, Drafted throughput: 6.00 tokens/s, Accepted: 25 tokens, Drafted: 60 tokens, Verified: 60 tokens, Per-position acceptance rate: 1.000, 0.750, 0.750, 0.750, 0.750, 0.750, 0.750, 0.500, 0.250, 0.000, 0.000, 0.000, 0.000, 0.000, 0.000, Avg Draft acceptance rate: 41.7%
+glimmer-1  | INFO:     172.18.0.1:39176 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:60648 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:60650 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:60660 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:60666 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:48:49 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.2 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 1 reqs, GPU KV cache usage: 10.4%, Prefix cache hit rate: 2.5%, MM cache hit rate: 0.0%
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:48:49 [metrics.py:136] SpecDecoding metrics: Mean acceptance length: 3.00, Accepted throughput: 0.20 tokens/s, Drafted throughput: 1.50 tokens/s, Accepted: 2 tokens, Drafted: 15 tokens, Verified: 15 tokens, Per-position acceptance rate: 1.000, 1.000, 0.000, 0.000, 0.000, 0.000, 0.000, 0.000, 0.000, 0.000, 0.000, 0.000, 0.000, 0.000, 0.000, Avg Draft acceptance rate: 13.3%
+glimmer-1  | INFO:     172.18.0.1:60680 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:49174 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:49186 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:49196 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:49206 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | (APIServer pid=63) INFO 12-22 19:48:59 [loggers.py:347] Engine 000: Avg prompt throughput: 0.0 tokens/s, Avg generation throughput: 0.0 tokens/s, Running: 1 reqs, Waiting: 0 reqs, Finished: 0 reqs, GPU KV cache usage: 11.5%, Prefix cache hit rate: 2.5%, MM cache hit rate: 0.0%
+glimmer-1  | INFO:     172.18.0.1:43460 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:43464 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:43466 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:43470 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:43478 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:42512 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:42516 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:42528 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:42538 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:42540 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:59344 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:59346 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:59348 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:59352 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:59360 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:59120 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:59130 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:59142 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:59150 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:59154 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:50726 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:50736 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:50752 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:50758 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:50774 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37290 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37300 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37310 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37318 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37322 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:46736 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:46740 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:46750 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:46752 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:46762 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:35026 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:35034 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:35040 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:35042 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:35056 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:38922 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:38936 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:38952 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:38968 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:38976 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37788 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37794 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37796 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37802 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37814 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:56644 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:56656 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:56662 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:56664 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:56676 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:52820 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:52834 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:52838 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:52852 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:52856 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:40248 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:40256 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:40266 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:40278 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:40290 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:33018 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:33026 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:33040 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:33044 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:33048 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:45886 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:45892 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:45908 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:45910 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:45912 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:39636 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:39652 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:39660 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:39670 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:39684 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:43694 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:43704 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:43708 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:43720 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:43728 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:45920 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:45922 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:45928 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:45940 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:45944 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:57856 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:57858 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:57862 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:57876 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:57892 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:53102 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:53110 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:53114 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:53118 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:35040 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:35046 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:35062 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:35076 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:35082 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:55124 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:55132 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:55140 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:55150 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:55152 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:39114 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:39126 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:39138 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:39140 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:39142 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:47896 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:47906 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:47912 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:47918 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:47924 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:60598 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:60614 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:60626 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:60630 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:60642 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:43356 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:43358 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:43360 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:43376 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:43386 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:40784 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:40796 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:40808 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:40818 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:40820 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37584 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37596 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37610 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37616 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37630 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37636 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37632 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37638 - "GET /metrics HTTP/1.1" 200 OK
+glimmer-1  | INFO:     172.18.0.1:37652 - "GET /metrics HTTP/1.1" 200 OK

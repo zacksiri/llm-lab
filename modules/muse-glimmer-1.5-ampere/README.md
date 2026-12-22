@@ -91,13 +91,25 @@ Greedy, one request at a time. ms/step is one draft + verify pass, so it does no
   9,476 tokens match Marlin + NCCL (mean NLL -0.0002, top-1 agreement 99.47%). 2 x 258K cold took 364 s (397 s before),
   0 preemptions, peak KV 41.1%; follow-ups reused 515,840 of 516,138 tokens with first tokens in 1.1 / 1.6 s.
 - The INT8 KV fallback has not been run with Humming.
-- Not measured yet: Triton on the 13 global layers (`tritonglobal`) and 7 draft tokens (`speck7`).
 
-Raw output: [`benchmarks/ab/`](benchmarks/ab/) (`round1/` is the table, `humming-prod.*` the validation). `benchmarks/ab/production.logprobs.json` is the Marlin + NCCL
+Round 2 (2026-12-23) changed one thing each from the new defaults, compared with the same probe on `llm.service`:
+
+| Arm | ms/step short / 32K / 100K | Prompt tok/s 32K / 100K | Verdict |
+|---|---|---|---|
+| Defaults (`humming-prod`) | 22.9 / 36.8 / 60.0 | 2,138 / 1,861 | keep |
+| Triton on the 13 global layers (`tritonglobal`) | 22.8 / 42.8 / 78.7 | 1,924 / 1,380 | rejected: 2 x 258K cold took 627 s, not 364 s |
+| 7 draft tokens (`speck7`) | 21.6 / 35.3 / 58.5 | 2,135 / 1,858 | rejected: code -32% tok/s, other prompts -2% to +4% |
+
+- 7 draft tokens cut a step by 2-6%. Production acceptance (4.51 tokens/step at 15, 3.64 at 7) needs 19% to break even.
+- Both arms matched the reference logprobs (top-1 agreement 99.4-99.5%).
+- Decode at long context is still slow. The candidate fix is
+  [vLLM #67649](https://github.com/vllm-project/vllm/pull/67649) (open), not a flag.
+
+Raw output: [`benchmarks/ab/`](benchmarks/ab/) (`round1/`, `round2/`; `humming-prod.*` is the validation). `benchmarks/ab/production.logprobs.json` is the Marlin + NCCL
 reference for `tools/logprob_check.py`. Rerun (stops `llm.service`, always starts it again):
 
 ```sh
-sudo tools/ab_session.sh                      # or name arms: tritonglobal speck7 humming
+sudo tools/ab_session.sh                      # or name arms, e.g. customar humming
 ```
 
 ## INT8 KV fallback (not needed for 2 x 262K)
@@ -125,8 +137,7 @@ tokens.
 (`[1,2,4,8,16,32]` = slots x (1 + K)), `GLIMMER_KV_CACHE_DTYPE` / `GLIMMER_ATTENTION_BACKEND`, `GLIMMER_GPU_0/1`,
 `GLIMMER_HOST_PORT`, `GLIMMER_CUSTOM_AR_FLAG` (`--no-disable-custom-all-reduce`), `GLIMMER_LINEAR_BACKEND` (`humming`), `GLIMMER_VISION_FLAG` (`--language-model-only`). Defaults are in [`.env.example`](.env.example).
 
-Not yet tested: real-world images and video (video is off), more slots, lower `SPEC_K` for
-prose, and the INT4 plugin as an A/B. Known quirks from the 3090 recipe apply to the model and parsers: reasoning is
+Not yet tested: real-world images and video (video is off), more slots, and the INT4 plugin as an A/B. Known quirks from the 3090 recipe apply to the model and parsers: reasoning is
 always on (`low`/`medium`/`high`/`xhigh`; default `xhigh`), reasoning counts against `max_tokens`, and strict
 `json_schema` and `tool_choice` are not enforced.
 

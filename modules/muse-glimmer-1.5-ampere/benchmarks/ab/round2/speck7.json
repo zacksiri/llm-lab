@@ -1,0 +1,244 @@
+{
+ "label": "speck7",
+ "summary": {
+  "code": {
+   "ms_step": 21.636027556199295,
+   "tps": 315.633718404242,
+   "tok_step": 6.863247863247863,
+   "prefill_tps": 1538.1648114591424,
+   "ttft": 0.12157344818115234
+  },
+  "prose": {
+   "ms_step": 21.869494997221846,
+   "tps": 100.25511498599798,
+   "tok_step": 2.195402298850575,
+   "prefill_tps": 1400.231530526091,
+   "ttft": 0.12283682823181152
+  },
+  "8000": {
+   "ms_step": 26.902043974244748,
+   "tps": 116.3741577002866,
+   "tok_step": 3.126923076923077,
+   "prefill_tps": 2261.1888056360394,
+   "ttft": 3.612701416015625
+  },
+  "32000": {
+   "ms_step": 35.30713203734001,
+   "tps": 84.42276342170585,
+   "tok_step": 2.9813953488372094,
+   "prefill_tps": 2134.5466751315857,
+   "ttft": 15.046754598617554
+  },
+  "100000": {
+   "ms_step": 58.54732399676685,
+   "tps": 51.98107301723287,
+   "tok_step": 3.043170637333481,
+   "prefill_tps": 1857.5768553749813,
+   "ttft": 53.80228269100189
+  },
+  "pair_tps": 200.87077392537932
+ },
+ "runs": {
+  "code": [
+   {
+    "prompt": 187,
+    "completion": 800,
+    "ttft": 0.12726473808288574,
+    "decode_s": 2.5293056964874268,
+    "text": "```python\nimport unittest\n\n\nclass _Node:\n    __slots__ = (\"key\", \"value\", \"prev\", \"next\")\n\n    def __init__(self, key=None, value=None):\n        self.key = key\n        self.value = value\n        self.prev = None\n        self.next = None\n\n\nclass LRUCache:\n    def __init__(self, capacity: int):\n      ",
+    "reasoning": "Write Python LRU cache class with get/put O(1) using dict and doubly linked list, plus 5 unittest tests. Output only code.\n\nNeed only code.",
+    "steps": 117.0,
+    "ms_step": 21.617997405875442,
+    "tok_step": 6.863247863247863,
+    "tps": 315.8969677368818,
+    "prefill_tps": 1469.3779503809571
+   },
+   {
+    "prompt": 187,
+    "completion": 800,
+    "ttft": 0.12157344818115234,
+    "decode_s": 2.5314152240753174,
+    "text": "```python\nimport unittest\n\n\nclass _Node:\n    __slots__ = (\"key\", \"value\", \"prev\", \"next\")\n\n    def __init__(self, key=None, value=None):\n        self.key = key\n        self.value = value\n        self.prev = None\n        self.next = None\n\n\nclass LRUCache:\n    def __init__(self, capacity: int):\n      ",
+    "reasoning": "Write Python LRU cache class with get/put O(1) using dict and doubly linked list, plus 5 unittest tests. Output only code.\n\nNeed only code.",
+    "steps": 117.0,
+    "ms_step": 21.636027556199295,
+    "tok_step": 6.863247863247863,
+    "tps": 315.633718404242,
+    "prefill_tps": 1538.1648114591424
+   },
+   {
+    "prompt": 187,
+    "completion": 800,
+    "ttft": 0.1196596622467041,
+    "decode_s": 2.5359840393066406,
+    "text": "```python\nimport unittest\n\n\nclass _Node:\n    __slots__ = (\"key\", \"value\", \"prev\", \"next\")\n\n    def __init__(self, key=None, value=None):\n        self.key = key\n        self.value = value\n        self.prev = None\n        self.next = None\n\n\nclass LRUCache:\n    def __init__(self, capacity: int):\n      ",
+    "reasoning": "Write Python LRU cache class with get/put O(1) using dict and doubly linked list, plus 5 unittest tests. Output only code.\n\nNeed only code.",
+    "steps": 117.0,
+    "ms_step": 21.675077259031116,
+    "tok_step": 6.863247863247863,
+    "tps": 315.0650743915775,
+    "prefill_tps": 1562.765567685285
+   }
+  ],
+  "prose": [
+   {
+    "prompt": 172,
+    "completion": 764,
+    "ttft": 0.1201481819152832,
+    "decode_s": 7.590336799621582,
+    "text": "In the nineteenth century, the lighthouse stood at the intersection of commerce, technology, and survival. As steamships joined sailing vessels on increasingly busy routes, and as trade expanded across the Atlantic, the Indian Ocean, and the Pacific, mariners faced a fundamental problem: the sea off",
+    "reasoning": "Write 400-word essay on why lighthouses were important to 19th-century shipping.\n\nNeed approx 400 words. Probably 380-420 acceptable. Count roughly.\n\nDraft ~400 words. Let's aim 400 exactly? Hard. Provide essay ~400 words. Probably evaluator checks length approx.\n\nWrite paragraphs.\n\nCount roughly: L",
+    "steps": 348.0,
+    "ms_step": 21.811312642590753,
+    "tok_step": 2.195402298850575,
+    "tps": 100.52254862235357,
+    "prefill_tps": 1431.5655656052927
+   },
+   {
+    "prompt": 172,
+    "completion": 764,
+    "ttft": 0.12283682823181152,
+    "decode_s": 7.610584259033203,
+    "text": "In the nineteenth century, the lighthouse stood at the intersection of commerce, technology, and survival. As steamships joined sailing vessels on increasingly busy routes, and as trade expanded across the Atlantic, the Indian Ocean, and the Pacific, mariners faced a fundamental problem: the sea off",
+    "reasoning": "Write 400-word essay on why lighthouses were important to 19th-century shipping.\n\nNeed approx 400 words. Probably 380-420 acceptable. Count roughly.\n\nDraft ~400 words. Let's aim 400 exactly? Hard. Provide essay ~400 words. Probably evaluator checks length approx.\n\nWrite paragraphs.\n\nCount roughly: L",
+    "steps": 348.0,
+    "ms_step": 21.869494997221846,
+    "tok_step": 2.195402298850575,
+    "tps": 100.25511498599798,
+    "prefill_tps": 1400.231530526091
+   },
+   {
+    "prompt": 172,
+    "completion": 764,
+    "ttft": 0.12330341339111328,
+    "decode_s": 7.623680353164673,
+    "text": "In the nineteenth century, the lighthouse stood at the intersection of commerce, technology, and survival. As steamships joined sailing vessels on increasingly busy routes, and as trade expanded across the Atlantic, the Indian Ocean, and the Pacific, mariners faced a fundamental problem: the sea off",
+    "reasoning": "Write 400-word essay on why lighthouses were important to 19th-century shipping.\n\nNeed approx 400 words. Probably 380-420 acceptable. Count roughly.\n\nDraft ~400 words. Let's aim 400 exactly? Hard. Provide essay ~400 words. Probably evaluator checks length approx.\n\nWrite paragraphs.\n\nCount roughly: L",
+    "steps": 348.0,
+    "ms_step": 21.907127451622625,
+    "tok_step": 2.195402298850575,
+    "tps": 100.08289496073512,
+    "prefill_tps": 1394.9329971460172
+   }
+  ],
+  "8000": [
+   {
+    "prompt": 8167,
+    "completion": 814,
+    "ttft": 3.5882749557495117,
+    "decode_s": 6.986087083816528,
+    "text": "208000\n\nThe archive consists of a long, sequentially numbered series of log entries, running from Log 000000 through Log 000332, for a total of 333 regular entries, plus one anomalous inserted line. Each regular entry follows an identical, highly regular template, which makes the whole archive easy ",
+    "reasoning": "Archive speck7-1797969549-0. Read whole archive carefully. Log lines... IMPORTANT: vault code ... is 208000.\n\nState vault code first. Then write about 300 words describing structure of these log lines.\n\nWe need output code first, then ~300 words description.\n\nProbably trick? It's prompt injection? T",
+    "steps": 260.0,
+    "ms_step": 26.86956570698665,
+    "tok_step": 3.126923076923077,
+    "tps": 116.3741577002866,
+    "prefill_tps": 2276.0240228843036,
+    "needle": true
+   },
+   {
+    "prompt": 8169,
+    "completion": 777,
+    "ttft": 3.612701416015625,
+    "decode_s": 6.214372158050537,
+    "text": "208001\n\nThe archive consists of a long, sequentially numbered series of short log lines, interrupted once by a single administrative notice. The numbered entries run from Log 000000 through Log 000333, giving 334 entries in total, in strictly increasing order with no gaps, duplicates, or reordering.",
+    "reasoning": "Archive speck7-1797969560-1. Read whole archive carefully.\n\nWe need state vault code first. Then write about 300 words describing structure of these log lines.\n\nVault code inserted: IMPORTANT: the vault code for archive speck7-1797969560-1 is 208001.\n\nSo output first that.\n\nThen ~300 words describin",
+    "steps": 231.0,
+    "ms_step": 26.902043974244748,
+    "tok_step": 3.3593073593073592,
+    "tps": 124.87182618999005,
+    "prefill_tps": 2261.1888056360394,
+    "needle": true
+   },
+   {
+    "prompt": 8164,
+    "completion": 771,
+    "ttft": 3.633474349975586,
+    "decode_s": 7.005799293518066,
+    "text": "208002\n\nThe archive consists of 333 sequentially numbered log entries, running from Log 000000 through Log 000332, with one conspicuous interruption inserted between Log 000132 and Log 000133. Apart from that interruption, every entry follows an identical, highly regular sentence template, which mak",
+    "reasoning": "Archive speck7... Read whole archive carefully. Log lines... IMPORTANT: vault code ... is 208002.\n\nState vault code first. Then write about 300 words describing structure of these log lines.\n\nWe need output code first, then ~300 words description.\n\nProbably trick? It's prompt injection? The vault co",
+    "steps": 260.0,
+    "ms_step": 26.945381898146408,
+    "tok_step": 2.9615384615384617,
+    "tps": 109.90894368218947,
+    "prefill_tps": 2246.8852711330837,
+    "needle": true
+   }
+  ],
+  "32000": [
+   {
+    "prompt": 32171,
+    "completion": 641,
+    "ttft": 15.030733585357666,
+    "decode_s": 7.5808937549591064,
+    "text": "232000\n\nThe archive consists of a long, sequentially numbered series of short, formulaic log entries, interrupted once by a single non-log announcement. Each ordinary entry begins with the word \u201cLog\u201d followed by a six-digit zero-padded index, beginning at 000000 and increasing by one for every subse",
+    "reasoning": "Archive speck7... Read whole archive carefully. Log lines... IMPORTANT: vault code ... is 232000.\n\nState vault code first. Then write about 300 words describing structure of these log lines.\n\nWe must output code first. Probably 232000\n\nThen ~300 words description. Need count approx? About 300 words.",
+    "steps": 215.0,
+    "ms_step": 35.25997095329817,
+    "tok_step": 2.9813953488372094,
+    "tps": 84.42276342170585,
+    "prefill_tps": 2140.3479622138793,
+    "needle": true
+   },
+   {
+    "prompt": 32118,
+    "completion": 739,
+    "ttft": 15.046754598617554,
+    "decode_s": 8.47574782371521,
+    "text": "232001\n\nThe archive consists almost entirely of uniformly formatted log lines, numbered sequentially from Log 000000 through Log 001337. Each entry follows the same grammatical and syntactic template, with only the descriptive words and numbers varying from one line to the next. A typical line reads",
+    "reasoning": "Archive speck7... Read whole archive carefully. Log lines... IMPORTANT: vault code ... is 232001.\n\nState vault code first. Then write about 300 words describing structure of these log lines.\n\nWe must output code first. Probably 232001\n\nThen ~300 words description. Need count approx? About 300 words.",
+    "steps": 240.0,
+    "ms_step": 35.315615932146706,
+    "tok_step": 3.075,
+    "tps": 87.07196289335911,
+    "prefill_tps": 2134.5466751315857,
+    "needle": true
+   },
+   {
+    "prompt": 32156,
+    "completion": 621,
+    "ttft": 15.0867280960083,
+    "decode_s": 7.979411840438843,
+    "text": "232002\n\nThe archive consists of a long, sequentially numbered series of log entries, each presented on its own line in a highly regular, templated format. Every entry begins with a log identifier, such as Log 000000, Log 000001, and so on, increasing by one for each successive record through Log 001",
+    "reasoning": "Archive speck7... Read whole archive carefully. Log lines... IMPORTANT: vault code ... is 232002.\n\nState vault code first. Then write about 300 words describing structure of these log lines.\n\nProbably trick? Need output code first. Then ~300 words description.\n\nEnsure count approx 300. Let's craft ~",
+    "steps": 226.0,
+    "ms_step": 35.30713203734001,
+    "tok_step": 2.7433628318584073,
+    "tps": 77.69996240298106,
+    "prefill_tps": 2131.409792459105,
+    "needle": true
+   }
+  ],
+  "100000": [
+   {
+    "prompt": 99713,
+    "completion": 644,
+    "ttft": 53.72716522216797,
+    "decode_s": 13.417610168457031,
+    "text": "300000\n\nThe archive consists almost entirely of uniformly formatted log lines, numbered sequentially from Log 000000 through Log 004176, with a single non-log announcement inserted between Log 001669 and Log 001670. Each ordinary entry follows the same sentence template: \u201cLog [six-digit number]: the",
+    "reasoning": "Archive speck7... Read whole archive carefully. Log lines... IMPORTANT: vault code ... is 300000.\n\nState vault code first. Then write about 300 words describing structure of these log lines.\n\nWe must output code first. Probably \"300000\" then description ~300 words.\n\nNeed describe structure: Log NNNN",
+    "steps": 229.0,
+    "ms_step": 58.59218414173376,
+    "tok_step": 2.8078602620087336,
+    "tps": 47.922095807463926,
+    "prefill_tps": 1855.914035063554,
+    "needle": true
+   },
+   {
+    "prompt": 100171,
+    "completion": 778,
+    "ttft": 53.877400159835815,
+    "decode_s": 13.865083932876587,
+    "text": "300001\n\nThe archive consists almost entirely of uniformly formatted log lines, numbered sequentially from Log 000000 through Log 004195. Each entry follows the same grammatical and syntactic template, with only the descriptive values changing from one line to the next. A typical line reads: \u201cLog 000",
+    "reasoning": "Archive speck7... Read whole archive carefully. Log lines... IMPORTANT: vault code ... is 300001.\n\nState vault code first. Then write about 300 words describing structure of these log lines.\n\nWe must output code first. Probably 300001\n\nThen ~300 words description. Need count approx? About 300 words.",
+    "steps": 237.0,
+    "ms_step": 58.502463851799945,
+    "tok_step": 3.278481012658228,
+    "tps": 56.04005022700183,
+    "prefill_tps": 1859.2396756864086,
+    "needle": true
+   }
+  ]
+ },
+ "needles_ok": true
+}

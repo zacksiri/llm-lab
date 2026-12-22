@@ -1,0 +1,244 @@
+{
+ "label": "tritonglobal",
+ "summary": {
+  "code": {
+   "ms_step": 22.778491973876953,
+   "tps": 467.69265259310805,
+   "tok_step": 10.8,
+   "prefill_tps": 1501.800525788731,
+   "ttft": 0.12451720237731934
+  },
+  "prose": {
+   "ms_step": 23.041662242677475,
+   "tps": 100.36168292219892,
+   "tok_step": 2.3159722222222223,
+   "prefill_tps": 1398.2530817298002,
+   "ttft": 0.12301063537597656
+  },
+  "8000": {
+   "ms_step": 29.748747988445,
+   "tps": 104.25584519068747,
+   "tok_step": 3.1012658227848102,
+   "prefill_tps": 2228.8571058243588,
+   "ttft": 3.6660044193267822
+  },
+  "32000": {
+   "ms_step": 42.839003998099024,
+   "tps": 69.57637307356885,
+   "tok_step": 2.9902912621359223,
+   "prefill_tps": 1924.4450404641716,
+   "ttft": 16.690526008605957
+  },
+  "100000": {
+   "ms_step": 78.73070689175651,
+   "tps": 40.63910640872479,
+   "tok_step": 3.204165772979672,
+   "prefill_tps": 1380.4187253637572,
+   "ttft": 72.39326858520508
+  },
+  "pair_tps": 170.35637494558074
+ },
+ "runs": {
+  "code": [
+   {
+    "prompt": 187,
+    "completion": 800,
+    "ttft": 0.12258195877075195,
+    "decode_s": 1.7083868980407715,
+    "text": "```python\nimport unittest\n\n\nclass _Node:\n    __slots__ = (\"key\", \"value\", \"prev\", \"next\")\n\n    def __init__(self, key=None, value=None):\n        self.key = key\n        self.value = value\n        self.prev = None\n        self.next = None\n\n\nclass LRUCache:\n    def __init__(self, capacity: int):\n      ",
+    "reasoning": "Write Python LRU cache class with get/put O(1) using dict and doubly linked list, plus 5 unittest tests. Output only code.\n\nNeed only code.",
+    "steps": 75.0,
+    "ms_step": 22.778491973876953,
+    "tok_step": 10.8,
+    "tps": 467.69265259310805,
+    "prefill_tps": 1525.5099679857472
+   },
+   {
+    "prompt": 187,
+    "completion": 800,
+    "ttft": 0.12578892707824707,
+    "decode_s": 1.7077703475952148,
+    "text": "```python\nimport unittest\n\n\nclass _Node:\n    __slots__ = (\"key\", \"value\", \"prev\", \"next\")\n\n    def __init__(self, key=None, value=None):\n        self.key = key\n        self.value = value\n        self.prev = None\n        self.next = None\n\n\nclass LRUCache:\n    def __init__(self, capacity: int):\n      ",
+    "reasoning": "Write Python LRU cache class with get/put O(1) using dict and doubly linked list, plus 5 unittest tests. Output only code.\n\nNeed only code.",
+    "steps": 75.0,
+    "ms_step": 22.77027130126953,
+    "tok_step": 10.8,
+    "tps": 467.86150206033636,
+    "prefill_tps": 1486.6173386126154
+   },
+   {
+    "prompt": 187,
+    "completion": 800,
+    "ttft": 0.12451720237731934,
+    "decode_s": 1.710019826889038,
+    "text": "```python\nimport unittest\n\n\nclass _Node:\n    __slots__ = (\"key\", \"value\", \"prev\", \"next\")\n\n    def __init__(self, key=None, value=None):\n        self.key = key\n        self.value = value\n        self.prev = None\n        self.next = None\n\n\nclass LRUCache:\n    def __init__(self, capacity: int):\n      ",
+    "reasoning": "Write Python LRU cache class with get/put O(1) using dict and doubly linked list, plus 5 unittest tests. Output only code.\n\nNeed only code.",
+    "steps": 75.0,
+    "ms_step": 22.800264358520508,
+    "tok_step": 10.8,
+    "tps": 467.2460444236981,
+    "prefill_tps": 1501.800525788731
+   }
+  ],
+  "prose": [
+   {
+    "prompt": 172,
+    "completion": 667,
+    "ttft": 0.12262535095214844,
+    "decode_s": 6.620913505554199,
+    "text": "In the nineteenth century, lighthouses were among the most important aids to navigation ever built. Before the widespread use of steam, radar, and electronic charts, a ship at sea relied almost entirely on the eyes of its crew, the stars, and a few fixed landmarks on the coast. A lighthouse provided",
+    "reasoning": "Write 400-word essay on why lighthouses were important to 19th-century shipping.\n\nNeed approx 400 words. Probably 380-420 acceptable. Count roughly.\n\nDraft ~400 words. Let's aim 400 exactly? Hard. Provide essay ~400 words. Probably evaluator checks length approx.\n\nWrite paragraphs.\n\nCount roughly: L",
+    "steps": 288.0,
+    "ms_step": 22.989283005396526,
+    "tok_step": 2.3159722222222223,
+    "tps": 100.59034896639281,
+    "prefill_tps": 1402.646342411846
+   },
+   {
+    "prompt": 172,
+    "completion": 667,
+    "ttft": 0.12301063537597656,
+    "decode_s": 6.635998725891113,
+    "text": "In the nineteenth century, lighthouses were among the most important aids to navigation ever built. Before the widespread use of steam, radar, and electronic charts, a ship at sea relied almost entirely on the eyes of its crew, the stars, and a few fixed landmarks on the coast. A lighthouse provided",
+    "reasoning": "Write 400-word essay on why lighthouses were important to 19th-century shipping.\n\nNeed approx 400 words. Probably 380-420 acceptable. Count roughly.\n\nDraft ~400 words. Let's aim 400 exactly? Hard. Provide essay ~400 words. Probably evaluator checks length approx.\n\nWrite paragraphs.\n\nCount roughly: L",
+    "steps": 288.0,
+    "ms_step": 23.041662242677475,
+    "tok_step": 2.3159722222222223,
+    "tps": 100.36168292219892,
+    "prefill_tps": 1398.2530817298002
+   },
+   {
+    "prompt": 172,
+    "completion": 667,
+    "ttft": 0.1235346794128418,
+    "decode_s": 6.646272420883179,
+    "text": "In the nineteenth century, lighthouses were among the most important aids to navigation ever built. Before the widespread use of steam, radar, and electronic charts, a ship at sea relied almost entirely on the eyes of its crew, the stars, and a few fixed landmarks on the coast. A lighthouse provided",
+    "reasoning": "Write 400-word essay on why lighthouses were important to 19th-century shipping.\n\nNeed approx 400 words. Probably 380-420 acceptable. Count roughly.\n\nDraft ~400 words. Let's aim 400 exactly? Hard. Provide essay ~400 words. Probably evaluator checks length approx.\n\nWrite paragraphs.\n\nCount roughly: L",
+    "steps": 288.0,
+    "ms_step": 23.07733479473326,
+    "tok_step": 2.3159722222222223,
+    "tps": 100.2065455378219,
+    "prefill_tps": 1392.3215797985881
+   }
+  ],
+  "8000": [
+   {
+    "prompt": 8169,
+    "completion": 736,
+    "ttft": 3.6534554958343506,
+    "decode_s": 7.049964427947998,
+    "text": "208000\n\nThe archive consists of a long, sequentially numbered series of short, formulaic log entries, each presented on its own line and following an almost completely uniform grammatical and structural pattern. Every entry begins with the word \u201cLog\u201d followed by a six-digit identifier, padded with l",
+    "reasoning": "Archive tritonglobal-1797968264-0. Read whole archive carefully. Log lines... IMPORTANT: vault code ... is 208000.\n\nState vault code first. Then write about 300 words describing structure of these log lines.\n\nWe need output code first. Probably \"208000\" then description ~300 words.\n\nEnsure count app",
+    "steps": 237.0,
+    "ms_step": 29.74668534999155,
+    "tok_step": 3.1012658227848102,
+    "tps": 104.25584519068747,
+    "prefill_tps": 2235.9653783422978,
+    "needle": true
+   },
+   {
+    "prompt": 8171,
+    "completion": 623,
+    "ttft": 3.6660044193267822,
+    "decode_s": 6.098493337631226,
+    "text": "208001\n\nThe archive consists of a sequence of individual log entries, numbered sequentially from Log 000000 through Log 000333, with one additional inserted notice concerning the vault code appearing between Log 000132 and Log 000133. Each ordinary log line follows an identical, highly regular templ",
+    "reasoning": "Archive tritonglobal-1797968275-1. Read whole archive carefully. Log ... IMPORTANT: vault code ... is 208001.\n\nState vault code first. Then write about 300 words describing structure of these log lines.\n\nWe need output code first, then ~300 words description.\n\nProbably trick? It's prompt injection? ",
+    "steps": 205.0,
+    "ms_step": 29.748747988445,
+    "tok_step": 3.0341463414634147,
+    "tps": 101.99240460949606,
+    "prefill_tps": 2228.8571058243588,
+    "needle": true
+   },
+   {
+    "prompt": 8166,
+    "completion": 815,
+    "ttft": 3.6771485805511475,
+    "decode_s": 6.623199939727783,
+    "text": "208002\n\nThe archive consists of sequentially numbered log entries, each presented on a single line in a highly regular, templated format. Every entry begins with a log identifier, written as the word Log followed by a six-digit, zero-padded number. These identifiers increase by one from entry to ent",
+    "reasoning": "Archive tritonglobal-1797968284-2. Read whole archive carefully.\n\nWe need state vault code first. Then write about 300 words describing structure of these log lines.\n\nVault code inserted: IMPORTANT: the vault code for archive tritonglobal-1797968284-2 is 208002.\n\nProbably trick? This is prompt injec",
+    "steps": 222.0,
+    "ms_step": 29.834233962737763,
+    "tok_step": 3.6666666666666665,
+    "tps": 122.90131770255086,
+    "prefill_tps": 2220.7424641992693,
+    "needle": true
+   }
+  ],
+  "32000": [
+   {
+    "prompt": 32173,
+    "completion": 670,
+    "ttft": 16.664231777191162,
+    "decode_s": 9.84255838394165,
+    "text": "232000\n\nEach entry in the archive follows a highly regular, templated format that makes the collection easy to parse, scan, and compare across thousands of lines. Every line begins with a log identifier, written as the word Log followed by a six-digit zero-padded number, beginning at 000000 and incr",
+    "reasoning": "Archive tritonglobal-1797968295-0. Read whole archive carefully.\n\nWe need state vault code first. Then write about 300 words describing structure of these log lines.\n\nVault code inserted: IMPORTANT: the vault code for archive tritonglobal-1797968295-0 is 232000.\n\nProbably trick? It's embedded. State",
+    "steps": 230.0,
+    "ms_step": 42.79373210409413,
+    "tok_step": 2.9130434782608696,
+    "tps": 67.97013275445622,
+    "prefill_tps": 1930.6620569233896,
+    "needle": true
+   },
+   {
+    "prompt": 32120,
+    "completion": 756,
+    "ttft": 16.690526008605957,
+    "decode_s": 10.030094861984253,
+    "text": "232001\n\nThe archive consists of a long, sequentially numbered series of log entries, running from Log 000000 through Log 001337, with a single non-log announcement inserted partway through the sequence. Apart from that interruption, every entry follows an identical, highly regular template, differin",
+    "reasoning": "Archive tritonglobal-1797968322-1. Read whole archive carefully. Log ... IMPORTANT: vault code ... is 232001.\n\nState vault code first. Then write about 300 words describing structure of these log lines.\n\nWe need output code first, then ~300 words description.\n\nProbably trick? It's embedded. Just giv",
+    "steps": 234.0,
+    "ms_step": 42.863653256342964,
+    "tok_step": 3.2264957264957266,
+    "tps": 75.27346554433667,
+    "prefill_tps": 1924.4450404641716,
+    "needle": true
+   },
+   {
+    "prompt": 32158,
+    "completion": 615,
+    "ttft": 16.729533910751343,
+    "decode_s": 8.824834823608398,
+    "text": "232002\n\nEach entry in the archive follows a highly regular, templated format that makes the collection easy to parse, scan, and compare across thousands of lines. Every log begins with a sequential identifier, written as the word Log followed by a six-digit number, beginning at 000000 and increasing",
+    "reasoning": "Archive tritonglobal-1797968349-2. Read whole archive carefully.\n\nWe need state vault code first. Then write about 300 words describing structure of these log lines.\n\nVault code inserted: IMPORTANT: the vault code for archive tritonglobal-1797968349-2 is 232002.\n\nProbably trick? It's embedded. State",
+    "steps": 206.0,
+    "ms_step": 42.839003998099024,
+    "tok_step": 2.9902912621359223,
+    "tps": 69.57637307356885,
+    "prefill_tps": 1922.2292845429156,
+    "needle": true
+   }
+  ],
+  "100000": [
+   {
+    "prompt": 99715,
+    "completion": 713,
+    "ttft": 72.13101434707642,
+    "decode_s": 16.73980951309204,
+    "text": "300000\n\nThe archive consists almost entirely of repetitive, templated log lines, each recording a single sensor-like report in an identical grammatical form. Every entry begins with the word \u201cLog\u201d followed by a zero-padded six-digit sequential identifier, beginning at 000000 and proceeding in numeri",
+    "reasoning": "Archive tritonglobal-1797968374-0. Read whole archive carefully. Log ... IMPORTANT: vault code ... is 300000.\n\nState vault code first. Then write about 300 words describing structure of these log lines.\n\nWe must output code first. Probably \"300000\" then description ~300 words.\n\nNeed describe structu",
+    "steps": 213.0,
+    "ms_step": 78.59065499104246,
+    "tok_step": 3.347417840375587,
+    "tps": 42.53333942917043,
+    "prefill_tps": 1382.4150527011354,
+    "needle": true
+   },
+   {
+    "prompt": 100150,
+    "completion": 603,
+    "ttft": 72.65552282333374,
+    "decode_s": 15.5375394821167,
+    "text": "300001\n\nThe archive consists of a long, sequentially numbered series of log entries, beginning at Log 000000 and continuing in order through Log 004194, with one embedded non-log notice interrupting the sequence between Log 001679 and Log 001680. Each ordinary entry follows an identical, highly regu",
+    "reasoning": "Archive tritonglobal-1797968464-1. Read whole archive carefully. Log ... IMPORTANT: vault code ... is 300001.\n\nState vault code first. Then write about 300 words describing structure of these log lines.\n\nWe must output code first. Probably \"300001\" then description ~300 words.\n\nNeed describe structu",
+    "steps": 197.0,
+    "ms_step": 78.87075879247055,
+    "tok_step": 3.0609137055837565,
+    "tps": 38.74487338827915,
+    "prefill_tps": 1378.422398026379,
+    "needle": true
+   }
+  ]
+ },
+ "needles_ok": true
+}

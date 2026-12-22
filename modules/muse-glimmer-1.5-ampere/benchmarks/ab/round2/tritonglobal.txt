@@ -1,0 +1,7 @@
+code       ms/step   22.8 [22.8, 22.8, 22.8]  tok/s  467.7  tok/step 10.80  prefill   1502 tok/s  TTFT 0.12s
+prose      ms/step   23.0 [23.0, 23.0, 23.1]  tok/s  100.4  tok/step  2.32  prefill   1398 tok/s  TTFT 0.12s
+8K         ms/step   29.7 [29.7, 29.7, 29.8]  tok/s  104.3  tok/step  3.10  prefill   2229 tok/s  TTFT 3.67s
+32K        ms/step   42.8 [42.8, 42.9, 42.8]  tok/s   69.6  tok/step  2.99  prefill   1924 tok/s  TTFT 16.69s
+100K       ms/step   78.7 [78.6, 78.9]  tok/s   40.6  tok/step  3.20  prefill   1380 tok/s  TTFT 72.39s
+2 streams  170 tok/s aggregate   needles ok
+logprobs   9476 tokens, mean NLL 1.1089, vs reference: dNLL +0.0003, top-1 agreement 99.44%
